@@ -257,7 +257,7 @@ This is not a warning for your street. It is a thought experiment: a country wit
 ## Extra challenges
 
 - **Low tide.** The sea goes down to -1 meter. Does the land get dry again?
-- **Your own town.** From which height does the sea reach it? Let the computer try, in steps of 10 centimeters. You find the place of your town on a map on the internet, such as `new GeoPlace(51.9225, 4.4792)` for Rotterdam, and its square with `COUNTRY.squareAt(place)`.
+- **Your own town.** From which height does the sea reach it? Let the computer find it, to 10 centimeters. Trying every height takes long. Can you do it in 12 tries? You find the place of your town on a map on the internet, such as `new GeoPlace(51.9225, 4.4792)` for Rotterdam, and its square with `COUNTRY.squareAt(place)`.
 - **All ice melted.** If all glaciers and ice caps on Earth would melt, the sea would be about 70 meters higher. That would take many centuries at least. What is left of the Netherlands?
 - **Build a dike.** Choose squares that are always dry, and let `canBeWet` say no for them. Where do you need the fewest squares, to keep the most people dry in the storm?
 
@@ -265,7 +265,7 @@ This is not a warning for your street. It is a thought experiment: a country wit
 <summary>Some answers</summary>
 
 - **Low tide:** no. The sea still reaches 7.0% of the land, with 738,520 people. The rest is dry only as long as it is low tide. To dry out the lowest land, you need pumps.
-- **Your own town:** Rotterdam 0.3 meters, Amsterdam 1.2, Utrecht 4.6, Groningen 5.3 and Maastricht 56.3. That's for the center of the town. Rotterdam gets wet first, but the lowest squares of the country are a bit to the northeast of it, at 6.5 meters below zero.
+- **Your own town:** Rotterdam 0.3 meters, Amsterdam 1.2, Utrecht 4.6, Groningen 5.3 and Maastricht 56.3. That's for the center of the town. Rotterdam gets wet first, but the lowest squares of the country are a bit to the northeast of it, at 6.5 meters below zero. For few tries, begin in the middle, at 150 meters. Is the town wet? Then look in the lower half, and otherwise in the upper half. That is how you look for a name in a phone book, and it's called a *binary search*.
 - **All ice melted:** 98.2% of the land is gone. Some hills in the south and the east become islands.
 - **Build a dike:** there is no best answer that we know. Look at the real one: the Afsluitdijk, a dam of 32 kilometers, made the whole IJsselmeer safe behind it.
 
