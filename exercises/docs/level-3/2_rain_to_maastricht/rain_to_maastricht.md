@@ -307,7 +307,7 @@ To take only the last 9% off the top, you need more than one and a half times th
 So what helps more, a few hours of warning or room for the river? They don't do the same.
 
 - **A warning saves people**, and what they can carry. In the Netherlands, about 50,000 people left their homes in those days. The hospital in Venlo moved all 237 patients out within 10 hours. Nobody in the Netherlands died in the flood.
-- **Room saves houses**, because you can't move a house. Since the floods of 1993 and 1995, the Meuse has been made wider and lower in many places. In 2021, more water came than in 1993, but in the village of Borgharen, now a part of Maastricht, it stayed 67 centimeters lower. In Eijsden, before Maastricht, it was higher than ever.
+- **Room saves houses**, because you can't move a house. Since the floods of 1993 and 1995, the Meuse has been made wider and lower in many places. In 2021, more water came than in 1993, but in the village of Borgharen, now a part of Maastricht, it stayed 67 centimeters lower. In the south of the city, where the river is narrow, it was 38 centimeters higher.
 
 And neither of them helps everybody. High up in the hills, the valleys are narrow, and the water is there within a few hours. In Belgium and Germany, more than 200 people died. In the Netherlands, most of the damage wasn't along the large river, but along small ones, such as the Geul in Valkenburg. A small bucket fills up quickly.
 
@@ -357,10 +357,10 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 ## Where the numbers come from
 
 - **The rain:** [Journée, Goudenhoofdt and Delobbe](https://zenodo.org/records/7739983), with the rain gauges of RMI, SPW, HIC and VMM, and with the license CC BY 4.0. They tell about it in [their article](https://hess.copernicus.org/articles/27/3169/2023/hess-27-3169-2023.pdf).
-- **The basins:** Service public de Wallonie (SPW), [Bassins versants principaux](https://geodata.wallonie.be/id/25d56977-de06-4504-9e35-ca28447c3a45), with the license CC BY 4.0. The size of the Sambre, and what happened to the instruments, are from [Deltares](https://www.vliz.be/imisdocs/publications/39/395039.pdf).
+- **The basins:** Service public de Wallonie (SPW), [Bassins versants principaux](https://geoservices.wallonie.be/arcgis/rest/services/EAU/BASSINS/MapServer/2), with the license CC BY 4.0. The size of the Sambre, and what happened to the instruments, are from [Deltares](https://www.vliz.be/imisdocs/publications/39/395039.pdf).
 - **The river at Maastricht:** [Rijkswaterstaat](https://rijkswaterstaatdata.nl/waterdata/), public domain.
 - **The river at the French border:** Service central Vigicrues, [Hub'Eau](https://hubeau.eaufrance.fr/page/api-hydrometrie), with the Open Licence.
-- **The travel times, the levels at Borgharen and Eijsden, and the water from the Sambre:** [Rijkswaterstaat about the flood](https://open.rijkswaterstaat.nl/publish/pages/106026/analyse_hoogwater_maas_juli_2021_metingen_verwachtingen_rijkswaterstaat_zuid-nederland.pdf), in Dutch.
+- **The travel times, the levels in Borgharen and in the south of Maastricht, and the water from the Sambre:** [Rijkswaterstaat about the flood](https://open.rijkswaterstaat.nl/publish/pages/106026/analyse_hoogwater_maas_juli_2021_metingen_verwachtingen_rijkswaterstaat_zuid-nederland.pdf), in Dutch.
 - **The forecasts, the people who left, the hospital, the water of the Vesdre, the damage, and the room near Roermond:** [Hoogwater 2021, Feiten en Duiding](https://klimaatadaptatienederland.nl/publish/pages/192998/hoogwater-2021-feiten-en-duiding.pdf), in Dutch, with a summary in English.
 - **The wider river:** [Rijkswaterstaat about the Grensmaas](https://www.rijkswaterstaat.nl/water/waterbeheer/bescherming-tegen-het-water/maatregelen-om-overstromingen-te-voorkomen/maaswerken/grensmaas), in Dutch.
 - **The heavier rain:** [World Weather Attribution](https://www.worldweatherattribution.org/heavy-rainfall-which-led-to-severe-flooding-in-western-europe-made-more-likely-by-climate-change/).
