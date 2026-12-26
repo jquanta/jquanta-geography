@@ -11,6 +11,7 @@ The first version, with real data and maps of the whole world.
 ### The exercises
 
 - [The long way around Africa](https://jquanta.dev/geography/exercises/docs/level-1/1_around_africa/around_africa.html): the short way from Rotterdam to Singapore became dangerous. How much longer is the way around Africa, and what does it take to be there just as quickly?
+- [Why does Greenland look as big as Africa?](https://jquanta.dev/geography/exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html): measure both of them on three maps, and find out why Gerardus Mercator drew the world like this.
 
 ### The library
 

@@ -288,3 +288,5 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Back through the canal:** [Maersk, 2 December 2026](https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december).
 - **New York to San Francisco:** the [distances between ports](https://nauticalcharts.noaa.gov/publications/docs/distances.pdf) of NOAA, from the United States, give 5,288 nautical miles through Panama, or 9,793 kilometers.
 - **The land on the map:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
+
+**Next:** [Why does Greenland look as big as Africa?](../2_greenland_and_africa/greenland_and_africa.md), about maps that lie.

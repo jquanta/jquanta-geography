@@ -1,10 +1,11 @@
 # JQuanta Geography
 
-**Find out how the world works, in Java, with real data.** Follow a ship around Africa, and work out what the long way costs. Part of [Learn and play with science, in Java](https://jquanta.dev/).
+**Find out how the world works, in Java, with real data.** Follow a ship around Africa, and catch a map that lies. Part of [Learn and play with science, in Java](https://jquanta.dev/).
 
 | Exercise | Level | The question |
 |---|---|---|
 | [The long way around Africa](exercises/docs/level-1/1_around_africa/around_africa.md) | 1 | The short way to Asia became dangerous. How much longer is the way around Africa, and how much more fuel does it take? |
+| [Why does Greenland look as big as Africa?](exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md) | 1 | On the map, they are equally large. How many times does Greenland really fit in Africa? |
 
 - **Start:** open `exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java` and run it. You need Java 25 or newer.
 - **Library:** the folder `lib` knows the routes of ships. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
