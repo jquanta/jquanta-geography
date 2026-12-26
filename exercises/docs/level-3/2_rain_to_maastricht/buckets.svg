@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Rain falls in two buckets with a small hole. The water runs out slowly into the Meuse. From the first bucket it takes 12 hours to Maastricht, and from the second one 6 hours">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <text x="400" y="42" font-size="24" font-weight="bold" fill="#1d2b3a" text-anchor="middle">Every river is a bucket with a hole</text>
+  <g fill="#8a9bb0">
+    <circle cx="125" cy="100" r="22"/><circle cx="155" cy="88" r="28"/><circle cx="188" cy="100" r="22"/><rect x="125" y="98" width="63" height="24" rx="10"/>
+    <circle cx="365" cy="100" r="22"/><circle cx="395" cy="88" r="28"/><circle cx="428" cy="100" r="22"/><rect x="365" y="98" width="63" height="24" rx="10"/>
+  </g>
+  <g stroke="#1f5fa8" stroke-width="4" stroke-linecap="round">
+    <path d="M128 134l-5 14M150 134l-5 14M172 134l-5 14M194 134l-5 14M139 156l-5 14M161 156l-5 14M183 156l-5 14"/>
+    <path d="M368 134l-5 14M390 134l-5 14M412 134l-5 14M434 134l-5 14M379 156l-5 14M401 156l-5 14M423 156l-5 14"/>
+  </g>
+  <path d="M20 352H640" stroke="#1f5fa8" stroke-width="26" fill="none"/>
+  <path d="M640 352H780" stroke="#1f5fa8" stroke-width="26" fill="none"/>
+  <g fill="#5b9bd5">
+    <path d="M106 222H208L199 290H115z"/>
+    <path d="M346 208H450L439 290H355z"/>
+  </g>
+  <g stroke="#1f5fa8" stroke-width="7" stroke-linecap="round">
+    <path d="M157 296V342M397 296V342"/>
+  </g>
+  <g stroke="#1d2b3a" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 184L115 292H149M165 292H199L214 184"/>
+    <path d="M340 184L355 292H389M405 292H439L454 184"/>
+  </g>
+  <g font-size="18" fill="#1d2b3a">
+    <text x="228" y="232">The Sambre</text>
+    <text x="468" y="232">The Vesdre</text>
+    <text x="228" y="256" fill="#174a85">12 hours</text>
+    <text x="468" y="256" fill="#174a85">6 hours</text>
+  </g>
+  <g fill="#c8452f" stroke="#8d2c1b" stroke-width="2">
+    <path d="M632 334V290L656 268L680 290V334z"/>
+    <path d="M684 334V298L704 280L724 298V334z"/>
+  </g>
+  <g fill="#fff"><rect x="649" y="298" width="14" height="14"/><rect x="697" y="304" width="13" height="13"/></g>
+  <text x="678" y="252" font-size="18" font-weight="bold" fill="#1d2b3a" text-anchor="middle">Maastricht</text>
+  <g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M240 352h70M302 345l9 7l-9 7M500 352h70M562 345l9 7l-9 7"/>
+  </g>
+  <text x="400" y="396" font-size="18" fill="#1d2b3a" text-anchor="middle">The rain stops, but the water keeps coming</text>
+</svg>

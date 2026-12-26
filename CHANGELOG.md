@@ -16,6 +16,7 @@ The first version, with real data and maps of the whole world.
 - [Where do you put five ambulance stations?](https://jquanta.dev/geography/exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html): choose five places in Zeeland, let the computer try to beat you, and find out that the best plan isn't fair to everybody.
 - [Which part of the Netherlands is below the storm?](https://jquanta.dev/geography/exercises/docs/level-2/3_below_the_storm/below_the_storm.html): take away all dikes, let the sea run over a map with real heights, and move the sea up and down with a slider.
 - [What can you reach in Rotterdam in 15 minutes?](https://jquanta.dev/geography/exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html): write the algorithm of Dijkstra, let it loose on the streets of Rotterdam, on foot, by bike and by car, and close a bridge.
+- [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/geography/exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.html): build the flood of July 2021 from the real rain, with a few buckets with a hole, and find out how early you could have known.
 
 ### The library
 
@@ -24,3 +25,4 @@ The first version, with real data and maps of the whole world.
 - `Region` is a part of the Netherlands in squares of 500 by 500 meters, with the people who live there: read it from two files, and ask how far it is over land from a place to every square. `ServicePoint` is a place where help comes from, such as an ambulance station.
 - `ElevationGrid` is a country in squares, with the height of the land and the people who live there: ask for the neighbors of a square, and let the water run from the open sea.
 - `StreetGraph` is a city full of streets, with a `RoadSegment` for every piece of a street: read it from two files, ask who may go where, and close a street. `Isochrone` makes a map of the times that you calculated, and tells how large the area is.
+- `Watershed` is the land around a river, with the rain of every hour: read it from two files, let the storm come later, or stop the rain at the hour until which you know it.
