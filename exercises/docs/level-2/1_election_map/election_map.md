@@ -98,7 +98,7 @@ For the votes, `county.totalVotes()` gives you all votes, also those for the oth
 | Donald Trump | 87.8% | 49.8% |
 | Kamala Harris | 12.2% | 48.3% |
 
-The other 1.9% of the votes were for other candidates. So the map shows a difference of 88 to 12, and the voters made it 50 to 48.
+The other votes, almost 2%, were for other candidates. So the map shows a difference of 88 to 12, and the voters made it 50 to 48.
 
 </details>
 
