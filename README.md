@@ -14,6 +14,7 @@
 
 - **Start:** open `exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java` and run it. You need Java 25 or newer.
 - **Library:** the folder `lib` knows the routes of ships, the votes of an election, the way over land from one place to another, the height of the land, the streets of a city, and the rain around a river. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
+- **Pages:** the [homepage](https://jquanta.dev/geography/) is `index.html`. There is also a page [for teachers](docs/for_teachers.md).
 - **After changing the text:** `sh exercises/docs/make-html.sh` makes the pages again.
 
 ## Real data
