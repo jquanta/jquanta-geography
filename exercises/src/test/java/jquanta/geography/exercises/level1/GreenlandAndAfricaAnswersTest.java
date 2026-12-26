@@ -81,6 +81,20 @@ public class GreenlandAndAfricaAnswersTest {
         }
     }
 
+    @Test
+    public void testTheCountries() {
+        GeoPolygon norway = country("norway");
+        GeoPolygon nigeria = country("nigeria");
+        GeoPolygon algeria = country("algeria");
+        assertMillions(0.38, norway.area());
+        assertMillions(0.91, nigeria.area());
+        assertMillions(2.32, algeria.area());
+        assertEquals(843, countSquares(norway, MERCATOR));
+        assertEquals(231, countSquares(nigeria, MERCATOR));
+        assertEquals(2.4, timesAsLarge(nigeria.area(), norway.area()), 0.05);
+        assertEquals(12, (double) GREENLAND_SQUARES / countSquares(algeria, MERCATOR), 0.5);
+    }
+
     private static void assertMillions(double expected, Area actual) {
         assertEquals(expected, actual.getInUnit(Area.Unit.km2) / 1_000_000, 0.005);
     }
