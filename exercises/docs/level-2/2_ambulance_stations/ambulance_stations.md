@@ -337,6 +337,7 @@ And if you live far away from a station? Then your neighbors are important. If s
 
 - **How many stations?** With 9, you get to 97.0%, just a bit too few. With **10**, it's 98.0%. In 2024, the real Zeeland had 10 stations too. That's partly luck, because the speed was our choice.
 - **Eight minutes:** 62.9% with our five stations. With ten stations, chosen for 8 minutes, it's 90.5%.
+- **A new bridge:** the greedy plan keeps the same five places, and still 86.7% of the people are in time. Only the longest drive gets shorter, from 39 to 35 minutes. An expensive bridge helps many people on their way to work, but for ambulances, a sixth station helps more: that gives 92.6%.
 
 </details>
 
