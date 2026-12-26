@@ -38,6 +38,19 @@ public class WorldTest {
     }
 
     @Test
+    public void testGreenlandAndAfrica() {
+        GeoPolygon greenland = GeoPolygon.fromResource("/data/world/natural-earth/greenland.csv");
+        GeoPolygon africa = GeoPolygon.fromResource("/data/world/natural-earth/africa.csv");
+
+        assertTrue(greenland.contains(new GeoPlace(72, -40)), "the middle of Greenland");
+        assertFalse(greenland.contains(new GeoPlace(65, -18)), "Iceland");
+        assertTrue(africa.contains(new GeoPlace(30.04, 31.24)), "Cairo");
+        assertTrue(africa.contains(new GeoPlace(-33.5, 19.5)), "South Africa");
+        assertTrue(africa.contains(new GeoPlace(-20, 47)), "Madagascar");
+        assertFalse(africa.contains(new GeoPlace(29.5, 34)), "the Sinai, on the other side of the Suez Canal");
+    }
+
+    @Test
     public void testTheShipsStayAtSea() {
         // The Panama Canal is about 80 kilometers long. The Suez Canal is 193 kilometers long, and this rough map doesn't have
         // the Gulf of Suez, 300 kilometers more
