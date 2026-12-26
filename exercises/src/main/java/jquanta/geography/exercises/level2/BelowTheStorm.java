@@ -147,14 +147,24 @@ public class BelowTheStorm {
         return chart;
     }
 
-    /** Extra challenge: the lowest sea, in steps of 10 centimeters, that reaches this place. */
+    /**
+     * Extra challenge: the lowest sea, in steps of 10 centimeters, that reaches this place. Every try cuts the part that is
+     * left in half, so 12 tries are enough.
+     */
     static Length floodHeight(GeoPlace place) {
         Square square = COUNTRY.squareAt(place);
-        double height = -7;
-        while (!flooded(meters(height)).contains(square)) {
-            height = Math.round(10 * height + 1) / 10.0;
+        // In decimeters: always dry, and always wet
+        int dry = -70;
+        int wet = 3_000;
+        while (wet - dry > 1) {
+            int middle = (dry + wet) / 2;
+            if (flooded(meters(middle / 10.0)).contains(square)) {
+                wet = middle;
+            } else {
+                dry = middle;
+            }
         }
-        return meters(height);
+        return meters(wet / 10.0);
     }
 
     /** The middle of five towns. */

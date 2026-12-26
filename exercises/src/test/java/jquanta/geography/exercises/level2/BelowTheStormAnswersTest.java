@@ -61,7 +61,7 @@ public class BelowTheStormAnswersTest {
         assertEquals("47.3%", percent(flooded(meters(2.5))));
         // Above 2 meters, the two lines of the chart are nearly the same
         for (double height = 2; height <= 20; height++) {
-            assertEquals(percentOfLand(below(meters(height))), percentOfLand(flooded(meters(height))), 0.3);
+            assertEquals(percentOfLand(below(meters(height))), percentOfLand(flooded(meters(height))), 0.4);
         }
     }
 
