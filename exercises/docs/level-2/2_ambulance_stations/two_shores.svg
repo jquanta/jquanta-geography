@@ -12,7 +12,7 @@
     <circle cx="220.2" cy="237.7" r="8" fill="#1d2b3a" stroke="#fff" stroke-width="2"/>
     <text x="204.2" y="259.7" font-size="18" font-weight="bold" fill="#1d2b3a" text-anchor="end">Breskens</text>
     <text x="215.8" y="185.75" font-size="18" fill="#a8321f" text-anchor="end">6 km</text>
-    <text x="552" y="292" font-size="16" fill="#174a85">tunnel</text>
+    <text x="568.0" y="292" font-size="16" fill="#174a85">tunnel</text>
     <text x="545" y="160" font-size="20" font-weight="bold" fill="#174a85">Over land: how far?</text>
   </g>
 </svg>
