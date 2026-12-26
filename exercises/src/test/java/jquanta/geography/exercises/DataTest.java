@@ -17,7 +17,7 @@ import static org.junit.jupiter.api.Assertions.*;
 public class DataTest {
 
     private static final Path DATA = Path.of("src/main/resources/data");
-    private static final long MAX_BYTES = 5_000_000;
+    private static final long MAX_BYTES = 6_000_000;
 
     @Test
     public void testEverySourceHasALicenseAndAnAddress() throws IOException {

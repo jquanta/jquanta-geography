@@ -24,7 +24,7 @@ All data are in `exercises/src/main/resources/data`, in a folder for each countr
 
 | Data | Country | Made by | License |
 |---|---|---|---|
-| [The land of the Earth](exercises/src/main/resources/data/world/natural-earth/SOURCE.md) | The whole world | Natural Earth | Public domain |
+| [The land of the Earth, and 33 countries](exercises/src/main/resources/data/world/natural-earth/SOURCE.md) | The whole world | Natural Earth | Public domain |
 | [The counties](exercises/src/main/resources/data/usa/census-bureau/SOURCE.md) | The United States | U.S. Census Bureau | Free, if you name them |
 | [The votes for president in 2024](exercises/src/main/resources/data/usa/mit-election-lab/SOURCE.md) | The United States | MIT Election Data and Science Lab | CC0 1.0 |
 | [The height of the land](exercises/src/main/resources/data/netherlands/ahn/SOURCE.md) | The Netherlands | AHN | CC0 1.0 |

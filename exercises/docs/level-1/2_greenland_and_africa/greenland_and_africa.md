@@ -259,10 +259,25 @@ In 2018, Google Maps changed its map on computers. When you zoom out far enough,
 ## Extra challenges
 
 - **Move Greenland.** Take Greenland, and put it in the middle of Africa. For each place on the coast, measure how far it is from the middle of Greenland, and in which direction. Then go just as far in the same direction, from a place in Africa. How large does it look on the map now?
-- **Your own country.** At what latitude do you live? How many times too large is your country on the map of Mercator?
+- **Which one is larger?** Guess first: Norway or Nigeria? And Greenland or Algeria? Then measure them, on the map and in reality. The hint shows where the countries are.
+- **Your own country.** At what latitude do you live? How many times too large is your country on the map of Mercator? Is your country in the list of the hint? Then you can draw it as well.
 - **Bigger squares.** Count with squares of 0.1 instead of 0.01. That's 100 times less work. How far off are you?
 - **The other map.** How many squares do Greenland and Africa get with `EQUIRECTANGULAR`? Is it better or worse than Mercator?
 - **A straight line that isn't.** The same map bends the route of a plane. Find out how in [Why does a plane fly a curve?](https://jquanta.dev/physics/exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.html), an exercise of JQuanta Physics.
+
+<details>
+<summary>Hint: a country</summary>
+
+The outlines of 33 countries are in the folder `exercises/src/main/resources/data/world/natural-earth/countries`. The name of the file is the name of the country in English:
+
+```java
+String folder = "/data/world/natural-earth/countries/";
+GeoPolygon norway = GeoPolygon.fromResource(folder + "norway.csv");
+```
+
+Now you can use it just like `GREENLAND`. Do you want to see it on the map? Add it with `map.addArea("Norway", norway)`.
+
+</details>
 
 <details>
 <summary>Hint: move Greenland</summary>
@@ -288,6 +303,7 @@ Make an area of the new list with `GeoPolygon.of(places)`, and add it to the map
 
   ![The map of Mercator, with a third area: Greenland, moved to the middle of Africa. It is a small green patch there](moved_map.png)
 
+- **Which one is larger?** On the map, Norway is much larger: 843 squares, and Nigeria has only 231. In reality, Nigeria is **2.4 times** as large as Norway: 0.91 million square kilometers against 0.38 million. And Algeria is a little larger than Greenland: 2.32 against 2.19 million. But on the map, Greenland looks **12 times** as large.
 - **Your own country:** the Netherlands is at 52 degrees, so 2.6 times too large.
 - **Bigger squares:** 87 for Greenland and 79 for Africa. So with only a few squares, you'd still see that Greenland is a bit larger on the map.
 - **The other map:** 2,069 and 7,776 squares. Greenland fits 3.8 times. That's better than Mercator, but still wrong.
@@ -298,7 +314,7 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 
 ## Where the numbers come from
 
-- **The outlines of the land:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
+- **The outlines of the land and the countries:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
 - **The size of Greenland, and the people who live there:** [Greenland](https://en.wikipedia.org/wiki/Greenland) on Wikipedia, 2,166,086 square kilometers.
 - **The size of Africa and the 54 countries:** [Africa](https://en.wikipedia.org/wiki/Africa) on Wikipedia.
 - **The map of 1569 and its title:** [Mercator 1569 world map](https://en.wikipedia.org/wiki/Mercator_1569_world_map) on Wikipedia.
