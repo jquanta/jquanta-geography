@@ -1,9 +1,13 @@
 package jquanta.geography;
 
+import jquanta.common.maps.GeoPlace;
+import jquanta.common.maps.GeoPolygon;
+
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.UncheckedIOException;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
 import java.util.List;
 
 /// Reads the files with data for the other classes of this library. A file is in the folder src/main/resources of your project.
@@ -41,5 +45,23 @@ public final class Resources {
             }
             return parts;
         }).toList();
+    }
+
+    /// The outline in a few lines of a file, in the way of [GeoPolygon#fromResource]: after "part", a new piece of land starts, and
+    /// after "hole" a hole in it. Every other line is a place, with its latitude and its longitude.
+    public static GeoPolygon outline(List<String> lines) {
+        List<GeoPolygon.Ring> rings = new ArrayList<>();
+        int start = 0;
+        for (int i = 1; i <= lines.size(); i++) {
+            if (i == lines.size() || lines.get(i).equals("part") || lines.get(i).equals("hole")) {
+                List<GeoPlace> places = lines.subList(start + 1, i).stream().map(line -> {
+                    String[] parts = line.split(",");
+                    return new GeoPlace(Double.parseDouble(parts[0]), Double.parseDouble(parts[1]));
+                }).toList();
+                rings.add(new GeoPolygon.Ring(places, lines.get(start).equals("hole")));
+                start = i;
+            }
+        }
+        return new GeoPolygon(rings);
     }
 }

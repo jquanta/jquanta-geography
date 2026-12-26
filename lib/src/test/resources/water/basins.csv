@@ -1,0 +1,19 @@
+# Two rivers. The second one has an island that belongs to another river
+area Long River, 1000, 12
+
+part
+50.0, 5.0
+50.0, 5.1
+50.1, 5.1
+50.1, 5.0
+area Short River, 250.5, 0
+part
+51.0, 5.0
+51.0, 6.0
+52.0, 6.0
+52.0, 5.0
+hole
+51.4, 5.4
+51.4, 5.6
+51.6, 5.6
+51.6, 5.4

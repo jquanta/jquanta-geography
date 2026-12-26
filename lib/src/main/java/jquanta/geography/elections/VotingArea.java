@@ -71,7 +71,7 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
                 throw new IllegalArgumentException(parts[1] + ", number " + number + ", has no votes in " + votes);
             }
             result.add(new VotingArea(parts[1], parts[2], new Area(Double.parseDouble(parts[3]), Area.Unit.km2),
-                    new GeoPolygon(rings(lines.subList(start + 1, end))), own));
+                    Resources.outline(lines.subList(start + 1, end)), own));
             start = end;
         }
         if (!allVotes.isEmpty()) {
@@ -96,22 +96,6 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
             result.put(parts[0], votes);
         }
         return result;
-    }
-
-    private static List<GeoPolygon.Ring> rings(List<String> lines) {
-        List<GeoPolygon.Ring> rings = new ArrayList<>();
-        int start = 0;
-        for (int i = 1; i <= lines.size(); i++) {
-            if (i == lines.size() || lines.get(i).equals("part") || lines.get(i).equals("hole")) {
-                List<GeoPlace> places = lines.subList(start + 1, i).stream().map(line -> {
-                    String[] parts = line.split(",");
-                    return new GeoPlace(Double.parseDouble(parts[0]), Double.parseDouble(parts[1]));
-                }).toList();
-                rings.add(new GeoPolygon.Ring(places, lines.get(start).equals("hole")));
-                start = i;
-            }
-        }
-        return rings;
     }
 
     /// The votes for this candidate or party.

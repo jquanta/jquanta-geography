@@ -359,3 +359,5 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The other route planner:** [routing.openstreetmap.de](https://routing.openstreetmap.de), on 26 December 2026.
 - **The bridge:** [Erasmusbrug](https://en.wikipedia.org/wiki/Erasmusbrug) on Wikipedia.
 - **The 15-minute city:** [15-minute city](https://en.wikipedia.org/wiki/15-minute_city) on Wikipedia.
+
+**Next:** [When does the rain from the Ardennes reach Maastricht?](../2_rain_to_maastricht/rain_to_maastricht.md), about the flood of 2021, and how early you could have known.
