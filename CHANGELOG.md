@@ -1,0 +1,17 @@
+# What changed
+
+Every version of JQuanta Geography, newest first. The version on top, with "Not released yet", is the one that is being made: add a line there for every change that you notice when you use it. Start a version with one sentence that sums it up: the page Development shows it on the line of that version.
+
+## 0.1.0
+
+Not released yet.
+
+The first version, with real data and maps of the whole world.
+
+### The exercises
+
+- [The long way around Africa](https://jquanta.dev/geography/exercises/docs/level-1/1_around_africa/around_africa.html): the short way from Rotterdam to Singapore became dangerous. How much longer is the way around Africa, and what does it take to be there just as quickly?
+
+### The library
+
+- `ShippingRoute` is the way of a ship over the sea: read it from a file, ask how long it is, and check that it doesn't go over land.

@@ -1,0 +1,29 @@
+# Rotterdam to Singapore around the Cape of Good Hope.
+# JQuanta made this route: places at sea, chosen so that the ship doesn't sail over land. Not for navigation.
+# latitude, longitude
+51.98, 4.05
+# Strait of Dover
+51.05, 1.50
+50.45, 0.00
+50.00, -2.00
+# Past Brittany, across the Bay of Biscay
+48.80, -5.90
+43.30, -9.80
+# Past the Canary Islands and Dakar
+29.20, -12.80
+27.90, -13.60
+21.00, -18.00
+14.70, -18.00
+# Past West Africa, over the equator
+8.50, -15.50
+# Cape of Good Hope, and the south of Africa
+-34.60, 17.90
+-35.30, 20.00
+-34.60, 26.00
+# Across the Indian Ocean
+6.20, 95.00
+# Strait of Malacca
+5.30, 98.00
+2.90, 101.00
+1.20, 103.40
+1.23, 103.75

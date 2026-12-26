@@ -1,0 +1,20 @@
+# New York to San Francisco around Cape Horn, in the south of South America.
+# JQuanta made this route: places at sea, chosen so that the ship doesn't sail over land. Not for navigation.
+# latitude, longitude
+40.45, -73.80
+# Past the east of Brazil
+-4.50, -34.30
+-8.00, -34.30
+-23.50, -41.00
+# Between Argentina and the Falkland Islands
+-40.00, -57.50
+-51.50, -64.50
+-54.50, -63.30
+# Cape Horn
+-56.40, -67.30
+-55.00, -75.50
+-48.00, -77.00
+# North, across the Pacific Ocean
+34.30, -121.60
+37.00, -122.90
+37.75, -122.70

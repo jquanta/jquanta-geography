@@ -1,0 +1,29 @@
+# JQuanta Geography
+
+**Find out how the world works, in Java, with real data.** Follow a ship around Africa, and work out what the long way costs. Part of [Learn and play with science, in Java](https://jquanta.dev/).
+
+| Exercise | Level | The question |
+|---|---|---|
+| [The long way around Africa](exercises/docs/level-1/1_around_africa/around_africa.md) | 1 | The short way to Asia became dangerous. How much longer is the way around Africa, and how much more fuel does it take? |
+
+- **Start:** open `exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java` and run it. You need Java 25 or newer.
+- **Library:** the folder `lib` knows the routes of ships. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
+- **After changing the text:** `sh exercises/docs/make-html.sh` makes the pages again.
+
+## Real data
+
+All data are in `exercises/src/main/resources/data`, in a folder for each country, with a folder for each source in it. There, `SOURCE.md` tells where the data come from and what we changed, and `LICENSE.md` what you may do with them.
+
+| Data | Country | Made by | License |
+|---|---|---|---|
+| [The land of the Earth](exercises/src/main/resources/data/world/natural-earth/SOURCE.md) | The whole world | Natural Earth | Public domain |
+
+The routes of the ships, in `exercises/src/main/resources/routes`, are our own. They are not for navigation.
+
+## For parents and teachers
+
+There is a solution for every exercise. To make cheating a bit less easy, they are not in this download, but on a separate branch: [`solutions`](https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/main/java/jquanta/geography/exercises).
+
+## Free to use
+
+You may use, change and share the code and the texts under the [BSD 3-Clause license](LICENSE). The data have their own licenses, see the table above.
