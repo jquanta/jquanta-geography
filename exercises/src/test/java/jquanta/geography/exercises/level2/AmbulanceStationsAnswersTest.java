@@ -1,11 +1,18 @@
 package jquanta.geography.exercises.level2;
 
+import jquanta.common.maps.GeoPlace;
 import jquanta.geography.services.PopulationCell;
+import jquanta.geography.services.Region;
 import jquanta.geography.services.ServicePoint;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Test;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
 import java.util.List;
+import java.util.stream.Stream;
 
 import static jquanta.geography.exercises.level2.AmbulanceStations.*;
 import static org.junit.jupiter.api.Assertions.*;
@@ -80,6 +87,37 @@ public class AmbulanceStationsAnswersTest {
         Duration eight = new Duration(8, Duration.Unit.min);
         assertEquals("62.9%", percent(peopleWithin(eight, BY_HAND)));
         assertEquals("90.5%", percent(peopleWithin(eight, greedy(10, stations -> peopleWithin(eight, stations)))));
+    }
+
+    @Test
+    public void testANewBridge() {
+        Region.Bridge bridge = new Region.Bridge("New Bridge", villages("Vlissingen").getFirst().place(),
+                villages("Breskens").getFirst().place());
+        // The same four ways over the water, and one more
+        Region connected = new Region(ZEELAND.cells(), Stream.concat(Stream.of(bridge), bridges().stream()).toList());
+        List<ServicePoint> plan = GREEDY.subList(0, 5);
+        double longest = 0;
+        int inTime = 0;
+        for (PopulationCell home : HOMES) {
+            double seconds = plan.stream().mapToDouble(station -> driveTime(connected.overLand(station.place(), home)).si).min()
+                    .orElseThrow();
+            longest = Math.max(longest, seconds);
+            inTime += seconds <= IN_TIME.si ? home.people() : 0;
+        }
+        assertEquals(35, longest / 60, 0.5);
+        assertEquals("86.7%", percent(inTime));
+    }
+
+    private static List<Region.Bridge> bridges() {
+        try (InputStream file = AmbulanceStationsAnswersTest.class.getResourceAsStream(
+                "/data/netherlands/openstreetmap/bridges_zeeland.csv")) {
+            return new String(file.readAllBytes(), StandardCharsets.UTF_8).lines().filter(line -> !line.startsWith("#"))
+                    .map(line -> line.split(", ")).map(parts -> new Region.Bridge(parts[4],
+                            new GeoPlace(Double.parseDouble(parts[0]), Double.parseDouble(parts[1])),
+                            new GeoPlace(Double.parseDouble(parts[2]), Double.parseDouble(parts[3])))).toList();
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
+        }
     }
 
     /** With another speed, an ambulance gets 10 or 14 kilometers far in 12 minutes. */
