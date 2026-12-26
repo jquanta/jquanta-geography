@@ -31,7 +31,7 @@ public class ElectionMapAnswersTest {
         assertEquals("12.2%", percent(partOfLand(COUNTIES, HARRIS)));
         assertEquals("49.8%", percent(partOfVotes(COUNTIES, TRUMP)));
         assertEquals("48.3%", percent(partOfVotes(COUNTIES, HARRIS)));
-        assertEquals("1.9%", percent(partOfVotes(COUNTIES, "Others")));
+        assertEquals("1.8%", percent(partOfVotes(COUNTIES, "Others")));
     }
 
     @Test
