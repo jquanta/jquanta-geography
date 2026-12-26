@@ -62,6 +62,11 @@ public class GreenlandAndAfrica {
         System.out.println("Larger squares: " + countSquares(GREENLAND, MERCATOR, 0.1) + " and "
                 + countSquares(AFRICA, MERCATOR, 0.1));
         System.out.println("The Netherlands, at 52 degrees: " + timesTooLarge(52));
+        for (String name : List.of("norway", "nigeria", "algeria", "netherlands")) {
+            GeoPolygon country = country(name);
+            System.out.println(name + ": " + squareKilometers(country.area()) + ", "
+                    + countSquares(country, MERCATOR) + " squares");
+        }
     }
 
     /** Step 2: how many times the small area fits in the large one. */
@@ -109,6 +114,11 @@ public class GreenlandAndAfrica {
             chart.addPoint("Equal area", latitude, EQUAL_AREA.stretch(new GeoPlace(latitude, 0)).area());
         }
         return chart;
+    }
+
+    /** Extra: the outline of a country, such as "norway". */
+    static GeoPolygon country(String name) {
+        return GeoPolygon.fromResource("/data/world/natural-earth/countries/" + name + ".csv");
     }
 
     /** Extra: the same land in another place. Every point keeps its distance and its course from the middle. */
