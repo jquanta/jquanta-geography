@@ -4,7 +4,7 @@
 
 ![A map of the two shores of the Westerschelde. A dashed red line of 6 kilometers goes from Vlissingen over the water to Breskens. A blue line makes a long way around over land, through a tunnel](two_shores.svg)
 
-In Breskens, somebody's heart stops. The ambulance station in Vlissingen is only 6 kilometers away. You can see it from the beach, on the other side of the water.
+In Breskens, somebody's heart stops. There is an ambulance in Vlissingen, only 6 kilometers away. You can see the town from the beach, on the other side of the water.
 
 But there is no bridge. The ambulance has to go around, through a tunnel in the east. On the map, a station can be close, and still be much too far away. And you have only five of them, for a whole province. In this exercise, you choose the places, and then you let the computer try to beat you.
 
@@ -354,3 +354,5 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The 6 minutes, and the message on the phone:** [HartslagNu](https://hartslagnu.nl), in Dutch.
 - **John Snow and the pump:** [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram) on Wikipedia.
 - **62 kilometers by road:** the route planner of [OpenStreetMap](https://www.openstreetmap.org/directions), on 26 December 2026.
+
+**Next:** [Which part of the Netherlands is below the storm?](../3_below_the_storm/below_the_storm.md), about a low country, a high sea, and the paint bucket of a drawing program.
