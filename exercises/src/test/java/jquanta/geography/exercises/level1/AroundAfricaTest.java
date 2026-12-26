@@ -3,7 +3,6 @@ package jquanta.geography.exercises.level1;
 import jquanta.common.maps.GeoPlace;
 import jquanta.geography.transport.ShippingRoute;
 import org.djunits.quantity.*;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -12,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 /**
- * Checks your methods in AroundAfrica. The tests are switched off: remove the line with @Disabled to switch one on.
+ * Checks your methods in AroundAfrica. On this branch, the tests are all switched on.
  */
 public class AroundAfricaTest {
 
@@ -25,7 +24,6 @@ public class AroundAfricaTest {
     /** At 21 knots, a ship sails 2 x 24 x 21 = 1008 nautical miles in two days. */
     private static final Length TWO_DAYS_FAR = new Length(1008, Length.Unit.NM);
 
-    @Disabled("Step 2: remove this line")
     @Test
     public void testSailedDistance() {
         Length distance = AroundAfrica.sailedDistance(THERE_AND_BACK);
@@ -34,7 +32,6 @@ public class AroundAfricaTest {
         assertEquals(2 * 10_007.5, distance.getInUnit(Length.Unit.km), 1);
     }
 
-    @Disabled("Step 3: remove this line")
     @Test
     public void testSailingTime() {
         Duration time = AroundAfrica.sailingTime(TWO_DAYS_FAR, FAST);
@@ -43,7 +40,6 @@ public class AroundAfricaTest {
         assertEquals(2, time.getInUnit(Duration.Unit.day), 0.001);
     }
 
-    @Disabled("Step 4: remove this line")
     @Test
     public void testFuelPerDay() {
         Mass fast = AroundAfrica.fuelPerDay(FAST);
@@ -55,7 +51,6 @@ public class AroundAfricaTest {
         assertEquals(18.75, halfAsFast.getInUnit(Mass.Unit.t), 0.001);
     }
 
-    @Disabled("Step 4: remove this line")
     @Test
     public void testFuel() {
         Mass fast = AroundAfrica.fuel(TWO_DAYS_FAR, FAST);
@@ -67,7 +62,6 @@ public class AroundAfricaTest {
         assertEquals(75, halfAsFast.getInUnit(Mass.Unit.t), 0.001);
     }
 
-    @Disabled("Step 5: remove this line")
     @Test
     public void testSpeedFor() {
         Speed speed = AroundAfrica.speedFor(TWO_DAYS_FAR, new Duration(4, Duration.Unit.day));
