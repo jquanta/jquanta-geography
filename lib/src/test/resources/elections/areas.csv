@@ -1,0 +1,24 @@
+# Two towns for the test
+area 1, Lakeside, North, 90.5
+part
+10, 20
+10, 21
+11, 21
+11, 20
+hole
+10.4, 20.4
+10.4, 20.6
+10.6, 20.6
+10.6, 20.4
+
+area 02, Twin Islands, South, 12
+part
+0, 179
+0, -179
+1, -179
+1, 179
+part
+-1, 179
+-1, -179
+0, -179
+0, 179
