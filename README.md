@@ -9,9 +9,10 @@
 | [Why does the election map have one color?](exercises/docs/level-2/1_election_map/election_map.md) | 2 | The map is nearly red, but the votes were almost equal. How do you draw voters instead of land? |
 | [Where do you put five ambulance stations?](exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | 2 | Zeeland is full of water, and an ambulance can't swim. Which five places save the most people, and is that fair? |
 | [Which part of the Netherlands is below the storm?](exercises/docs/level-2/3_below_the_storm/below_the_storm.md) | 2 | Millions of people live lower than the sea. Take away all dikes: how far does the water come? |
+| [What can you reach in Rotterdam in 15 minutes?](exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | 3 | On foot, by bike or by car: how much of the city is yours? And what if a bridge closes? |
 
 - **Start:** open `exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java` and run it. You need Java 25 or newer.
-- **Library:** the folder `lib` knows the routes of ships, the votes of an election, the way over land from one place to another, and the height of the land. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
+- **Library:** the folder `lib` knows the routes of ships, the votes of an election, the way over land from one place to another, the height of the land, and the streets of a city. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
 - **After changing the text:** `sh exercises/docs/make-html.sh` makes the pages again.
 
 ## Real data
@@ -25,7 +26,7 @@ All data are in `exercises/src/main/resources/data`, in a folder for each countr
 | [The votes for president in 2024](exercises/src/main/resources/data/usa/mit-election-lab/SOURCE.md) | The United States | MIT Election Data and Science Lab | CC0 1.0 |
 | [The height of the land](exercises/src/main/resources/data/netherlands/ahn/SOURCE.md) | The Netherlands | AHN | CC0 1.0 |
 | [The people in every square](exercises/src/main/resources/data/netherlands/cbs/SOURCE.md) | The Netherlands | CBS and Kadaster | CC BY 4.0 |
-| [The villages and bridges of Zeeland](exercises/src/main/resources/data/netherlands/openstreetmap/SOURCE.md) | The Netherlands | OpenStreetMap contributors | ODbL 1.0 |
+| [The villages and bridges of Zeeland, and the streets of Rotterdam](exercises/src/main/resources/data/netherlands/openstreetmap/SOURCE.md) | The Netherlands | OpenStreetMap contributors | ODbL 1.0 |
 
 The routes of the ships, in `exercises/src/main/resources/routes`, are our own. They are not for navigation.
 

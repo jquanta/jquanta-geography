@@ -1,9 +1,9 @@
 # OpenStreetMap
 
-- **What:** the villages and towns of Zeeland, `villages_zeeland.csv`, and four ways over the water, `bridges_zeeland.csv`
+- **What:** the villages and towns of Zeeland, `villages_zeeland.csv`, and four ways over the water, `bridges_zeeland.csv`. For a part of Rotterdam: the crossings, `rotterdam_crossings.csv`, the streets and paths between them, `rotterdam_streets.csv`, and the schools, food shops, doctors and parks, in four files
 - **Made by:** the contributors of [OpenStreetMap](https://www.openstreetmap.org), a map of the world that everybody can help to make
 - **License:** Open Database License (ODbL) 1.0. The full text is in [LICENSE.md](LICENSE.md)
 - **How to thank them:** "© OpenStreetMap contributors", with a link to [openstreetmap.org/copyright](https://www.openstreetmap.org/copyright)
 - **From:** the [Overpass API](https://overpass-api.de), a program that answers questions about the map, on 26 December 2026
-- **What we changed:** the program [villages.py](../../../../../../../tools/villages.py) keeps the villages and towns that lie on a square of our map of Zeeland. We wrote down the ends of the four ways over the water ourselves, and moved them to the closest land with houses or roads.
-- **Good to know:** two names are there twice, Driewegen and Serooskerke, because Zeeland has two villages with each of these names. The real roads over the water have bends. Our bridges are straight lines.
+- **What we changed:** the program [villages.py](../../../../../../../tools/villages.py) keeps the villages and towns that lie on a square of our map of Zeeland. We wrote down the ends of the four ways over the water ourselves, and moved them to the closest land with houses or roads. The program [rotterdam.py](../../../../../../../tools/rotterdam.py) keeps only the crossings of Rotterdam, with for every street the length with all bends, who may use it and the speed limit. If OpenStreetMap doesn't know the speed limit, it is a usual one for that kind of street. Dead ends shorter than 50 meters are left out. Every park is one point, on the path closest to its middle, and parks smaller than a hectare are left out.
+- **Good to know:** two names are there twice, Driewegen and Serooskerke, because Zeeland has two villages with each of these names. The real roads over the water have bends. Our bridges are straight lines. In Rotterdam, a place that nobody has put on the map yet is missing here as well.

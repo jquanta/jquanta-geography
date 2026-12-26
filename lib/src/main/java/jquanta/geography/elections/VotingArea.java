@@ -2,11 +2,9 @@ package jquanta.geography.elections;
 
 import jquanta.common.maps.GeoPlace;
 import jquanta.common.maps.GeoPolygon;
+import jquanta.geography.Resources;
 import org.djunits.quantity.Area;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -56,7 +54,7 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
     public static List<VotingArea> fromResources(String areas, String votes) {
         Map<String, Map<String, Integer>> allVotes = readVotes(votes);
         List<VotingArea> result = new ArrayList<>();
-        List<String> lines = lines(areas);
+        List<String> lines = Resources.lines(areas);
         int start = 0;
         while (start < lines.size()) {
             String[] parts = lines.get(start).split(",\\s*");
@@ -83,7 +81,7 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
     }
 
     private static Map<String, Map<String, Integer>> readVotes(String file) {
-        List<String> lines = lines(file);
+        List<String> lines = Resources.lines(file);
         String[] names = lines.getFirst().split(",\\s*");
         Map<String, Map<String, Integer>> result = new HashMap<>();
         for (String line : lines.subList(1, lines.size())) {
@@ -114,18 +112,6 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
             }
         }
         return rings;
-    }
-
-    private static List<String> lines(String file) {
-        try (InputStream stream = VotingArea.class.getResourceAsStream(file)) {
-            if (stream == null) {
-                throw new IllegalArgumentException("There is no file " + file + " in src/main/resources.");
-            }
-            return new String(stream.readAllBytes(), StandardCharsets.UTF_8).lines().map(String::strip)
-                    .filter(line -> !line.isEmpty() && !line.startsWith("#")).toList();
-        } catch (IOException e) {
-            throw new java.io.UncheckedIOException(e);
-        }
     }
 
     /// The votes for this candidate or party.

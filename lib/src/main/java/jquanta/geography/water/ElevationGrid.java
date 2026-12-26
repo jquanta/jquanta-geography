@@ -3,13 +3,10 @@ package jquanta.geography.water;
 import jquanta.common.maps.DutchGrid;
 import jquanta.common.maps.GeoGrid;
 import jquanta.common.maps.GeoPlace;
+import jquanta.geography.Resources;
 import org.djunits.quantity.Area;
 import org.djunits.quantity.Length;
 
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.UncheckedIOException;
-import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
@@ -84,15 +81,7 @@ public final class ElevationGrid {
     }
 
     private static int[][] rows(String file) {
-        try (InputStream stream = ElevationGrid.class.getResourceAsStream(file)) {
-            if (stream == null) {
-                throw new IllegalArgumentException("There is no file " + file + " in src/main/resources.");
-            }
-            return new String(stream.readAllBytes(), StandardCharsets.UTF_8).lines().map(String::strip)
-                    .filter(line -> !line.isEmpty() && !line.startsWith("#")).map(ElevationGrid::row).toArray(int[][]::new);
-        } catch (IOException e) {
-            throw new UncheckedIOException(e);
-        }
+        return Resources.lines(file).stream().map(ElevationGrid::row).toArray(int[][]::new);
     }
 
     private static int[] row(String line) {
