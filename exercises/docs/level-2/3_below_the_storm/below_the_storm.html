@@ -496,8 +496,9 @@ as 0.</li>
 <li><strong>Low tide.</strong> The sea goes down to -1 meter. Does the
 land get dry again?</li>
 <li><strong>Your own town.</strong> From which height does the sea reach
-it? Let the computer try, in steps of 10 centimeters. You find the place
-of your town on a map on the internet, such as
+it? Let the computer find it, to 10 centimeters. Trying every height
+takes long. Can you do it in 12 tries? You find the place of your town
+on a map on the internet, such as
 <code>new GeoPlace(51.9225, 4.4792)</code> for Rotterdam, and its square
 with <code>COUNTRY.squareAt(place)</code>.</li>
 <li><strong>All ice melted.</strong> If all glaciers and ice caps on
@@ -517,7 +518,11 @@ tide. To dry out the lowest land, you need pumps.</li>
 <li><strong>Your own town:</strong> Rotterdam 0.3 meters, Amsterdam 1.2,
 Utrecht 4.6, Groningen 5.3 and Maastricht 56.3. That&#39;s for the center of
 the town. Rotterdam gets wet first, but the lowest squares of the
-country are a bit to the northeast of it, at 6.5 meters below zero.</li>
+country are a bit to the northeast of it, at 6.5 meters below zero. For
+few tries, begin in the middle, at 150 meters. Is the town wet? Then
+look in the lower half, and otherwise in the upper half. That is how you
+look for a name in a phone book, and it&#39;s called a <em>binary
+search</em>.</li>
 <li><strong>All ice melted:</strong> 98.2% of the land is gone. Some
 hills in the south and the east become islands.</li>
 <li><strong>Build a dike:</strong> there is no best answer that we know.
