@@ -18,6 +18,11 @@ The first version, with real data and maps of the whole world.
 - [What can you reach in Rotterdam in 15 minutes?](https://jquanta.dev/geography/exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html): write the algorithm of Dijkstra, let it loose on the streets of Rotterdam, on foot, by bike and by car, and close a bridge.
 - [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/geography/exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.html): build the flood of July 2021 from the real rain, with a few buckets with a hole, and find out how early you could have known.
 
+### The website
+
+- [The homepage](https://jquanta.dev/geography/) shows all exercises, and what you can do with a map of your own.
+- [For teachers](https://jquanta.dev/geography/docs/for_teachers.html) helps you choose an exercise, do it for real, and discuss it.
+
 ### The library
 
 - `ShippingRoute` is the way of a ship over the sea: read it from a file, ask how long it is, and check that it doesn't go over land.

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JQuanta Geography</title>
+  <meta name="description" content="Find out how the world works, in Java, with real data. Exercises to discover geography and programming.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jquanta.dev/geography/">
+  <meta property="og:site_name" content="JQuanta Geography">
+  <meta property="og:title" content="JQuanta Geography: find out how the world works">
+  <meta property="og:description" content="Discover geography and programming together, in Java. Free for everybody.">
+  <meta property="og:image" content="https://jquanta.dev/geography/docs/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="JQuanta Geography. A map on which Greenland looks as large as Africa, with a small Greenland in its real size inside Africa">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="exercises/docs/exercise.css">
+  <link rel="stylesheet" href="https://jquanta.dev/shared/homepage.css">
+  <script src="https://jquanta.dev/shared/homepage.js" defer></script>
+  <style>
+    /* The colors of the picture. All other styling is shared with our other sites */
+    :root { --tint: light-dark(#ddefee, #1f4543); }
+    .sea { fill: var(--tint); }
+    .lines { fill: none; stroke: var(--soft); stroke-opacity: .35; }
+    .land { fill: var(--box); stroke: var(--soft); stroke-linejoin: round; }
+    .land.here { fill: var(--accent); stroke: none; }
+    .real { fill: var(--bg); }
+    .way { fill: none; stroke: var(--text); stroke-width: 2.5; stroke-dasharray: 2 6; stroke-linecap: round; }
+    .sheet { fill: none; stroke: var(--text); stroke-width: 3; }
+  </style>
+  <script>
+    // Light or dark, if you have chosen one here or on one of the other websites
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') ?? ''; } catch { /* then the computer decides */ }
+  </script>
+</head>
+<body>
+<a class="up" href="https://jquanta.dev/">← All sciences</a>
+<button class="theme" type="button" hidden></button>
+<main>
+  <div class="hero">
+    <div>
+      <div class="name long">
+        <h1>JQuanta Geography</h1>
+        <a class="stamp" href="#types"><strong>Strongly typed</strong> with places and units</a>
+      </div>
+      <p class="lead"><strong>Find out how the world works, in Java.</strong> You start with a question about a ship, a map or a flood, and find the answer with a small program and real data. Often, it’s not what you expect.</p>
+      <p class="go"><a class="main" href="exercises/docs/level-1/1_around_africa/around_africa.html">Start with exercise 1</a> <a href="https://github.com/jquanta/jquanta-geography">See the code on GitHub</a></p>
+    </div>
+    <figure>
+      <svg viewBox="-4 0 294 300" aria-hidden="true"><clipPath id="sheet"><rect width="286" height="292" rx="8"/></clipPath><g clip-path="url(#sheet)"><rect class="sea" width="286" height="292"/><path class="lines" d="M20 0V292M63 0V292M105 0V292M147 0V292M189 0V292M232 0V292M274 0V292M0 281H286M0 237H286M0 192H286M0 130H286M0 73H286"/><path class="land" fill-rule="evenodd" d="M218 256L218 259L217 259L217 261L214 273L211 274L209 273L208 270L208 267L209 267L210 265L209 262L210 260L212 259L214 257L215 256L215 256L217 254ZM292 245L292 243L287 236L286 234L281 229L285 229L289 234L290 234L292 235ZM262 228L260 228L260 227L260 223L262 226ZM55 211L53 211L52 210ZM39 211L37 211L39 210L40 211ZM45 208L49 208L51 210L50 211L48 210L47 212L45 211L43 211L42 210L45 210L44 208ZM35 204L37 204L43 208L38 208L39 207L37 207L36 206L32 205L31 204L32 204L28 205L31 203ZM196 183L194 185L193 184ZM181 183L184 183L182 184L180 184ZM169 178L169 181L165 179L165 179ZM160 173L161 174L161 177L160 177L159 173ZM58 162L60 163L59 164L57 163L57 161ZM60 157L56 155L59 156ZM68 154L67 156L68 155L69 155L69 156L72 157L71 158L72 158L73 160L72 162L71 162L71 160L69 162L68 162L69 161L68 160L64 160L64 160L64 159L64 158L66 154L69 151L69 152ZM138 150L135 151L133 151L134 149L134 146L137 143L138 143L139 145ZM165 142L164 144L163 142L165 141ZM143 134L141 137L144 137L143 141L144 141L146 144L147 145L148 148L150 149L149 151L149 152L148 153L144 154L143 154L142 155L141 154L140 155L139 155L142 152L140 152L140 151L141 150L141 149L141 147L143 147L143 146L142 144L140 144L140 142L139 143L139 139L140 134ZM32 122L30 124L29 124L29 123L30 122L32 122ZM27 113L28 114L28 114L32 117L32 118L33 118L34 119L33 120L31 119L30 118L27 121L26 120L24 120L26 118L26 113ZM127 110L126 112L128 115L126 117L121 120L115 118L117 117L113 115L116 115L116 114L113 113L114 111L116 110L118 113L120 111L122 112L124 110ZM40 108L39 108L38 106L39 104L40 103L41 104L41 106ZM12 100L12 102L10 100L9 101L7 99L9 96L11 98ZM20 99L20 103L22 100L23 102L23 105L24 107L27 101L27 97L31 98L33 100L33 102L32 104L33 106L33 108L30 110L28 111L26 110L24 116L23 118L21 118L19 120L19 122L18 122L16 124L14 128L14 133L16 134L17 138L19 138L27 143L31 143L32 148L33 150L35 152L36 152L36 149L36 146L35 144L37 143L39 140L38 136L37 134L38 131L37 124L38 123L42 124L43 123L47 127L49 127L50 133L51 134L52 135L54 134L56 129L61 139L60 140L63 143L66 144L67 146L69 148L69 150L64 153L63 155L54 155L51 157L47 162L48 162L51 159L53 157L56 157L57 158L55 159L56 163L58 164L61 164L62 161L62 163L63 164L55 168L54 168L54 167L56 165L53 165L53 166L48 168L48 169L47 171L49 172L43 173L46 173L43 174L42 177L41 176L41 178L40 180L41 179L40 177L40 179L39 178L40 179L41 183L40 184L36 187L33 190L33 192L34 197L34 200L33 200L32 199L30 196L30 194L29 192L27 193L25 192L22 192L21 192L22 194L20 194L18 193L15 193L11 195L10 197L10 199L9 204L10 207L12 210L14 211L19 209L20 206L25 206L25 207L23 211L23 210L23 213L22 214L27 214L30 215L29 221L31 224L33 224L35 223L39 224L41 223L41 222L42 221L44 221L46 219L47 220L46 220L46 224L47 223L47 221L48 221L49 219L51 222L54 222L56 222L57 222L60 222L59 222L59 223L62 223L62 225L64 225L65 227L67 228L71 229L75 231L76 234L77 234L77 235L76 236L76 237L79 237L79 238L80 238L84 239L84 240L86 240L91 241L95 243L97 244L98 247L98 249L93 255L92 262L90 268L88 270L84 271L80 273L79 274L78 279L71 288L70 289L68 289L65 288L65 288L67 290L67 293L66 295L64 296L59 296L60 298L41 298L45 298L42 298L43 298L44 297L44 293L44 293L47 285L47 279L47 277L48 265L48 263L47 262L40 258L35 247L33 245L33 245L33 243L35 240L35 240L34 240L33 240L33 238L34 236L36 235L37 233L39 231L37 225L35 224L34 225L35 226L33 226L33 226L30 225L28 222L27 223L27 223L26 221L24 218L24 218L19 217L14 214L11 214L9 214L1 210L-1 209L-2 207L-1 206L-2 204L-6 199L-6 189L-6 204L-6 91L-6 107L-5 105L-6 103L-5 102L-2 101L0 104L2 104L4 106L9 105L8 103L10 102L12 104L12 107L13 104L14 104L14 100L11 96L11 92L13 88L15 89L16 91L18 96L17 98ZM-6 83L-5 90L-4 88L-5 83L-4 82L-3 83L-1 85L0 92L5 97L5 98L2 99L3 100L3 102L-2 100L-6 101L-6 102ZM40 83L40 84L37 84L35 84L33 82L33 80L37 80ZM25 82L26 85L28 82L31 80L34 85L33 88L36 86L38 84L43 89L43 91L45 90L47 93L50 94L52 96L53 100L50 102L56 105L58 108L60 109L60 111L57 115L53 110L51 111L51 113L55 117L56 120L56 123L50 119L54 125L47 122L45 120L46 119L42 116L42 117L38 118L37 117L37 114L43 114L43 112L45 107L44 105L42 102L39 101L40 100L38 98L37 97L36 96L35 97L33 98L22 95L21 93L23 91L21 91L20 87L21 83L23 81L26 79ZM6 79L8 80L10 80L10 81L9 83L11 85L11 89L9 91L7 91L3 86L3 84L6 85L4 82ZM16 84L14 88L13 88L12 81L13 79L14 78L17 78L20 79L18 83ZM15 73L15 75L13 75L11 73L12 71L14 69ZM8 63L10 66L9 73L7 74L5 73L5 69L3 70L3 65L4 66L6 64L8 64ZM228 94L223 93L222 91L220 90L220 88L221 87L221 84L224 80L223 80L226 75L226 73L233 66L238 65L241 63L243 62L244 64L243 66L234 72L230 77L225 86L226 90ZM14 61L15 63L18 63L19 65L19 67L22 70L26 70L28 69L33 69L34 71L35 73L34 75L32 76L30 75L23 76L17 74L16 68L15 66L12 65L10 63L11 60ZM216 173L218 175L217 175L216 177L217 179L219 181L223 181L223 177L222 176L222 175L221 175L222 173L223 174L224 173L223 171L222 172L222 173L221 170L220 169L218 166L219 167L220 165L222 165L222 162L219 161L216 163L213 166L214 168L214 169ZM15 58L12 58L11 56L14 56ZM182 56L179 59L176 57L177 55L177 53L179 52L180 54ZM12 54L10 56L9 54L8 49L11 49L13 52ZM6 53L7 55L4 55L2 52L-1 52L0 50L-1 48L-1 46L1 47L5 49ZM173 42L178 48L174 51L173 56L172 57L171 63L170 63L167 59L168 57L166 55L163 49L162 43L166 40L167 43L169 43L169 40L171 40ZM183 37L186 40L184 44L180 45L176 43L175 41L173 41L172 37L176 35L178 37L180 35ZM219 35L216 37L216 39L214 40L213 38L214 35L210 35L213 34L215 33L216 36L218 32L220 34ZM288 49L285 50L281 47L279 45L278 39L276 37L279 31L282 29L285 34L288 42ZM25 43L26 45L24 47L22 53L19 53L16 52L15 50L15 47L16 45L13 45L12 42L11 39L13 32L14 32L14 30L17 29L19 34L24 37ZM51 10L58 12L60 15L60 18L57 23L53 25L52 27L55 27L52 32L49 35L47 42L44 43L43 45L39 45L41 46L40 48L41 51L40 54L37 56L37 58L35 60L35 61L37 61L37 63L34 66L30 65L26 66L21 65L21 62L24 60L23 56L24 55L28 58L26 54L23 52L24 50L27 48L27 45L25 42L25 38L29 38L30 39L32 36L29 35L24 36L21 33L18 26L18 23L20 21L25 19L27 15L29 16L30 19L31 13L35 10L40 9L41 10L45 8ZM109 5L118 14L115 18L102 20L103 22L108 21L112 24L115 21L116 25L115 30L118 27L125 23L129 25L130 29L124 35L123 37L119 39L122 39L119 50L120 57L121 61L119 62L117 64L119 67L120 72L118 72L120 77L117 77L118 79L118 81L114 82L116 85L116 87L113 85L112 86L114 88L116 90L117 94L114 95L111 90L112 93L110 96L116 96L108 103L102 104L99 109L96 112L91 114L90 116L89 120L87 123L87 125L86 130L84 130L82 128L79 128L78 126L77 123L74 120L74 114L72 111L72 109L71 107L73 103L75 102L76 97L72 100L70 98L71 93L75 94L71 90L70 91L69 90L70 85L66 75L65 72L65 70L61 67L58 66L51 67L47 61L50 59L53 59L47 57L44 55L44 52L55 45L55 42L51 39L53 36L57 30L60 29L59 24L62 22L67 20L71 20L72 23L76 17L80 21L82 22L84 25L81 20L81 15L86 8L91 9L93 5L98 3ZM292 115L292 225L292 219L289 219L289 218L288 218L287 223L289 226L292 229L292 235L289 231L287 226L286 225L286 226L286 220L284 212L282 214L280 214L280 211L279 208L277 207L276 204L275 204L274 205L273 205L272 205L270 206L269 208L267 209L263 212L263 213L260 214L260 222L259 222L258 223L259 224L258 224L256 225L255 224L251 214L250 206L247 207L245 205L245 204L245 204L242 202L241 200L234 200L228 199L227 197L224 198L223 197L220 196L218 192L216 192L215 192L215 193L216 196L218 198L219 201L219 199L220 202L223 202L227 198L227 201L230 203L231 204L230 207L229 208L229 210L225 211L225 212L221 213L221 214L216 217L212 218L211 219L208 219L207 215L207 213L202 206L201 202L200 201L197 195L196 195L196 193L195 196L193 193L195 199L198 202L197 203L199 205L200 210L201 211L203 214L208 219L207 220L210 222L219 220L219 222L217 227L214 231L204 240L202 243L202 246L203 246L202 249L204 252L205 258L203 261L200 262L196 265L197 271L197 272L193 274L194 275L193 279L187 286L184 288L179 287L176 289L174 288L172 285L173 284L169 276L167 269L164 263L164 259L165 256L166 254L167 252L164 244L160 238L161 232L160 231L159 230L156 231L153 228L150 228L144 230L141 229L137 231L135 230L130 226L126 221L124 219L124 217L122 216L124 214L124 211L123 205L126 201L127 198L129 196L131 195L134 192L133 190L134 188L137 186L139 183L144 184L149 181L155 181L156 180L159 181L161 180L162 180L162 181L163 181L162 182L163 183L162 184L162 185L162 186L163 187L169 189L169 190L174 192L175 191L176 189L178 188L183 190L188 191L191 190L192 191L193 190L195 191L196 190L198 185L198 182L198 181L196 181L195 182L193 182L192 181L190 181L189 182L188 181L186 181L184 178L185 177L184 176L186 174L188 174L188 173L191 173L194 171L197 171L201 173L204 173L206 171L206 170L199 165L200 165L201 163L200 162L202 161L196 163L197 164L199 165L198 165L195 167L194 166L194 165L193 165L195 164L194 163L192 163L192 162L191 162L189 165L188 166L186 170L188 173L186 173L184 175L184 174L182 173L181 174L182 175L181 175L179 174L179 175L180 177L180 177L181 178L181 179L180 179L180 180L179 180L180 182L179 182L178 181L177 178L175 175L175 172L170 168L168 165L167 165L167 166L167 164L166 164L165 165L165 167L169 171L170 171L170 172L173 175L173 175L171 174L170 175L171 176L171 177L170 179L169 179L170 177L169 175L164 172L162 170L162 168L160 167L156 169L154 169L152 169L152 172L150 173L148 173L147 176L147 177L144 181L141 181L140 182L138 181L135 181L135 178L134 177L135 174L134 169L136 168L145 169L145 167L146 164L143 160L141 159L141 158L143 157L145 158L145 156L146 157L149 155L150 153L153 151L154 148L157 147L159 147L160 146L159 142L159 138L161 138L162 137L162 139L163 140L161 142L161 145L163 145L163 146L165 145L167 147L172 144L175 145L175 144L177 143L177 139L178 137L179 137L180 138L181 138L182 135L181 135L180 134L180 133L184 131L187 132L188 130L187 129L179 131L177 128L178 125L177 123L178 121L183 115L183 113L181 112L178 113L177 115L177 117L172 122L171 127L174 130L172 133L171 134L170 141L168 141L167 143L165 143L162 132L159 135L157 136L155 134L154 125L156 123L159 120L162 117L168 105L174 97L177 96L180 96L182 92L184 92L187 92L191 95L190 96L191 98L192 97L195 99L199 100L204 105L205 106L205 109L204 111L201 112L195 109L194 109L196 112L196 117L199 119L200 117L199 116L200 115L203 117L204 116L203 113L207 110L209 111L210 109L209 107L209 105L208 102L212 104L213 106L211 106L211 108L213 109L215 109L215 106L223 101L224 101L223 104L224 104L225 103L228 103L230 101L232 103L233 101L232 99L233 97L237 98L244 104L245 102L243 99L242 99L242 97L241 92L244 88L245 84L246 83L249 84L250 87L248 91L250 95L249 101L251 103L250 105L248 111L249 111L250 110L251 109L253 105L252 103L253 101L251 100L251 98L252 94L250 90L253 87L252 84L253 84L254 87L253 91L255 92L254 89L257 87L259 86L262 89L261 85L261 80L263 79L266 79L270 79L268 76L270 72L272 72L274 69L278 69L279 67L282 67L283 68L287 65L289 65L290 62L292 57Z"/><path class="land here" d="M193 193L198 202L197 203L199 205L200 210L201 211L203 214L208 219L207 220L210 222L219 220L219 222L217 227L214 231L204 240L202 243L202 246L203 246L202 249L204 252L205 258L203 261L200 262L196 265L197 271L197 272L193 274L194 275L193 279L186 286L184 288L179 287L175 289L173 288L172 285L173 284L169 276L167 269L164 263L164 259L165 256L166 254L167 252L164 244L160 238L161 232L160 231L159 230L156 231L153 228L150 228L144 230L141 229L137 231L135 230L130 226L126 221L124 219L124 217L122 216L124 214L124 211L123 205L126 201L127 198L129 196L131 195L134 192L133 190L134 188L137 186L139 183L144 184L149 181L155 181L156 180L159 181L161 180L162 180L162 181L163 181L162 182L163 183L162 184L162 185L162 186L163 187L169 189L169 190L174 192L175 191L176 189L178 188L183 190L188 191L190 190L192 190L192 191L193 190ZM218 256L218 259L217 259L217 261L214 273L211 274L209 273L208 270L208 267L209 267L210 265L209 262L210 260L212 259L214 257L215 256L215 256L217 254ZM109 5L118 14L115 18L102 20L103 22L108 21L112 24L115 21L116 25L115 30L118 27L125 23L129 25L130 29L124 35L123 37L119 39L122 39L119 50L120 57L121 61L119 62L117 64L119 67L120 72L118 72L120 77L117 77L118 79L118 81L114 82L116 85L116 87L113 85L112 86L114 88L116 90L117 94L114 95L111 90L112 93L110 96L116 96L108 103L102 104L99 109L96 112L91 114L90 116L89 120L87 123L87 125L86 130L84 130L82 128L79 128L78 126L77 123L74 120L74 114L72 111L72 109L71 107L73 103L75 102L76 97L72 100L70 98L71 93L75 94L71 90L70 91L69 90L70 85L66 75L65 72L65 70L61 67L58 66L51 67L47 61L50 59L53 59L47 57L44 55L44 52L55 45L55 42L51 39L53 36L57 30L60 29L59 24L62 22L67 20L71 20L72 23L76 17L80 21L82 22L84 25L81 20L81 15L86 8L91 9L93 5L98 3Z"/><path class="real" d="M177.5 212.9L178.9 213.7L178.7 214.3L177.0 214.9L177.1 215.2L177.8 214.9L178.5 215.2L178.8 214.7L179.1 216.0L180.2 214.5L180.9 214.5L181.3 215.0L180.9 216.7L180.2 217.2L180.8 217.0L181.0 219.1L181.5 220.6L182.2 221.3L181.4 222.2L182.2 222.7L182.7 223.8L182.3 224.1L183.2 225.1L182.4 225.4L183.0 225.9L183.0 226.4L182.0 226.9L183.0 228.3L182.0 228.0L181.9 228.4L183.3 229.2L183.8 230.3L183.1 230.8L181.9 229.7L182.2 230.6L181.9 231.4L183.8 231.1L181.7 234.0L179.7 234.8L178.6 237.0L177.5 238.1L175.5 238.9L175.0 239.7L174.7 241.6L173.6 242.7L173.8 243.9L173.0 246.4L172.0 246.4L171.1 245.2L169.7 245.0L169.2 244.1L168.2 240.8L168.2 238.6L167.7 237.1L168.1 236.1L167.8 235.6L168.7 234.1L169.6 233.7L170.2 232.1L168.7 232.8L168.3 232.2L168.8 230.5L170.1 231.2L169.2 229.6L168.7 229.7L168.4 229.2L169.2 228.1L169.0 224.9L168.7 224.2L168.9 223.7L168.3 222.6L165.9 221.6L165.7 220.0L167.3 220.2L166.3 219.3L166.0 218.4L166.3 217.9L168.8 217.7L169.1 217.2L168.7 216.5L170.6 215.4L170.8 214.8L171.4 214.6L172.6 214.7L172.7 215.2L173.4 214.5L174.5 215.8L174.0 214.9L174.1 214.3L174.8 213.5L175.4 213.6L175.6 213.0L176.2 212.9Z"/><path class="way" d="M91 94C91 168 145 140 172 215"/></g><rect class="sheet" x="1.5" y="1.5" width="283" height="289" rx="7"/></svg>
+      <figcaption><strong>Greenland isn’t as big as Africa.</strong> The small patch in Africa is its real size: it fits almost 14 times. Gerardus Mercator drew it like this in 1569, for a very good reason. <a href="#mercator">Who was he?</a></figcaption>
+    </figure>
+  </div>
+
+  <h2 id="goal">Our goal</h2>
+  <div class="text">
+    <p><strong>We want young people to discover geography and programming together, because each makes the other easier to understand.</strong></p>
+    <p>A map looks like a fact. But somebody chose what you see, and what you don’t. If you make the map yourself, you know. And a program is more fun to write if it answers a real question: how far does the sea come, and who has to wait for the ambulance?</p>
+    <p>That is why we want:</p>
+    <ul>
+      <li><strong>Questions first.</strong> Every exercise starts with something that you want to know, not with a list of names to learn.</li>
+      <li><strong>Real data.</strong> Real streets, real votes and real rain. You always see <a href="https://github.com/jquanta/jquanta-geography#real-data">where they come from</a>, and how sure we are.</li>
+      <li><strong>Mistakes that help you.</strong> If you mix up a place on Earth and a point on the map, Java tells you before your program runs.</li>
+      <li><strong>Free for everybody.</strong> Use it at home or at school, change it, and share it.</li>
+    </ul>
+    <p>It is made for learning, from about 13 years old, and for the parents and teachers who help. <a href="docs/for_teachers.html">For teachers</a> shows which exercise fits your lesson.</p>
+  </div>
+
+  <h2 id="types">The map isn’t the Earth</h2>
+  <div class="two">
+    <div>
+      <p>A place on Earth has two numbers, and so has a point on a map. To Java, they are all just numbers, so it’s easy to mix them up. Then your city is suddenly in the sea, and nobody warns you.</p>
+      <p>Here, a <code>GeoPlace</code> on the round Earth and a <code>Point</code> on the flat map are <strong>two different types</strong>. The units help you too: a distance divided by a speed is a time, and never something else.</p>
+    </div>
+    <pre><code>Point point = map.toMap(lagos);
+
+boolean right = africa.contains(lagos);
+boolean wrong = africa.contains(point);
+
+error: incompatible types:
+Point cannot be converted to GeoPlace</code></pre>
+  </div>
+
+  <h2 id="exercises">The exercises</h2>
+  <div class="tabs" role="tablist" aria-label="Levels" hidden>
+    <button role="tab" id="tab-1" aria-controls="level-1">Level 1 <span>age 13+</span></button>
+    <button role="tab" id="tab-2" aria-controls="level-2">Level 2 <span>age 15+</span></button>
+    <button role="tab" id="tab-3" aria-controls="level-3">Level 3 <span>age 17+</span></button>
+  </div>
+
+  <section class="level" id="level-1" role="tabpanel" aria-labelledby="tab-1">
+  <p class="text"><strong>Level 1.</strong> You need a little bit of Java, or somebody who can help you start. Your program already shows a map, and you fill in the methods, with many hints. The age is only a hint: if you are curious, just try.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-1/1_around_africa/around_africa.html"><img src="exercises/docs/level-1/1_around_africa/two_ways.svg" alt=""><h3>1. The long way around Africa</h3></a><p>The short way to Asia became dangerous. What does the long way cost?</p><p class="about">About trade routes, distances on a round Earth, and fuel</p></li>
+    <li><a href="exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html"><img src="exercises/docs/level-1/2_greenland_and_africa/two_sizes.svg" alt=""><h3>2. Why does Greenland look as big as Africa?</h3></a><p>On the map, they are equally large. Which map is right?</p><p class="about">About making a round Earth flat, and counting squares</p></li>
+  </ol>
+  </section>
+
+  <section class="level" id="level-2" role="tabpanel" aria-labelledby="tab-2">
+  <p class="text"><strong>Level 2.</strong> You combine what you know, and you get fewer hints. Guess before you calculate: many answers are a surprise.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-2/1_election_map/election_map.html"><img src="exercises/docs/level-2/1_election_map/land_and_votes.svg" alt=""><h3>1. Why does the election map have one color?</h3></a><p>The map is nearly red, but the votes were almost equal. Who is right?</p><p class="about">About land and people, and maps that fool you</p></li>
+    <li><a href="exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html"><img src="exercises/docs/level-2/2_ambulance_stations/two_shores.svg" alt=""><h3>2. Where do you put five ambulance stations?</h3></a><p>Zeeland is full of water, and an ambulance can’t swim. Can you beat the computer?</p><p class="about">About distance to help, and what is fair</p></li>
+    <li><a href="exercises/docs/level-2/3_below_the_storm/below_the_storm.html"><img src="exercises/docs/level-2/3_below_the_storm/beach_to_hills.svg" alt=""><h3>3. Which part of the Netherlands is below the storm?</h3></a><p>Take away all dikes. How far does the sea come?</p><p class="about">About low land, and water that finds its way</p></li>
+  </ol>
+  </section>
+
+  <section class="level" id="level-3" role="tabpanel" aria-labelledby="tab-3">
+  <p class="text"><strong>Level 3.</strong> You build the heart of the program yourself, and you check it against the real world. Then you decide how far you can trust it.</p>
+  <ol class="cards">
+    <li><a href="exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html"><img src="exercises/docs/level-3/1_fifteen_minutes/walk_from_the_station.svg" alt=""><h3>1. What can you reach in Rotterdam in 15 minutes?</h3></a><p>On foot, by bike or by car: how much of the city is yours?</p><p class="about">About a map of time, and the shortest way</p></li>
+    <li><a href="exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.html"><img src="exercises/docs/level-3/2_rain_to_maastricht/buckets.svg" alt=""><h3>2. When does the rain from the Ardennes reach Maastricht?</h3></a><p>It pours in the hills of Belgium. How many hours do people have?</p><p class="about">About rivers, and a flood made of buckets</p></li>
+  </ol>
+  </section>
+
+  <h2 id="chart">Draw your own map</h2>
+  <div class="two">
+    <div>
+      <p>All these circles are equally large on the real Earth. So why don’t they look like it? You need three steps:</p>
+      <pre><code>// 1. Create the map
+WorldMap map =
+        new WorldMap("Which is the largest?");
+
+// 2. Add land, places, lines, areas or circles
+Length radius = new Length(500, Length.Unit.km);
+map.setLand(land);
+map.addCircles("All equally large", radius);
+
+// 3. Show the map
+map.show();</code></pre>
+      <p>Then press the button <code>Equal area</code>, and look again. In <a href="exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html">Why does Greenland look as big as Africa?</a>, you find out what happens. Do you need a chart? That’s just as easy, with <code>SimpleChart</code>.</p>
+    </div>
+    <a href="exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html"><img class="chart" src="exercises/docs/map_example.png" alt="A map of the world with 30 circles. The circles at the equator are small, and the ones in the far north and south are four times as large"></a>
+  </div>
+
+  <h2 id="start">Getting started</h2>
+  <div class="text">
+    <p>All you need is a computer, and everything is free. <a href="https://jquanta.dev/docs/getting_started.html">Getting started</a> shows you step by step how to install Java and run your first program.</p>
+    <p>Do you have Java 25 already? <a href="https://github.com/jquanta/jquanta-geography/archive/refs/heads/master.zip">Download everything</a> and begin with <a href="exercises/docs/level-1/1_around_africa/around_africa.html">The long way around Africa</a>. The maps and the data are in the download, so after your first run, you can work without internet.</p>
+    <p>This project has just started. Did you try an exercise? <a href="https://github.com/jquanta/jquanta-geography/issues">Tell us</a> what you liked, and where you got stuck.</p>
+  </div>
+
+  <h2 id="library">The library</h2>
+  <div class="two">
+    <div>
+      <p>A ship sails from Rotterdam to Singapore, around Africa. How long does that take?</p>
+      <pre><code>ShippingRoute africa = ShippingRoute.fromResource(
+        "Around Africa",
+        "/routes/rotterdam_singapore_africa.csv");
+Speed speed = new Speed(16, Speed.Unit.kt);
+
+Duration time = africa.length().divide(speed);</code></pre>
+      <p>The answer is 30.8 days. The library reads the real data, and gives you types that know what they are. The round Earth and the maps are part of <a href="https://github.com/jquanta/jquanta-common">JQuanta Common</a>, which all subjects share.</p>
+    </div>
+    <dl>
+      <dt>The Earth</dt><dd><code>GeoPlace</code>, <code>GeoPolygon</code>: a place and an area on a round Earth, with real distances and sizes</dd>
+      <dt>Maps</dt><dd><code>MapProjection</code>, <code>WorldMap</code>: ways to make the Earth flat, and a map to look at</dd>
+      <dt>Ways</dt><dd><code>ShippingRoute</code>, <code>StreetGraph</code>, <code>Isochrone</code>: ships, streets, and how far you get in 15 minutes</dd>
+      <dt>Votes</dt><dd><code>VotingArea</code>: a piece of a country, with its land and its votes</dd>
+      <dt>Help</dt><dd><code>Region</code>, <code>ServicePoint</code>: where people live, and where help comes from</dd>
+      <dt>Water</dt><dd><code>ElevationGrid</code>, <code>Watershed</code>: how high the land is, and all the land around a river</dd>
+    </dl>
+  </div>
+
+  <h2 id="architecture">The architecture</h2>
+  <p class="text">There are layers. Your program asks a question, and the library reads the data and knows the ships, the streets and the rivers. JQuanta Common knows the round Earth, and draws the maps and the charts. A layer never uses the ones above it.</p>
+  <p class="text"><a href="https://jquanta.dev/docs/architecture.html">Read more about the architecture</a>: the layers, what all subjects share, and how to add your own formula.</p>
+
+  <h2 id="mercator">What did Gerardus Mercator do for geography?</h2>
+  <div class="text">
+    <p>How do you sail straight to a harbor that you can’t see? On older maps, a ship that kept the same course went in a curve. <a href="https://en.wikipedia.org/wiki/Gerardus_Mercator">Gerardus Mercator</a> (1512–1594), born in Rupelmonde in Flanders, made a map of the world on which it is <strong>a straight line</strong>. So a sailor only needed a ruler and a compass. You meet his work here:</p>
+    <ul>
+      <li><strong>The map at the top.</strong> To keep every course straight, he had to draw the land larger and larger toward the poles. He knew that, and wrote on the map that it was made for sailors.</li>
+      <li><strong>Your own check.</strong> In <a href="exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html">Why does Greenland look as big as Africa?</a>, you put squared paper on his map, and find out how much too large everything is.</li>
+      <li><strong>The word atlas.</strong> He was the first to use it for a book with maps. It came out in 1595, a year after he died.</li>
+    </ul>
+    <p>He hardly traveled himself. He knew the world from more than a thousand books and maps, and from letters in six languages. And charts for ships still use his idea, more than 450 years later.</p>
+  </div>
+</main>
+<footer>Part of <a href="https://jquanta.dev/">Learn and play with science, in Java</a>, together with <a href="https://jquanta.dev/physics/">JQuanta Physics</a>, <a href="https://jquanta.dev/chemistry/">JQuanta Chemistry</a>, <a href="https://jquanta.dev/biology/">JQuanta Biology</a>, <a href="https://jquanta.dev/maths/">JQuanta Maths</a> and <a href="https://jquanta.dev/music/">JQuanta Music</a>.<br> Made by <a href="https://x.com/markhm">Mark Hissink Muller</a> and <a href="https://claude.com/claude-code">Claude Code</a>, with <a href="https://www.jfree.org/jfreechart/">JFreeChart</a> by David Gilbert and contributors, <a href="https://djunits.org/manual/">DJUnits</a> by Alexander Verbraeck and colleagues, and land from <a href="https://www.naturalearthdata.com">Natural Earth</a>. <a href="https://github.com/jquanta/jquanta-geography#real-data">All data and their licenses</a>.<br> Free to use, change and share under the <a href="https://github.com/jquanta/jquanta-geography/blob/master/LICENSE">BSD 3-Clause license</a>.</footer>
+</body>
+</html>
