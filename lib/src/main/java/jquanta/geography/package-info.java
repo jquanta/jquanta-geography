@@ -1,3 +1,4 @@
 /// Geography with real data, in Java. The classes are in packages by subject: [jquanta.geography.transport] is about ships
-/// and other traffic, and [jquanta.geography.elections] about votes.
+/// and streets, [jquanta.geography.elections] about votes, [jquanta.geography.services] about people and the help that they
+/// need, and [jquanta.geography.water] about the sea and the height of the land.
 package jquanta.geography;

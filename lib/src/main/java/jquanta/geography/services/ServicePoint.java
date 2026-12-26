@@ -1,6 +1,7 @@
 package jquanta.geography.services;
 
 import jquanta.common.maps.GeoPlace;
+import jquanta.geography.Resources;
 
 import java.util.List;
 
@@ -19,7 +20,7 @@ public record ServicePoint(String name, GeoPlace place) {
     ///
     /// @throws IllegalArgumentException if the file doesn't exist, or if a line has another number of parts
     public static List<ServicePoint> fromResource(String name) {
-        return Resources.lines(name, 3).stream().map(parts -> new ServicePoint(parts[2],
+        return Resources.parts(name, 3).stream().map(parts -> new ServicePoint(parts[2],
                 new GeoPlace(Double.parseDouble(parts[0]), Double.parseDouble(parts[1])))).toList();
     }
 }

@@ -1,0 +1,6 @@
+# A one-way street for cars
+0,1,700,fbc,fb,50,High Street
+1,4,300,fb,fb,0,Park Lane
+4,2,300,f,f,0,Park Lane
+2,3,700,fbc,fbc,30,-
+3,0,600,c,-,50,Tunnel

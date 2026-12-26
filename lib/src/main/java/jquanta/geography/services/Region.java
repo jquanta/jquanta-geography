@@ -4,6 +4,7 @@ import jquanta.common.maps.DutchGrid;
 import jquanta.common.maps.GeoGrid;
 import jquanta.common.maps.GeoPlace;
 import jquanta.common.maps.GeoPolygon;
+import jquanta.geography.Resources;
 import org.djunits.quantity.Length;
 
 import java.util.ArrayList;
@@ -101,10 +102,10 @@ public final class Region {
     /// @param bridges a file with for every way over the water a line with the latitude and the longitude of both ends, and a name
     /// @throws IllegalArgumentException if a file doesn't exist, or if a line has another number of parts
     public static Region fromResources(String squares, String bridges) {
-        List<PopulationCell> cells = Resources.lines(squares, 3).stream()
+        List<PopulationCell> cells = Resources.parts(squares, 3).stream()
                 .map(parts -> new PopulationCell(new DutchGrid(Double.parseDouble(parts[0]), Double.parseDouble(parts[1])),
                         Integer.parseInt(parts[2]))).toList();
-        List<Bridge> ways = Resources.lines(bridges, 5).stream().map(parts -> new Bridge(parts[4],
+        List<Bridge> ways = Resources.parts(bridges, 5).stream().map(parts -> new Bridge(parts[4],
                 new GeoPlace(Double.parseDouble(parts[0]), Double.parseDouble(parts[1])),
                 new GeoPlace(Double.parseDouble(parts[2]), Double.parseDouble(parts[3])))).toList();
         return new Region(cells, ways);

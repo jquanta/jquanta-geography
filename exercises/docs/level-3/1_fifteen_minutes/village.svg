@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Four crossings, A, B, C and D. From A to B takes 2 minutes, from A to C 5, from B to C 2, from B to D 6, and from C to D 1 minute">
+  <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+  <text x="400" y="42" font-size="24" font-weight="bold" fill="#1d2b3a" text-anchor="middle">How quickly can you be in D?</text>
+  <g stroke="#8a9bb0" stroke-width="10" stroke-linecap="round">
+    <line x1="120" y1="230" x2="360" y2="120"/>
+    <line x1="120" y1="230" x2="440" y2="340"/>
+    <line x1="360" y1="120" x2="440" y2="340"/>
+    <line x1="360" y1="120" x2="680" y2="210"/>
+    <line x1="440" y1="340" x2="680" y2="210"/>
+  </g>
+  <g font-size="18" fill="#1d2b3a" text-anchor="middle">
+    <text x="215" y="155">2 min</text>
+    <text x="255" y="318">5 min</text>
+    <text x="438" y="235">2 min</text>
+    <text x="545" y="150">6 min</text>
+    <text x="590" y="305">1 min</text>
+  </g>
+  <g stroke="#fff" stroke-width="3">
+    <circle cx="120" cy="230" r="28" fill="#c8452f"/>
+    <circle cx="360" cy="120" r="28" fill="#1f5fa8"/>
+    <circle cx="440" cy="340" r="28" fill="#1f5fa8"/>
+    <circle cx="680" cy="210" r="28" fill="#1f5fa8"/>
+  </g>
+  <g font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">
+    <text x="120" y="238">A</text>
+    <text x="360" y="128">B</text>
+    <text x="440" y="348">C</text>
+    <text x="680" y="218">D</text>
+  </g>
+  <text x="120" y="285" font-size="18" fill="#a8321f" text-anchor="middle">start</text>
+</svg>
