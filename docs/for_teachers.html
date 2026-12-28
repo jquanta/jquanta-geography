@@ -99,20 +99,36 @@ geography exercise</h1>
 <p><strong>Seven exercises in which students answer a question about the
 world, with real data and a program of their own. This page helps you
 choose one, prepare it and discuss it.</strong></p>
-<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers</a> tells
-you what is the same for every subject: how an exercise works, and what
-your school computers need.</p>
-<p><strong>On this page:</strong> <a href="#what-is-different-in-geography">What is different in
-geography</a> · <a href="#choose-an-exercise">Choose an exercise</a> ·
-<a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
+<p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers and
+parents</a> has everything that is the same for every subject: how you
+can help, how to install it, and what the three levels mean.</p>
+<p><strong>On this page:</strong> <a href="#where-to-start">Where to
+start</a> · <a href="#what-is-different-in-geography">What is different
+in geography</a> · <a href="#what-it-covers">What it covers</a> · <a href="#choose-an-exercise">Choose an exercise</a> · <a href="#do-it-for-real">Do it for real</a> · <a href="#questions-to-discuss">Questions to discuss</a> · <a href="#solutions-and-tests">Solutions and tests</a></p>
+<h2 id="where-to-start">Where to start</h2>
+<ul>
+<li><strong>They are new to Java:</strong> begin with <a href="https://jquanta.dev/physics/exercises/docs/level-1/1_the_race/the_race.html">The
+race</a> in JQuanta Physics. That program is almost finished. After
+that, do The long way around Africa: the methods are there already, and
+students only fill them in.</li>
+<li><strong>They know some Java:</strong> choose what fits your lesson.
+Every exercise starts with a map that works.</li>
+</ul>
+<p><strong>The maths:</strong> level 1 needs percentages, and the cosine
+is given. Level 2 needs averages, percentages and a square root. Level 3
+needs averages, and a model that goes on in small steps.</p>
 <h2 id="what-is-different-in-geography">What is different in
 geography</h2>
 <p><strong>The data are real.</strong> Students work with the votes of
 3,113 areas, the streets of Rotterdam and the rain of July 2021. The
-data are in the download, so after the first run, nobody needs internet.
-<a href="https://github.com/jquanta/jquanta-geography#real-data">The
-table on GitHub</a> shows who made them, and what you may do with
-them.</p>
+data are in the download, and they don&#39;t change: everybody gets the same
+answers, also next year. <a href="https://github.com/jquanta/jquanta-geography#real-data">The table
+on GitHub</a> shows who made them, and what you may do with them.</p>
+<p><strong>Internet, only for the map behind the data.</strong> The
+ambulance stations, the storm, Rotterdam and the rain are drawn on top
+of OpenStreetMap. Without internet, that map is missing, but the data
+and the answers are still right. The other three exercises work offline
+after the first run.</p>
 <p><strong>The program starts with a map.</strong> Every exercise opens
 with a map that already works. Students fill in the methods, and the map
 changes. So they see at once if something is wrong.</p>
@@ -120,6 +136,70 @@ changes. So they see at once if something is wrong.</p>
 with &quot;What it means for people&quot; and &quot;How sure is this?&quot;. There, students
 read what comes from a source, what we chose ourselves, and what we left
 out. That is often the best part to talk about.</p>
+<h2 id="what-it-covers">What it covers</h2>
+<p>The topics in this table are close to those of the <a href="https://ibo.org/contentassets/5895a05412144fe890312bad52b17044/geography-sl-hl-2017-en.pdf">IB
+Diploma</a>, because schools in many countries use it. Your own
+curriculum may put them in another order. An exercise shows one part of
+a topic, and doesn&#39;t replace a chapter.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Exercises</th>
+<th>In the library</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maps, and how they can fool you</td>
+<td><a href="../exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html">Why
+does Greenland look as big as Africa?</a>, <a href="../exercises/docs/level-2/1_election_map/election_map.html">Why
+does the election map have one color?</a></td>
+<td><code>VotingArea</code>. The maps are in JQuanta Common</td>
+</tr>
+<tr>
+<td>Where people live</td>
+<td><a href="../exercises/docs/level-2/1_election_map/election_map.html">Why
+does the election map have one color?</a>, <a href="../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html">Where
+do you put five ambulance stations?</a></td>
+<td><code>PopulationCell</code>, <code>ServicePoint</code>,
+<code>Region</code></td>
+</tr>
+<tr>
+<td>Cities and transport</td>
+<td><a href="../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html">What
+can you reach in Rotterdam in 15 minutes?</a></td>
+<td><code>StreetGraph</code>, <code>TravelMode</code>,
+<code>Isochrone</code></td>
+</tr>
+<tr>
+<td>Trade, and how places depend on each other</td>
+<td><a href="../exercises/docs/level-1/1_around_africa/around_africa.html">The
+long way around Africa</a></td>
+<td><code>ShippingRoute</code></td>
+</tr>
+<tr>
+<td>Rivers and floods</td>
+<td><a href="../exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.html">When
+does the rain from the Ardennes reach Maastricht?</a></td>
+<td><code>Watershed</code></td>
+</tr>
+<tr>
+<td>Coasts and the rising sea</td>
+<td><a href="../exercises/docs/level-2/3_below_the_storm/below_the_storm.html">Which
+part of the Netherlands is below the storm?</a></td>
+<td><code>ElevationGrid</code></td>
+</tr>
+<tr>
+<td><strong>Not yet</strong></td>
+<td>Migration, food and health, tourism, resources, rich and poor
+countries, deserts and other extreme places, volcanoes. For earthquakes,
+there is <a href="https://jquanta.dev/physics/exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.html">Where
+was the earthquake?</a> in JQuanta Physics</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
 <p>Short on time? After the step in the last column, students have the
 answer to the main question.</p>
@@ -215,10 +295,6 @@ When does the rain from the Ardennes reach Maastricht?</a></td>
 </tr>
 </tbody>
 </table>
-<p><strong>They are new to Java:</strong> begin with <a href="https://jquanta.dev/physics/exercises/docs/level-1/1_the_race/the_race.html">The
-race</a> in JQuanta Physics. That program is almost finished. After
-that, do The long way around Africa: the methods are there already, and
-students only fill them in.</p>
 <p><strong>Do these first:</strong> it helps to do</p>
 <ul>
 <li>The long way around Africa before Why does Greenland look as big as
@@ -346,18 +422,13 @@ how?</li>
 the river. What do you choose?</li>
 </ul>
 <h2 id="solutions-and-tests">Solutions and tests</h2>
-<p>The complete programs are on a separate branch on GitHub, with the
-name <code>solutions</code>.</p>
-<ul>
-<li><a href="https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/main/java/jquanta/geography/exercises">See
-the solutions</a>, in a folder for each level</li>
-<li><a href="https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/test/java/jquanta/geography/exercises">See
-their tests</a></li>
-<li><a href="https://github.com/jquanta/jquanta-geography/archive/refs/heads/solutions.zip">Download
-everything with the solutions</a>, to run them yourself</li>
-</ul>
-<p>The tests only fit our own programs, because students choose their
-own names for methods.</p>
+<p>The complete programs are on the branch <code>solutions</code>: <a href="https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/main/java/jquanta/geography/exercises">see
+the solutions</a>, in a folder for each level, <a href="https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/test/java/jquanta/geography/exercises">see
+their tests</a>, or <a href="https://github.com/jquanta/jquanta-geography/archive/refs/heads/solutions.zip">download
+everything</a> to run them yourself.</p>
+<p><strong>Tests for students:</strong> every exercise comes with tests
+for the methods that students fill in. They switch them on
+themselves.</p>
 <nav><a class="home" href="../index.html">← JQuanta Geography</a></nav>
 </body>
 </html>

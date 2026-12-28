@@ -2,17 +2,40 @@
 
 **Seven exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
 
-**Read first:** [For teachers](https://jquanta.dev/docs/for_teachers.html) tells you what is the same for every subject: how an exercise works, and what your school computers need.
+**Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
-**On this page:** [What is different in geography](#what-is-different-in-geography) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+**On this page:** [Where to start](#where-to-start) · [What is different in geography](#what-is-different-in-geography) · [What it covers](#what-it-covers) · [Choose an exercise](#choose-an-exercise) · [Do it for real](#do-it-for-real) · [Questions to discuss](#questions-to-discuss) · [Solutions and tests](#solutions-and-tests)
+
+## Where to start
+
+- **They are new to Java:** begin with [The race](https://jquanta.dev/physics/exercises/docs/level-1/1_the_race/the_race.html) in JQuanta Physics. That program is almost finished. After that, do The long way around Africa: the methods are there already, and students only fill them in.
+- **They know some Java:** choose what fits your lesson. Every exercise starts with a map that works.
+
+**The maths:** level 1 needs percentages, and the cosine is given. Level 2 needs averages, percentages and a square root. Level 3 needs averages, and a model that goes on in small steps.
 
 ## What is different in geography
 
-**The data are real.** Students work with the votes of 3,113 areas, the streets of Rotterdam and the rain of July 2021. The data are in the download, so after the first run, nobody needs internet. [The table on GitHub](https://github.com/jquanta/jquanta-geography#real-data) shows who made them, and what you may do with them.
+**The data are real.** Students work with the votes of 3,113 areas, the streets of Rotterdam and the rain of July 2021. The data are in the download, and they don't change: everybody gets the same answers, also next year. [The table on GitHub](https://github.com/jquanta/jquanta-geography#real-data) shows who made them, and what you may do with them.
+
+**Internet, only for the map behind the data.** The ambulance stations, the storm, Rotterdam and the rain are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other three exercises work offline after the first run.
 
 **The program starts with a map.** Every exercise opens with a map that already works. Students fill in the methods, and the map changes. So they see at once if something is wrong.
 
 **The answer is never the end.** Every exercise closes with "What it means for people" and "How sure is this?". There, students read what comes from a source, what we chose ourselves, and what we left out. That is often the best part to talk about.
+
+## What it covers
+
+The topics in this table are close to those of the [IB Diploma](https://ibo.org/contentassets/5895a05412144fe890312bad52b17044/geography-sl-hl-2017-en.pdf), because schools in many countries use it. Your own curriculum may put them in another order. An exercise shows one part of a topic, and doesn't replace a chapter.
+
+| Topic | Exercises | In the library |
+|---|---|---|
+| Maps, and how they can fool you | [Why does Greenland look as big as Africa?](../exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md), [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `VotingArea`. The maps are in JQuanta Common |
+| Where people live | [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md), [Where do you put five ambulance stations?](../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | `PopulationCell`, `ServicePoint`, `Region` |
+| Cities and transport | [What can you reach in Rotterdam in 15 minutes?](../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | `StreetGraph`, `TravelMode`, `Isochrone` |
+| Trade, and how places depend on each other | [The long way around Africa](../exercises/docs/level-1/1_around_africa/around_africa.md) | `ShippingRoute` |
+| Rivers and floods | [When does the rain from the Ardennes reach Maastricht?](../exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.md) | `Watershed` |
+| Coasts and the rising sea | [Which part of the Netherlands is below the storm?](../exercises/docs/level-2/3_below_the_storm/below_the_storm.md) | `ElevationGrid` |
+| **Not yet** | Migration, food and health, tourism, resources, rich and poor countries, deserts and other extreme places, volcanoes. For earthquakes, there is [Where was the earthquake?](https://jquanta.dev/physics/exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.html) in JQuanta Physics |  |
 
 ## Choose an exercise
 
@@ -39,8 +62,6 @@ Short on time? After the step in the last column, students have the answer to th
 |---|---|---|---|
 | [1. What can you reach in Rotterdam in 15 minutes?](../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | Time instead of distance, what is close to home, what a bridge does | A graph, a priority queue, the algorithm of Dijkstra | Step 3 |
 | [2. When does the rain from the Ardennes reach Maastricht?](../exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.md) | River basins, why a flood comes later than the rain | Lists of numbers, a model with buckets, finding the best value | Step 4 |
-
-**They are new to Java:** begin with [The race](https://jquanta.dev/physics/exercises/docs/level-1/1_the_race/the_race.html) in JQuanta Physics. That program is almost finished. After that, do The long way around Africa: the methods are there already, and students only fill them in.
 
 **Do these first:** it helps to do
 
@@ -94,10 +115,6 @@ The election map isn't about who should have won. The exercise works the same wi
 
 ## Solutions and tests
 
-The complete programs are on a separate branch on GitHub, with the name `solutions`.
+The complete programs are on the branch `solutions`: [see the solutions](https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/main/java/jquanta/geography/exercises), in a folder for each level, [see their tests](https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/test/java/jquanta/geography/exercises), or [download everything](https://github.com/jquanta/jquanta-geography/archive/refs/heads/solutions.zip) to run them yourself.
 
-- [See the solutions](https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/main/java/jquanta/geography/exercises), in a folder for each level
-- [See their tests](https://github.com/jquanta/jquanta-geography/tree/solutions/exercises/src/test/java/jquanta/geography/exercises)
-- [Download everything with the solutions](https://github.com/jquanta/jquanta-geography/archive/refs/heads/solutions.zip), to run them yourself
-
-The tests only fit our own programs, because students choose their own names for methods.
+**Tests for students:** every exercise comes with tests for the methods that students fill in. They switch them on themselves.
