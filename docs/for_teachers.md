@@ -1,6 +1,6 @@
 # For teachers: choose a geography exercise
 
-**Seven exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
+**Nine exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -17,7 +17,7 @@
 
 **The data are real.** Students work with the votes of 3,113 areas, the streets of Rotterdam and the rain of July 2021. The data are in the download, and they don't change: everybody gets the same answers, also next year. [The table on GitHub](https://github.com/jquanta/jquanta-geography#real-data) shows who made them, and what you may do with them.
 
-**Internet, only for the map behind the data.** The ambulance stations, the storm, Rotterdam and the rain are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other three exercises work offline after the first run.
+**Internet, only for the map behind the data.** The ambulance stations, the storm, Rotterdam and the rain are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other five exercises work offline after the first run.
 
 **The program starts with a map.** Every exercise opens with a map that already works. Students fill in the methods, and the map changes. So they see at once if something is wrong.
 
@@ -30,6 +30,7 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 | Topic | Exercises | In the library |
 |---|---|---|
 | Maps, and how they can fool you | [Why does Greenland look as big as Africa?](../exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md), [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `VotingArea`. The maps are in JQuanta Common |
+| Politics, elections and power | [How does the world vote?](../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.md), [Who draws the borders?](../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.md), [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `Parliament`, `ElectoralSystem`, `VotingArea` |
 | Where people live | [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md), [Where do you put five ambulance stations?](../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | `PopulationCell`, `ServicePoint`, `Region` |
 | Cities and transport | [What can you reach in Rotterdam in 15 minutes?](../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | `StreetGraph`, `TravelMode`, `Isochrone` |
 | Trade, and how places depend on each other | [The long way around Africa](../exercises/docs/level-1/1_around_africa/around_africa.md) | `ShippingRoute` |
@@ -55,6 +56,8 @@ Short on time? After the step in the last column, students have the answer to th
 | [1. Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | Maps with data, land and people | A list of objects, adding up with a condition | Step 3 |
 | [2. Where do you put five ambulance stations?](../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | Where people live, distance to help, water in the way | A method that takes a method, searching for the best, averages | Step 3 |
 | [3. Which part of the Netherlands is below the storm?](../exercises/docs/level-2/3_below_the_storm/below_the_storm.md) | The height of land and sea, the rising sea, dikes | A set, a queue, letting water run over a map | Step 3 |
+| [4. How does the world vote?](../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.md) | Electoral systems, countries and people, patterns on a map | A list of objects, an `enum`, the nearest one, chance | Step 3 |
+| [5. Who draws the borders?](../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.md) | Districts, gerrymandering, how to measure if it is fair | Maps, sets, a queue, a search with random steps | Step 3 |
 
 ### Level 3: from about 17 years old
 
@@ -67,6 +70,8 @@ Short on time? After the step in the last column, students have the answer to th
 
 - The long way around Africa before Why does Greenland look as big as Africa?
 - Why does Greenland look as big as Africa? before Why does the election map have one color? Both are about maps that fool you
+- Why does the election map have one color? before Who draws the borders? They use the same counties and the same votes
+- [Who won the vote?](https://jquanta.dev/maths/exercises/docs/level-2/8_who_won_the_vote/who_won_the_vote.html), in JQuanta Maths, before or after How does the world vote? It is about the math behind the rules
 - Where do you put five ambulance stations? before What can you reach in Rotterdam in 15 minutes?
 - [The bridges of Königsberg](https://jquanta.dev/maths/exercises/docs/level-3/1_the_bridges/the_bridges.html), in JQuanta Maths, before What can you reach in Rotterdam in 15 minutes?, if networks are new
 
@@ -79,6 +84,8 @@ Short on time? After the step in the last column, students have the answer to th
 | Why does the election map have one color? | Vote about something small, such as a snack. Give one group nearly all the floor, and the others one corner. Then compare the floor with the votes | Tape, a floor |
 | Where do you put five ambulance stations? | Choose two places in school for the first aid kit. Walk, and measure who is the farthest away | A map of the school, a stopwatch |
 | Which part of the Netherlands is below the storm? | Make a landscape with a deep hole behind a wall. Fill the tray with water, slowly, and see when the hole gets wet | A tray, clay, water |
+| How does the world vote? | Vote for a snack in groups of five, with three snacks to choose from. First, the most votes win in every group. Then count all votes together, and divide the snacks by them | Paper, pens, snacks |
+| Who draws the borders? | Sit in rows, and give everybody a red or a blue card: 9 red and 6 blue. Let two teams divide the same 15 people in 3 districts of 5, with a rope, each for their own color | Cards, a long rope |
 | What can you reach in Rotterdam in 15 minutes? | Walk for five minutes from school, each group in another direction. Draw where everybody was on one map | A map, a stopwatch |
 | When does the rain from the Ardennes reach Maastricht? | Make a small hole in a cup, pour water in it all at once, and write down every ten seconds how much came out | Cups, a measuring jug, a stopwatch |
 
@@ -86,7 +93,7 @@ Short on time? After the step in the last column, students have the answer to th
 
 Some of these questions are about real people. In the floods of 1953 and 2021, many people died, and others lost their homes. In the Red Sea, attacks killed people on ships. Somebody in your class may know such a story from close by. So tell students in advance what the exercise is about.
 
-The election map isn't about who should have won. The exercise works the same with any country and any party: is the color about land, or about people?
+The three exercises about elections aren't about who should have won. They work the same with any country and any party. In Who draws the borders?, students draw a map for Kamala Harris, only because Donald Trump wins all four real districts already. In How does the world vote?, the list of countries is the one of V-Dem. Students may come from a place that is missing, or about which people disagree. So tell them that this list doesn't choose a side.
 
 ## Questions to discuss
 
@@ -95,6 +102,8 @@ The election map isn't about who should have won. The exercise works the same wi
 - **The long way around Africa, step 5:** the ship goes 1.42 times as fast. Why does it need 2.83 times as much fuel for the whole trip?
 - **Why does Greenland look as big as Africa?, step 5:** why can't you find the North Pole on this map?
 - **Which part of the Netherlands is below the storm?, step 2:** why does one meter matter so much here, and hardly in a country with mountains?
+- **How does the world vote?, step 3:** nearly half of these people live under "the most votes win". How many of them live in one single country?
+- **Who draws the borders?, step 5:** Harris has 43% of the votes. Why does she win nothing on nearly every random map?
 - **What can you reach in Rotterdam in 15 minutes?, step 3:** a bike is 3 times as fast. Why do you get about 8 times as much of the city?
 - **When does the rain from the Ardennes reach Maastricht?, step 1:** the rain had two tops. Where did the second top of the river go?
 
@@ -104,12 +113,16 @@ The election map isn't about who should have won. The exercise works the same wi
 - **Why does the election map have one color?, step 5:** every color on the first map is right. Can a map with only right colors still give you a wrong idea?
 - **Why does the election map have one color?, step 3:** find a map in the news. Does the color stand for land, or for people?
 - **Which part of the Netherlands is below the storm?, step 5:** the real flood was about ten times smaller. Is our map wrong, or does it answer another question?
+- **How does the world vote?, step 4:** would you have seen that neighbors look like each other, without counting? And could you have been wrong?
+- **Who draws the borders?, step 4:** the efficiency gap calls an honest map suspicious. Is it a bad measure, or does it measure something else?
 - **When does the rain from the Ardennes reach Maastricht?, step 4:** the total is right, but the parts aren't. When is a model like this good enough?
 
 **What would you choose?**
 
 - **The long way around Africa, step 6:** you are the captain. Do you choose the short way, the fast way, or the way with the least fuel? Who has to agree?
 - **Where do you put five ambulance stations?, step 6:** three plans, and each one wins at its own game. Which one is fair? Who should decide?
+- **How does the world vote?, step 3:** you start a new country. Which of the six ways do you choose, and what do you lose with it?
+- **Who draws the borders?, step 5:** who should draw the borders: politicians, judges, a group of citizens, or a computer?
 - **What can you reach in Rotterdam in 15 minutes?, step 6:** the bridge has to close for a repair. Whom do you help, and how?
 - **When does the rain from the Ardennes reach Maastricht?, step 7:** you have money for a better warning, or for more room for the river. What do you choose?
 

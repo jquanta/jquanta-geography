@@ -8,9 +8,11 @@ import org.djunits.quantity.Area;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 /// A part of a country that counts its votes together, such as a county in the United States or a town in the Netherlands.
 ///
@@ -112,6 +114,15 @@ public record VotingArea(String name, String state, Area land, GeoPolygon outlin
     /// All votes together.
     public int totalVotes() {
         return votes.values().stream().mapToInt(Integer::intValue).sum();
+    }
+
+    /// Do these two areas have a piece of border together? One point is not enough, so on a chessboard, a white square doesn't
+    /// touch the next white one. It compares the places of both outlines, so they must come from the same map.
+    public boolean touches(VotingArea other) {
+        Set<GeoPlace> own = new HashSet<>();
+        outline.rings().forEach(ring -> own.addAll(ring.places()));
+        return other.outline.rings().stream().flatMap(ring -> ring.places().stream()).distinct().filter(own::contains)
+                .limit(2).count() == 2;
     }
 
     /// The middle: on this place, a map of this area with the same thickness everywhere would be in balance. For an area with a
