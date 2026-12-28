@@ -41,6 +41,24 @@ public class VotingAreaTest {
         assertThrows(IllegalArgumentException.class, () -> VotingArea.fromResources("/elections/areas.csv", "/elections/areas.csv"));
     }
 
+    /** Four squares, as on a chessboard. */
+    @Test
+    public void testTouches() {
+        VotingArea southWest = square(0, 0);
+        VotingArea southEast = square(0, 1);
+        VotingArea northEast = square(1, 1);
+        assertTrue(southWest.touches(southEast));
+        assertTrue(southEast.touches(southWest));
+        assertTrue(southEast.touches(northEast));
+        assertFalse(southWest.touches(northEast), "they share only one corner");
+        assertFalse(southWest.touches(square(5, 5)));
+    }
+
+    private static VotingArea square(double south, double west) {
+        return area(GeoPolygon.of(List.of(new GeoPlace(south, west), new GeoPlace(south, west + 1),
+                new GeoPlace(south + 1, west + 1), new GeoPlace(south + 1, west))), Map.of("A", 1));
+    }
+
     /** Around the line of 180 degrees, and with the corners in both directions. */
     @Test
     public void testTheMiddle() {
