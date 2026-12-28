@@ -1,0 +1,174 @@
+# A place in the middle of every country on our list, and how many people live there, about.
+# Made with Natural Earth, 1:50 million, version 5.1.2: see SOURCE.md.
+# The code of the country, its name, the latitude and the longitude of the place, and the people.
+AFG, Afghanistan, 34.16, 66.50, 38041754
+ALB, Albania, 40.65, 20.11, 2854191
+DZA, Algeria, 27.40, 2.81, 43053054
+AGO, Angola, -12.18, 17.98, 31825295
+ARG, Argentina, -33.50, -64.17, 44938712
+ARM, Armenia, 40.46, 44.80, 2957731
+AUS, Australia, -24.13, 134.05, 25364307
+AUT, Austria, 47.52, 14.13, 8877067
+AZE, Azerbaijan, 40.40, 47.21, 10023318
+BHR, Bahrain, 26.06, 50.55, 1641172
+BGD, Bangladesh, 24.21, 89.68, 163046161
+BRB, Barbados, 13.16, -59.57, 287025
+BLR, Belarus, 53.82, 28.42, 9466856
+BEL, Belgium, 50.79, 4.80, 11484055
+BEN, Benin, 10.32, 2.35, 11801151
+BTN, Bhutan, 27.54, 90.04, 763092
+BOL, Bolivia, -16.67, -64.59, 11513100
+BIH, Bosnia and Herzegovina, 44.09, 18.07, 3301000
+BWA, Botswana, -22.10, 24.18, 2303697
+BRA, Brazil, -12.10, -49.56, 211049527
+BGR, Bulgaria, 42.51, 25.16, 6975761
+BFA, Burkina Faso, 12.67, -1.36, 20321378
+MMR, Myanmar, 21.57, 95.80, 54045420
+BDI, Burundi, -3.33, 29.92, 11530580
+KHM, Cambodia, 12.65, 104.50, 16486542
+CMR, Cameroon, 4.59, 12.47, 25876380
+CAN, Canada, 60.32, -101.91, 37589262
+CPV, Cape Verde, 15.07, -23.64, 549935
+CAF, Central African Republic, 6.99, 20.91, 4745185
+TCD, Chad, 15.14, 18.65, 15946876
+CHL, Chile, -38.15, -72.32, 18952038
+COL, Colombia, 3.37, -73.17, 50339443
+COM, Comoros, -11.73, 43.32, 850886
+CRI, Costa Rica, 10.07, -84.08, 5047561
+HRV, Croatia, 45.81, 16.37, 4067500
+CUB, Cuba, 21.33, -77.98, 11333483
+CYP, Cyprus, 34.91, 33.08, 1198575
+CZE, Czechia, 49.88, 15.38, 10669709
+DNK, Denmark, 55.97, 9.02, 5818553
+DJI, Djibouti, 11.98, 42.50, 973560
+DOM, Dominican Republic, 19.10, -70.65, 10738958
+ECU, Ecuador, -1.26, -78.19, 17373662
+EGY, Egypt, 26.19, 29.45, 100388073
+SLV, El Salvador, 13.69, -88.89, 6453553
+GNQ, Equatorial Guinea, 2.33, 8.99, 1355986
+EST, Estonia, 58.72, 25.87, 1326590
+SWZ, Eswatini, -26.53, 31.47, 1148130
+ETH, Ethiopia, 8.03, 39.09, 112078730
+FJI, Fiji, -17.83, 177.98, 889953
+FIN, Finland, 63.25, 27.28, 5520314
+FRA, France, 46.70, 2.55, 67059887
+GAB, Gabon, -0.44, 11.84, 2172579
+GEO, Georgia, 41.87, 43.74, 3720382
+DEU, Germany, 50.96, 9.68, 83132799
+GHA, Ghana, 7.72, -1.04, 30417856
+GRC, Greece, 39.49, 21.73, 10716322
+GTM, Guatemala, 14.98, -90.50, 16604026
+GIN, Guinea, 10.62, -10.02, 12771246
+GNB, Guinea-Bissau, 12.16, -14.52, 1920922
+GUY, Guyana, 5.12, -58.94, 782766
+HTI, Haiti, 19.26, -72.22, 11263077
+HND, Honduras, 14.79, -86.89, 9746117
+HUN, Hungary, 47.09, 19.45, 9769949
+ISL, Iceland, 64.78, -18.67, 361313
+IND, India, 22.69, 79.36, 1366417754
+IDN, Indonesia, -0.95, 101.89, 270625568
+IRN, Iran, 32.17, 54.93, 82913906
+IRQ, Iraq, 33.09, 43.26, 39309783
+IRL, Ireland, 53.08, -7.80, 4941444
+ISR, Israel, 30.91, 34.85, 9053300
+ITA, Italy, 44.73, 11.08, 60297396
+CIV, Ivory Coast, 7.49, -5.57, 25716544
+JAM, Jamaica, 18.14, -77.32, 2948279
+JPN, Japan, 36.14, 138.44, 126264931
+JOR, Jordan, 30.81, 36.38, 10101694
+KAZ, Kazakhstan, 49.05, 68.69, 18513930
+KEN, Kenya, 0.55, 37.91, 52573973
+XKX, Kosovo, 42.59, 20.86, 1794248
+KWT, Kuwait, 29.41, 47.31, 4207083
+KGZ, Kyrgyzstan, 41.67, 74.53, 6456900
+LAO, Laos, 19.43, 102.53, 7169455
+LVA, Latvia, 57.07, 25.46, 1912789
+LBN, Lebanon, 34.13, 35.99, 6855713
+LSO, Lesotho, -29.48, 28.25, 2125268
+LBR, Liberia, 6.45, -9.46, 4937374
+LBY, Libya, 26.64, 18.01, 6777452
+LTU, Lithuania, 55.10, 24.09, 2786844
+LUX, Luxembourg, 49.73, 6.08, 619896
+MDG, Madagascar, -18.63, 46.70, 26969307
+MWI, Malawi, -13.39, 33.61, 18628747
+MYS, Malaysia, 2.53, 113.84, 31949777
+MDV, Maldives, 4.17, 73.51, 530953
+MLI, Mali, 18.69, -2.04, 19658031
+MLT, Malta, 35.89, 14.43, 502653
+MRT, Mauritania, 19.59, -9.74, 4525696
+MUS, Mauritius, -20.30, 57.57, 1265711
+MEX, Mexico, 23.92, -102.29, 127575529
+MDA, Moldova, 47.43, 28.49, 2657637
+MNG, Mongolia, 46.00, 104.15, 3225167
+MNE, Montenegro, 42.80, 19.14, 622137
+MAR, Morocco, 31.65, -7.19, 36471769
+MOZ, Mozambique, -13.94, 37.84, 30366036
+NAM, Namibia, -20.58, 17.11, 2494530
+NPL, Nepal, 28.30, 83.64, 28608710
+NLD, Netherlands, 52.42, 5.61, 17332850
+NZL, New Zealand, -39.76, 172.79, 4917000
+NIC, Nicaragua, 12.67, -85.07, 6545502
+NER, Niger, 17.45, 9.50, 23310715
+NGA, Nigeria, 9.44, 7.50, 200963599
+PRK, North Korea, 39.89, 126.44, 25666161
+MKD, North Macedonia, 41.56, 21.56, 2083459
+NOR, Norway, 61.36, 9.68, 5347896
+OMN, Oman, 22.12, 57.34, 4974986
+PAK, Pakistan, 29.33, 68.55, 216565318
+PSE, Palestine, 32.05, 35.29, 4685306
+PAN, Panama, 8.72, -80.35, 4246439
+PNG, Papua New Guinea, -5.70, 143.91, 8776109
+PRY, Paraguay, -21.67, -60.15, 7044636
+PER, Peru, -12.98, -72.90, 32510453
+PHL, Philippines, 11.20, 122.47, 108116615
+POL, Poland, 51.99, 19.49, 37970874
+PRT, Portugal, 39.61, -8.27, 10269417
+QAT, Qatar, 25.24, 51.14, 2832067
+COG, Congo-Brazzaville, 0.14, 15.90, 5380508
+ROU, Romania, 45.73, 24.97, 19356544
+RUS, Russia, 58.25, 44.69, 144373535
+RWA, Rwanda, -1.90, 30.10, 12626950
+STP, Sao Tome and Principe, 0.97, 7.02, 215056
+SEN, Senegal, 15.14, -14.78, 16296364
+SRB, Serbia, 44.19, 20.79, 6944975
+SYC, Seychelles, -4.68, 55.48, 97625
+SLE, Sierra Leone, 8.62, -11.76, 7813215
+SGP, Singapore, 1.37, 103.82, 5703569
+SVK, Slovakia, 48.73, 19.05, 5454073
+SVN, Slovenia, 46.06, 14.92, 2087946
+SLB, Solomon Islands, -8.03, 159.17, 669823
+SOM, Somalia, 3.57, 45.19, 10192317
+SML, Somaliland, 9.44, 46.73, 5096159
+ZAF, South Africa, -29.71, 23.67, 58558270
+KOR, South Korea, 36.38, 128.13, 51709098
+ESP, Spain, 40.09, -3.46, 47076781
+LKA, Sri Lanka, 7.58, 80.70, 21803000
+SDN, Sudan, 16.33, 29.26, 42813238
+SUR, Suriname, 4.14, -55.91, 581363
+SWE, Sweden, 65.86, 19.02, 10285453
+CHE, Switzerland, 46.72, 7.46, 8574832
+SYR, Syria, 35.01, 38.28, 17070135
+TWN, Taiwan, 23.65, 120.87, 23568378
+TJK, Tajikistan, 38.20, 72.59, 9321018
+TZA, Tanzania, -6.05, 34.96, 58005463
+THA, Thailand, 15.46, 101.07, 69625582
+GMB, The Gambia, 13.64, -15.00, 2347706
+TLS, Timor-Leste, -8.80, 125.85, 1293119
+TGO, Togo, 8.81, 1.06, 8082366
+TTO, Trinidad and Tobago, 11.00, -60.92, 1394973
+TUN, Tunisia, 33.69, 9.01, 11694719
+TKM, Turkmenistan, 39.86, 58.68, 5942089
+TUR, Türkiye, 39.35, 34.51, 83429615
+UGA, Uganda, 1.97, 32.95, 44269594
+UKR, Ukraine, 49.72, 32.14, 44385155
+ARE, United Arab Emirates, 23.47, 54.55, 9770529
+GBR, United Kingdom, 54.40, -2.12, 66834405
+USA, United States, 39.54, -97.48, 328239523
+URY, Uruguay, -32.96, -55.97, 3461734
+UZB, Uzbekistan, 41.69, 64.01, 33580650
+VUT, Vanuatu, -15.37, 166.91, 299882
+VEN, Venezuela, 7.18, -64.60, 28515829
+VNM, Vietnam, 21.72, 105.39, 96462106
+YEM, Yemen, 15.33, 45.87, 29161922
+ZMB, Zambia, -14.66, 26.40, 17861030
+ZWE, Zimbabwe, -18.91, 29.93, 14645468

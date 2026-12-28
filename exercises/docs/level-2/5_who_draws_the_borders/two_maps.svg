@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="The same 15 voters, 9 red and 6 blue, in 3 districts of 5. With the borders on the left, red wins all 3 districts. With the borders on the right, blue wins 2 of the 3">
+<rect width="800" height="420" rx="12" fill="#f4f7fb"/>
+<text x="400" y="46" text-anchor="middle" font-size="24" fill="#22303c" font-weight="bold">The same 15 voters, two maps</text>
+<g>
+<rect x="64" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="124" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="184" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="244" y="114" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="304" y="114" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="64" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="124" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="184" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="244" y="174" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="304" y="174" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="64" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="124" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="184" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="244" y="234" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="304" y="234" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<path d="M60 110h60M120 110h60M180 110h60M240 110h60M300 110h60M60 170h60M120 170h60M180 170h60M240 170h60M300 170h60M60 230h60M120 230h60M180 230h60M240 230h60M300 230h60M60 290h60M120 290h60M180 290h60M240 290h60M300 290h60M60 110v60M360 110v60M60 170v60M360 170v60M60 230v60M360 230v60" fill="none" stroke="#22303c" stroke-width="6" stroke-linecap="round"/></g>
+<text x="210" y="336" text-anchor="middle" font-size="20" font-weight="bold" fill="#c8452f">Red wins 3 districts</text>
+<g>
+<rect x="444" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="504" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="564" y="114" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="624" y="114" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="684" y="114" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="444" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="504" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="564" y="174" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="624" y="174" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="684" y="174" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="444" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="504" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="564" y="234" width="52" height="52" rx="6" fill="#c8452f"/>
+<rect x="624" y="234" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<rect x="684" y="234" width="52" height="52" rx="6" fill="#1f5fa8"/>
+<path d="M440 110h60M500 110h60M560 110h60M620 110h60M680 110h60M500 170h60M560 170h60M620 170h60M680 230h60M440 290h60M500 290h60M560 290h60M620 290h60M680 290h60M440 110v60M500 110v60M740 110v60M440 170v60M560 170v60M680 170v60M740 170v60M440 230v60M560 230v60M740 230v60" fill="none" stroke="#22303c" stroke-width="6" stroke-linecap="round"/></g>
+<text x="590" y="336" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f5fa8">Blue wins 2 districts</text>
+<text x="400" y="390" text-anchor="middle" font-size="18" fill="#22303c">9 red voters, 6 blue voters, 3 districts of 5</text></svg>
