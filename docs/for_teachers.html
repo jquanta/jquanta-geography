@@ -96,7 +96,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <nav><a class="home" href="../index.html">← JQuanta Geography</a></nav>
 <h1 id="for-teachers-choose-a-geography-exercise">For teachers: choose a
 geography exercise</h1>
-<p><strong>Seven exercises in which students answer a question about the
+<p><strong>Nine exercises in which students answer a question about the
 world, with real data and a program of their own. This page helps you
 choose one, prepare it and discuss it.</strong></p>
 <p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers and
@@ -127,7 +127,7 @@ on GitHub</a> shows who made them, and what you may do with them.</p>
 <p><strong>Internet, only for the map behind the data.</strong> The
 ambulance stations, the storm, Rotterdam and the rain are drawn on top
 of OpenStreetMap. Without internet, that map is missing, but the data
-and the answers are still right. The other three exercises work offline
+and the answers are still right. The other five exercises work offline
 after the first run.</p>
 <p><strong>The program starts with a map.</strong> Every exercise opens
 with a map that already works. Students fill in the methods, and the map
@@ -156,6 +156,15 @@ a topic, and doesn&#39;t replace a chapter.</p>
 does Greenland look as big as Africa?</a>, <a href="../exercises/docs/level-2/1_election_map/election_map.html">Why
 does the election map have one color?</a></td>
 <td><code>VotingArea</code>. The maps are in JQuanta Common</td>
+</tr>
+<tr>
+<td>Politics, elections and power</td>
+<td><a href="../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.html">How
+does the world vote?</a>, <a href="../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.html">Who
+draws the borders?</a>, <a href="../exercises/docs/level-2/1_election_map/election_map.html">Why
+does the election map have one color?</a></td>
+<td><code>Parliament</code>, <code>ElectoralSystem</code>,
+<code>VotingArea</code></td>
 </tr>
 <tr>
 <td>Where people live</td>
@@ -264,6 +273,21 @@ Which part of the Netherlands is below the storm?</a></td>
 <td>A set, a queue, letting water run over a map</td>
 <td>Step 3</td>
 </tr>
+<tr>
+<td><a href="../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.html">4.
+How does the world vote?</a></td>
+<td>Electoral systems, countries and people, patterns on a map</td>
+<td>A list of objects, an <code>enum</code>, the nearest one,
+chance</td>
+<td>Step 3</td>
+</tr>
+<tr>
+<td><a href="../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.html">5.
+Who draws the borders?</a></td>
+<td>Districts, gerrymandering, how to measure if it is fair</td>
+<td>Maps, sets, a queue, a search with random steps</td>
+<td>Step 3</td>
+</tr>
 </tbody>
 </table>
 <h3 id="level-3-from-about-17-years-old">Level 3: from about 17 years
@@ -301,6 +325,11 @@ When does the rain from the Ardennes reach Maastricht?</a></td>
 Africa?</li>
 <li>Why does Greenland look as big as Africa? before Why does the
 election map have one color? Both are about maps that fool you</li>
+<li>Why does the election map have one color? before Who draws the
+borders? They use the same counties and the same votes</li>
+<li><a href="https://jquanta.dev/maths/exercises/docs/level-2/8_who_won_the_vote/who_won_the_vote.html">Who
+won the vote?</a>, in JQuanta Maths, before or after How does the world
+vote? It is about the math behind the rules</li>
 <li>Where do you put five ambulance stations? before What can you reach
 in Rotterdam in 15 minutes?</li>
 <li><a href="https://jquanta.dev/maths/exercises/docs/level-3/1_the_bridges/the_bridges.html">The
@@ -348,6 +377,20 @@ water, slowly, and see when the hole gets wet</td>
 <td>A tray, clay, water</td>
 </tr>
 <tr>
+<td>How does the world vote?</td>
+<td>Vote for a snack in groups of five, with three snacks to choose
+from. First, the most votes win in every group. Then count all votes
+together, and divide the snacks by them</td>
+<td>Paper, pens, snacks</td>
+</tr>
+<tr>
+<td>Who draws the borders?</td>
+<td>Sit in rows, and give everybody a red or a blue card: 9 red and 6
+blue. Let two teams divide the same 15 people in 3 districts of 5, with
+a rope, each for their own color</td>
+<td>Cards, a long rope</td>
+</tr>
+<tr>
 <td>What can you reach in Rotterdam in 15 minutes?</td>
 <td>Walk for five minutes from school, each group in another direction.
 Draw where everybody was on one map</td>
@@ -368,9 +411,13 @@ and 2021, many people died, and others lost their homes. In the Red Sea,
 attacks killed people on ships. Somebody in your class may know such a
 story from close by. So tell students in advance what the exercise is
 about.</p>
-<p>The election map isn&#39;t about who should have won. The exercise works
-the same with any country and any party: is the color about land, or
-about people?</p>
+<p>The three exercises about elections aren&#39;t about who should have won.
+They work the same with any country and any party. In Who draws the
+borders?, students draw a map for Kamala Harris, only because Donald
+Trump wins all four real districts already. In How does the world vote?,
+the list of countries is the one of V-Dem. Students may come from a
+place that is missing, or about which people disagree. So tell them that
+this list doesn&#39;t choose a side.</p>
 <h2 id="questions-to-discuss">Questions to discuss</h2>
 <p><strong>Guess, and then be surprised</strong></p>
 <ul>
@@ -382,6 +429,11 @@ why can&#39;t you find the North Pole on this map?</li>
 <li><strong>Which part of the Netherlands is below the storm?, step
 2:</strong> why does one meter matter so much here, and hardly in a
 country with mountains?</li>
+<li><strong>How does the world vote?, step 3:</strong> nearly half of
+these people live under &quot;the most votes win&quot;. How many of them live in
+one single country?</li>
+<li><strong>Who draws the borders?, step 5:</strong> Harris has 43% of
+the votes. Why does she win nothing on nearly every random map?</li>
 <li><strong>What can you reach in Rotterdam in 15 minutes?, step
 3:</strong> a bike is 3 times as fast. Why do you get about 8 times as
 much of the city?</li>
@@ -402,6 +454,12 @@ people?</li>
 <li><strong>Which part of the Netherlands is below the storm?, step
 5:</strong> the real flood was about ten times smaller. Is our map
 wrong, or does it answer another question?</li>
+<li><strong>How does the world vote?, step 4:</strong> would you have
+seen that neighbors look like each other, without counting? And could
+you have been wrong?</li>
+<li><strong>Who draws the borders?, step 4:</strong> the efficiency gap
+calls an honest map suspicious. Is it a bad measure, or does it measure
+something else?</li>
 <li><strong>When does the rain from the Ardennes reach Maastricht?, step
 4:</strong> the total is right, but the parts aren&#39;t. When is a model
 like this good enough?</li>
@@ -414,6 +472,11 @@ least fuel? Who has to agree?</li>
 <li><strong>Where do you put five ambulance stations?, step 6:</strong>
 three plans, and each one wins at its own game. Which one is fair? Who
 should decide?</li>
+<li><strong>How does the world vote?, step 3:</strong> you start a new
+country. Which of the six ways do you choose, and what do you lose with
+it?</li>
+<li><strong>Who draws the borders?, step 5:</strong> who should draw the
+borders: politicians, judges, a group of citizens, or a computer?</li>
 <li><strong>What can you reach in Rotterdam in 15 minutes?, step
 6:</strong> the bridge has to close for a repair. Whom do you help, and
 how?</li>
