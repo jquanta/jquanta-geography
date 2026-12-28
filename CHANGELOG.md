@@ -21,7 +21,7 @@ The first version, with real data and maps of the whole world.
 ### The website
 
 - [The homepage](https://jquanta.dev/geography/) shows all exercises, and what you can do with a map of your own.
-- [For teachers](https://jquanta.dev/geography/docs/for_teachers.html) helps you choose an exercise, do it for real, and discuss it.
+- [For teachers](https://jquanta.dev/geography/docs/for_teachers.html) shows which topics the exercises cover, and helps you choose an exercise, do it for real, and discuss it.
 
 ### The library
 
