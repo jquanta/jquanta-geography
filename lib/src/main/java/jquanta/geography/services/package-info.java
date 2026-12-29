@@ -1,2 +1,2 @@
-/// Help close to the people: who lives where, and how far is it to an ambulance, a school or a shop.
+/// Help close to the people, such as a school, a shop or a doctor.
 package jquanta.geography.services;

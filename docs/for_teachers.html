@@ -96,7 +96,7 @@ code span.co, code span.at { color: light-dark(#6b7280, #9aa3af); }
 <nav><a class="home" href="../index.html">← JQuanta Geography</a></nav>
 <h1 id="for-teachers-choose-a-geography-exercise">For teachers: choose a
 geography exercise</h1>
-<p><strong>Nine exercises in which students answer a question about the
+<p><strong>Eight exercises in which students answer a question about the
 world, with real data and a program of their own. This page helps you
 choose one, prepare it and discuss it.</strong></p>
 <p><strong>Read first:</strong> <a href="https://jquanta.dev/docs/for_teachers.html">For teachers and
@@ -125,11 +125,10 @@ geography</h2>
 countries. The data are in the download, and they don&#39;t change:
 everybody gets the same answers, also next year. <a href="https://github.com/jquanta/jquanta-geography#real-data">The table
 on GitHub</a> shows who made them, and what you may do with them.</p>
-<p><strong>Internet, only for the map behind the data.</strong> The
-ambulance stations and Rotterdam are drawn on top of OpenStreetMap.
-Without internet, that map is missing, but the data and the answers are
-still right. The other seven exercises work offline after the first
-run.</p>
+<p><strong>Internet, only for the map behind the data.</strong>
+Rotterdam is drawn on top of OpenStreetMap. Without internet, that map
+is missing, but the data and the answers are still right. The other
+seven exercises work offline after the first run.</p>
 <p><strong>The program starts with a map.</strong> Nearly every exercise
 opens with a map that already works. Students fill in the methods, and
 the map changes. So they see at once if something is wrong.</p>
@@ -170,17 +169,15 @@ does the election map have one color?</a></td>
 <tr>
 <td>Where people live</td>
 <td><a href="../exercises/docs/level-2/1_election_map/election_map.html">Why
-does the election map have one color?</a>, <a href="../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html">Where
-do you put five ambulance stations?</a></td>
-<td><code>PopulationCell</code>, <code>ServicePoint</code>,
-<code>Region</code></td>
+does the election map have one color?</a></td>
+<td><code>VotingArea</code></td>
 </tr>
 <tr>
 <td>Cities and transport</td>
 <td><a href="../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html">What
 can you reach in Rotterdam in 15 minutes?</a></td>
 <td><code>StreetGraph</code>, <code>TravelMode</code>,
-<code>Isochrone</code></td>
+<code>Isochrone</code>, <code>ServicePoint</code></td>
 </tr>
 <tr>
 <td>Trade, and how places depend on each other</td>
@@ -217,6 +214,11 @@ does the rain from the Ardennes reach Maastricht?</a> They are about
 coasts, rivers and floods, and they were here before, so there is a gap
 in the numbers of level 2. How much water is a shower? is a short
 exercise to begin with.</p>
+<p><strong>In JQuanta Health:</strong> <a href="https://jquanta.dev/health/exercises/docs/level-2/3_ambulance_stations/ambulance_stations.html">Where
+do you put five ambulance stations?</a> was here before as well. It is
+about where people live, and how far they are from help. The long way
+around Africa is a good start for it: in both, you have to go
+around.</p>
 <h2 id="choose-an-exercise">Choose an exercise</h2>
 <p>Short on time? After the step in the last column, students have the
 answer to the main question.</p>
@@ -282,13 +284,6 @@ does the election map have one color?</a></td>
 <td>Step 3</td>
 </tr>
 <tr>
-<td><a href="../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html">2.
-Where do you put five ambulance stations?</a></td>
-<td>Where people live, distance to help, water in the way</td>
-<td>A method that takes a method, searching for the best, averages</td>
-<td>Step 3</td>
-</tr>
-<tr>
 <td><a href="../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.html">4.
 How does the world vote?</a></td>
 <td>Electoral systems, countries and people, patterns on a map</td>
@@ -343,8 +338,6 @@ vote? It is about the math behind the rules</li>
 <li>How much water is a shower? before <a href="https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html">When
 does the rain from the Ardennes reach Maastricht?</a>, in JQuanta
 Climate</li>
-<li>Where do you put five ambulance stations? before What can you reach
-in Rotterdam in 15 minutes?</li>
 <li><a href="https://jquanta.dev/maths/exercises/docs/level-3/1_the_bridges/the_bridges.html">The
 bridges of Königsberg</a>, in JQuanta Maths, before What can you reach
 in Rotterdam in 15 minutes?, if networks are new</li>
@@ -389,12 +382,6 @@ much water came down</td>
 all the floor, and the others one corner. Then compare the floor with
 the votes</td>
 <td>Tape, a floor</td>
-</tr>
-<tr>
-<td>Where do you put five ambulance stations?</td>
-<td>Choose two places in school for the first aid kit. Walk, and measure
-who is the farthest away</td>
-<td>A map of the school, a stopwatch</td>
 </tr>
 <tr>
 <td>How does the world vote?</td>
@@ -478,9 +465,6 @@ something else?</li>
 <li><strong>The long way around Africa, step 6:</strong> you are the
 captain. Do you choose the short way, the fast way, or the way with the
 least fuel? Who has to agree?</li>
-<li><strong>Where do you put five ambulance stations?, step 6:</strong>
-three plans, and each one wins at its own game. Which one is fair? Who
-should decide?</li>
 <li><strong>How does the world vote?, step 3:</strong> you start a new
 country. Which of the six ways do you choose, and what do you lose with
 it?</li>
