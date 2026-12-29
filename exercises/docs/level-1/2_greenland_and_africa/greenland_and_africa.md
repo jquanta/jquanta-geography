@@ -323,4 +323,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The ball in Google Maps:** [Engadget, 3 August 2018](https://www.engadget.com/2018/08/03/google-maps-globe-mode/).
 - **The formulas of the maps:** John P. Snyder, [Map Projections: A Working Manual](https://doi.org/10.3133/pp1395), a free book of the U.S. Geological Survey.
 
-**Next:** [Why does the election map have one color?](../../level-2/1_election_map/election_map.md), about a map that is right and still fools you. It is the first exercise of level 2.
+**Next:** [Continents that fit](../3_continents_that_fit/continents_that_fit.md), about land that moves, very slowly.

@@ -1,6 +1,6 @@
 # For teachers: choose a geography exercise
 
-**Nine exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
+**Ten exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -17,7 +17,7 @@
 
 **The data are real.** Students work with the votes of 3,113 areas, the streets of Rotterdam and the rain of July 2021. The data are in the download, and they don't change: everybody gets the same answers, also next year. [The table on GitHub](https://github.com/jquanta/jquanta-geography#real-data) shows who made them, and what you may do with them.
 
-**Internet, only for the map behind the data.** The ambulance stations, the storm, Rotterdam and the rain are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other five exercises work offline after the first run.
+**Internet, only for the map behind the data.** The ambulance stations, the storm, Rotterdam and the rain are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other six exercises work offline after the first run.
 
 **The program starts with a map.** Every exercise opens with a map that already works. Students fill in the methods, and the map changes. So they see at once if something is wrong.
 
@@ -36,6 +36,7 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 | Trade, and how places depend on each other | [The long way around Africa](../exercises/docs/level-1/1_around_africa/around_africa.md) | `ShippingRoute` |
 | Rivers and floods | [When does the rain from the Ardennes reach Maastricht?](../exercises/docs/level-3/2_rain_to_maastricht/rain_to_maastricht.md) | `Watershed` |
 | Coasts and the rising sea | [Which part of the Netherlands is below the storm?](../exercises/docs/level-2/3_below_the_storm/below_the_storm.md) | `ElevationGrid` |
+| Plates that move, and how science changes its mind | [Continents that fit](../exercises/docs/level-1/3_continents_that_fit/continents_that_fit.md) | `TectonicPlate`, `DeepTime` |
 | **Not yet** | Migration, food and health, tourism, resources, rich and poor countries, deserts and other extreme places, volcanoes. For earthquakes, there is [Where was the earthquake?](https://jquanta.dev/physics/exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.html) in JQuanta Physics |  |
 
 ## Choose an exercise
@@ -48,6 +49,7 @@ Short on time? After the step in the last column, students have the answer to th
 |---|---|---|---|
 | [1. The long way around Africa](../exercises/docs/level-1/1_around_africa/around_africa.md) | Trade routes, canals and straits, distances on a round Earth | Methods, a `for` loop, units, a chart | Step 3 |
 | [2. Why does Greenland look as big as Africa?](../exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md) | Latitude, projections, which map fits which question | A loop in a loop, counting, a chart. The cosine is given | Step 4 |
+| [3. Continents that fit](../exercises/docs/level-1/3_continents_that_fit/continents_that_fit.md) | Plates, their speed, and how to measure millions of years | Methods, a `for` loop, units, a map | Step 4 |
 
 ### Level 2: from about 15 years old
 
@@ -69,6 +71,7 @@ Short on time? After the step in the last column, students have the answer to th
 **Do these first:** it helps to do
 
 - The long way around Africa before Why does Greenland look as big as Africa?
+- The long way around Africa before Continents that fit, if distances on a round Earth are new
 - Why does Greenland look as big as Africa? before Why does the election map have one color? Both are about maps that fool you
 - Why does the election map have one color? before Who draws the borders? They use the same counties and the same votes
 - [Who won the vote?](https://jquanta.dev/maths/exercises/docs/level-2/8_who_won_the_vote/who_won_the_vote.html), in JQuanta Maths, before or after How does the world vote? It is about the math behind the rules
@@ -81,6 +84,7 @@ Short on time? After the step in the last column, students have the answer to th
 |---|---|---|
 | The long way around Africa | Pull a string tight over a globe, from Rotterdam to Singapore. Then lay it along the way of the ship | A globe, string |
 | Why does Greenland look as big as Africa? | Draw a face on an orange, peel it, and press the peel flat | Oranges, a pen |
+| Continents that fit | Cut Africa and South America out of a paper map, and fit them. Then push them over the table, one millimeter for every million years | An old map, scissors |
 | Why does the election map have one color? | Vote about something small, such as a snack. Give one group nearly all the floor, and the others one corner. Then compare the floor with the votes | Tape, a floor |
 | Where do you put five ambulance stations? | Choose two places in school for the first aid kit. Walk, and measure who is the farthest away | A map of the school, a stopwatch |
 | Which part of the Netherlands is below the storm? | Make a landscape with a deep hole behind a wall. Fill the tray with water, slowly, and see when the hole gets wet | A tray, clay, water |
@@ -101,6 +105,7 @@ The three exercises about elections aren't about who should have won. They work 
 
 - **The long way around Africa, step 5:** the ship goes 1.42 times as fast. Why does it need 2.83 times as much fuel for the whole trip?
 - **Why does Greenland look as big as Africa?, step 5:** why can't you find the North Pole on this map?
+- **Continents that fit, step 4:** your program doesn't stop when the continents touch. What else does it not know?
 - **Which part of the Netherlands is below the storm?, step 2:** why does one meter matter so much here, and hardly in a country with mountains?
 - **How does the world vote?, step 3:** nearly half of these people live under "the most votes win". How many of them live in one single country?
 - **Who draws the borders?, step 5:** Harris has 43% of the votes. Why does she win nothing on nearly every random map?
@@ -109,6 +114,7 @@ The three exercises about elections aren't about who should have won. They work 
 
 **Can you trust the map?**
 
+- **Continents that fit, step 6:** Wegener had the right idea, with a wrong number. When may you believe somebody like that?
 - **Why does Greenland look as big as Africa?, step 6:** which map would you hang in your classroom, and why?
 - **Why does the election map have one color?, step 5:** every color on the first map is right. Can a map with only right colors still give you a wrong idea?
 - **Why does the election map have one color?, step 3:** find a map in the news. Does the color stand for land, or for people?
