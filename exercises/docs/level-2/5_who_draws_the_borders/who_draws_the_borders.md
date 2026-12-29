@@ -266,4 +266,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Wasted votes and the 7%:** [Efficiency gap](https://en.wikipedia.org/wiki/Efficiency_gap) on Wikipedia.
 - **The 20,000 maps of Pennsylvania:** [States of Disarray](https://arxiv.org/html/2503.13521v1), a study from 2025.
 
-**Next:** [What can you reach in Rotterdam in 15 minutes?](../../level-3/1_fifteen_minutes/fifteen_minutes.md), about the streets of a city, a bridge that closes, and an idea that came up on a café terrace.
+**Next:** [The same votes, another parliament](../6_another_parliament/another_parliament.md), about a real election, counted with the rules of other countries.

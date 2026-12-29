@@ -19,6 +19,7 @@
         <maven.compiler.release>25</maven.compiler.release>
         <djunits.version>6.1.0</djunits.version>
         <jquanta-common.version>0.6.1</jquanta-common.version>
+        <jquanta-maths.version>0.2.0</jquanta-maths.version>
     </properties>
 
     <dependencyManagement>
@@ -32,6 +33,11 @@
                 <groupId>dev.jquanta</groupId>
                 <artifactId>jquanta-common</artifactId>
                 <version>${jquanta-common.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>dev.jquanta</groupId>
+                <artifactId>jquanta-maths</artifactId>
+                <version>${jquanta-maths.version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
