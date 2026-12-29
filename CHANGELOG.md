@@ -12,6 +12,7 @@ The first version, with real data and maps of the whole world.
 
 - [The long way around Africa](https://jquanta.dev/geography/exercises/docs/level-1/1_around_africa/around_africa.html): the short way from Rotterdam to Singapore became dangerous. How much longer is the way around Africa, and what does it take to be there just as quickly?
 - [Why does Greenland look as big as Africa?](https://jquanta.dev/geography/exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.html): measure both of them on three maps, and find out why Gerardus Mercator drew the world like this.
+- [Continents that fit](https://jquanta.dev/geography/exercises/docs/level-1/3_continents_that_fit/continents_that_fit.html): move Brazil back to Africa, find out when they were one, and why nobody believed Alfred Wegener.
 - [Why does the election map have one color?](https://jquanta.dev/geography/exercises/docs/level-2/1_election_map/election_map.html): the map of the American election of 2024 is nearly red, but the votes were almost equal. Make two maps that show the voters.
 - [Where do you put five ambulance stations?](https://jquanta.dev/geography/exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html): choose five places in Zeeland, let the computer try to beat you, and find out that the best plan isn't fair to everybody.
 - [Which part of the Netherlands is below the storm?](https://jquanta.dev/geography/exercises/docs/level-2/3_below_the_storm/below_the_storm.html): take away all dikes, let the sea run over a map with real heights, and move the sea up and down with a slider.
@@ -34,3 +35,4 @@ The first version, with real data and maps of the whole world.
 - `ElevationGrid` is a country in squares, with the height of the land and the people who live there: ask for the neighbors of a square, and let the water run from the open sea.
 - `StreetGraph` is a city full of streets, with a `RoadSegment` for every piece of a street: read it from two files, ask who may go where, and close a street. `Isochrone` makes a map of the times that you calculated, and tells how large the area is.
 - `Watershed` is the land around a river, with the rain of every hour: read it from two files, let the storm come later, or stop the rain at the hour until which you know it.
+- `TectonicPlate` moves a place or a whole continent, for millions of years. Ten plates are ready. `DeepTime` counts in millions of years.
