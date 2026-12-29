@@ -98,7 +98,7 @@ while (!toVisit.isEmpty()) {
 }
 ```
 
-`seen.add` gives you `false` if the county was in the set already. In the same way, the sea found its way in [Which part of the Netherlands is below the storm?](../3_below_the_storm/below_the_storm.md).
+`seen.add` gives you `false` if the county was in the set already. In the same way, the sea found its way in [Which part of the Netherlands is below the storm?](https://jquanta.dev/climate/exercises/docs/level-2/2_below_the_storm/below_the_storm.html), in JQuanta Climate.
 
 </details>
 
