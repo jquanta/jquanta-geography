@@ -289,4 +289,11 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **New York to San Francisco:** the [distances between ports](https://nauticalcharts.noaa.gov/publications/docs/distances.pdf) of NOAA, from the United States, give 5,288 nautical miles through Panama, or 9,793 kilometers.
 - **The land on the map:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
 
+## Go on in JQuanta Health
+
+The short way isn't always possible. In [JQuanta Health](https://jquanta.dev/health/), that can cost somebody's life:
+
+- [Where do you put five ambulance stations?](https://jquanta.dev/health/exercises/docs/level-2/3_ambulance_stations/ambulance_stations.html): Zeeland is full of water, and an ambulance can't swim. You choose the places, and then the computer tries to beat you.
+- [How far is the nearest intensive care?](https://jquanta.dev/health/exercises/docs/level-2/4_the_nearest_icu/the_nearest_icu.html): divide a whole country over its hospitals, with the bridges and tunnels that are really there.
+
 **Next:** [Why does Greenland look as big as Africa?](../2_greenland_and_africa/greenland_and_africa.md), about maps that lie.

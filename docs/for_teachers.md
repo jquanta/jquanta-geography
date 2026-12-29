@@ -1,6 +1,6 @@
 # For teachers: choose a geography exercise
 
-**Nine exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
+**Eight exercises in which students answer a question about the world, with real data and a program of their own. This page helps you choose one, prepare it and discuss it.**
 
 **Read first:** [For teachers and parents](https://jquanta.dev/docs/for_teachers.html) has everything that is the same for every subject: how you can help, how to install it, and what the three levels mean.
 
@@ -17,7 +17,7 @@
 
 **The data are real.** Students work with the votes of 3,113 areas, the streets of Rotterdam and the parliaments of 171 countries. The data are in the download, and they don't change: everybody gets the same answers, also next year. [The table on GitHub](https://github.com/jquanta/jquanta-geography#real-data) shows who made them, and what you may do with them.
 
-**Internet, only for the map behind the data.** The ambulance stations and Rotterdam are drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other seven exercises work offline after the first run.
+**Internet, only for the map behind the data.** Rotterdam is drawn on top of OpenStreetMap. Without internet, that map is missing, but the data and the answers are still right. The other seven exercises work offline after the first run.
 
 **The program starts with a map.** Nearly every exercise opens with a map that already works. Students fill in the methods, and the map changes. So they see at once if something is wrong.
 
@@ -31,14 +31,16 @@ The topics in this table are close to those of the [IB Diploma](https://ibo.org/
 |---|---|---|
 | Maps, and how they can fool you | [Why does Greenland look as big as Africa?](../exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md), [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `VotingArea`. The maps are in JQuanta Common |
 | Politics, elections and power | [How does the world vote?](../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.md), [Who draws the borders?](../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.md), [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `Parliament`, `ElectoralSystem`, `VotingArea` |
-| Where people live | [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md), [Where do you put five ambulance stations?](../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | `PopulationCell`, `ServicePoint`, `Region` |
-| Cities and transport | [What can you reach in Rotterdam in 15 minutes?](../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | `StreetGraph`, `TravelMode`, `Isochrone` |
+| Where people live | [Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | `VotingArea` |
+| Cities and transport | [What can you reach in Rotterdam in 15 minutes?](../exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.md) | `StreetGraph`, `TravelMode`, `Isochrone`, `ServicePoint` |
 | Trade, and how places depend on each other | [The long way around Africa](../exercises/docs/level-1/1_around_africa/around_africa.md) | `ShippingRoute` |
 | Rivers and rain | [How much water is a shower?](../exercises/docs/level-1/4_how_much_water_is_a_shower/how_much_water_is_a_shower.md) | The types `Area`, `Length` and `Volume` are in DJUnits |
 | Plates that move, and how science changes its mind | [Continents that fit](../exercises/docs/level-1/3_continents_that_fit/continents_that_fit.md) | `TectonicPlate`, `DeepTime` |
 | **Not yet** | Migration, food and health, tourism, resources, rich and poor countries, deserts and other extreme places, volcanoes. For earthquakes, there is [Where was the earthquake?](https://jquanta.dev/physics/exercises/docs/level-2/15_where_was_the_earthquake/where_was_the_earthquake.html) in JQuanta Physics |  |
 
 **In JQuanta Climate:** [Which part of the Netherlands is below the storm?](https://jquanta.dev/climate/exercises/docs/level-2/2_below_the_storm/below_the_storm.html) and [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html) They are about coasts, rivers and floods, and they were here before, so there is a gap in the numbers of level 2. How much water is a shower? is a short exercise to begin with.
+
+**In JQuanta Health:** [Where do you put five ambulance stations?](https://jquanta.dev/health/exercises/docs/level-2/3_ambulance_stations/ambulance_stations.html) was here before as well. It is about where people live, and how far they are from help. The long way around Africa is a good start for it: in both, you have to go around.
 
 ## Choose an exercise
 
@@ -58,7 +60,6 @@ Short on time? After the step in the last column, students have the answer to th
 | Exercise | Geography | Java | Stop after |
 |---|---|---|---|
 | [1. Why does the election map have one color?](../exercises/docs/level-2/1_election_map/election_map.md) | Maps with data, land and people | A list of objects, adding up with a condition | Step 3 |
-| [2. Where do you put five ambulance stations?](../exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | Where people live, distance to help, water in the way | A method that takes a method, searching for the best, averages | Step 3 |
 | [4. How does the world vote?](../exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.md) | Electoral systems, countries and people, patterns on a map | A list of objects, an `enum`, the nearest one, chance | Step 3 |
 | [5. Who draws the borders?](../exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.md) | Districts, gerrymandering, how to measure if it is fair | Maps, sets, a queue, a search with random steps | Step 3 |
 
@@ -76,7 +77,6 @@ Short on time? After the step in the last column, students have the answer to th
 - Why does the election map have one color? before Who draws the borders? They use the same counties and the same votes
 - [Who won the vote?](https://jquanta.dev/maths/exercises/docs/level-2/8_who_won_the_vote/who_won_the_vote.html), in JQuanta Maths, before or after How does the world vote? It is about the math behind the rules
 - How much water is a shower? before [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html), in JQuanta Climate
-- Where do you put five ambulance stations? before What can you reach in Rotterdam in 15 minutes?
 - [The bridges of Königsberg](https://jquanta.dev/maths/exercises/docs/level-3/1_the_bridges/the_bridges.html), in JQuanta Maths, before What can you reach in Rotterdam in 15 minutes?, if networks are new
 
 ## Do it for real
@@ -88,7 +88,6 @@ Short on time? After the step in the last column, students have the answer to th
 | Continents that fit | Cut Africa and South America out of a paper map, and fit them. Then push them over the table, one millimeter for every million years | An old map, scissors |
 | How much water is a shower? | Put a straight glass outside when it rains, and measure the millimeters. Then measure your schoolyard or a roof, and calculate how much water came down | A glass with straight sides, a ruler, a tape measure, rain |
 | Why does the election map have one color? | Vote about something small, such as a snack. Give one group nearly all the floor, and the others one corner. Then compare the floor with the votes | Tape, a floor |
-| Where do you put five ambulance stations? | Choose two places in school for the first aid kit. Walk, and measure who is the farthest away | A map of the school, a stopwatch |
 | How does the world vote? | Vote for a snack in groups of five, with three snacks to choose from. First, the most votes win in every group. Then count all votes together, and divide the snacks by them | Paper, pens, snacks |
 | Who draws the borders? | Sit in rows, and give everybody a red or a blue card: 9 red and 6 blue. Let two teams divide the same 15 people in 3 districts of 5, with a rope, each for their own color | Cards, a long rope |
 | What can you reach in Rotterdam in 15 minutes? | Walk for five minutes from school, each group in another direction. Draw where everybody was on one map | A map, a stopwatch |
@@ -123,7 +122,6 @@ The three exercises about elections aren't about who should have won. They work 
 **What would you choose?**
 
 - **The long way around Africa, step 6:** you are the captain. Do you choose the short way, the fast way, or the way with the least fuel? Who has to agree?
-- **Where do you put five ambulance stations?, step 6:** three plans, and each one wins at its own game. Which one is fair? Who should decide?
 - **How does the world vote?, step 3:** you start a new country. Which of the six ways do you choose, and what do you lose with it?
 - **Who draws the borders?, step 5:** who should draw the borders: politicians, judges, a group of citizens, or a computer?
 - **What can you reach in Rotterdam in 15 minutes?, step 6:** the bridge has to close for a repair. Whom do you help, and how?
