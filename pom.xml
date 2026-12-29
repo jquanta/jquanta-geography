@@ -5,7 +5,7 @@
 
     <groupId>dev.jquanta</groupId>
     <artifactId>jquanta-geography-parent</artifactId>
-    <version>0.1.0</version>
+    <version>0.2.0-SNAPSHOT</version>
     <name>JQuanta Geography</name>
     <packaging>pom</packaging>
 
