@@ -6,6 +6,7 @@
 |---|---|---|
 | [The long way around Africa](exercises/docs/level-1/1_around_africa/around_africa.md) | 1 | The short way to Asia became dangerous. How much longer is the way around Africa, and how much more fuel does it take? |
 | [Why does Greenland look as big as Africa?](exercises/docs/level-1/2_greenland_and_africa/greenland_and_africa.md) | 1 | On the map, they are equally large. How many times does Greenland really fit in Africa? |
+| [Continents that fit](exercises/docs/level-1/3_continents_that_fit/continents_that_fit.md) | 1 | Brazil fits into Africa, like two pieces of a puzzle. When did they break? |
 | [Why does the election map have one color?](exercises/docs/level-2/1_election_map/election_map.md) | 2 | The map is nearly red, but the votes were almost equal. How do you draw voters instead of land? |
 | [Where do you put five ambulance stations?](exercises/docs/level-2/2_ambulance_stations/ambulance_stations.md) | 2 | Zeeland is full of water, and an ambulance can't swim. Which five places save the most people, and is that fair? |
 | [Which part of the Netherlands is below the storm?](exercises/docs/level-2/3_below_the_storm/below_the_storm.md) | 2 | Millions of people live lower than the sea. Take away all dikes: how far does the water come? |
@@ -16,7 +17,7 @@
 
 - **Start:** open `exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java` and run it. You need Java 25 or newer.
 - **To check that everything works:** `./mvnw test` in a terminal, or `.\mvnw test` on Windows. You need only Java: it gets Maven for you.
-- **Library:** the folder `lib` knows the routes of ships, the votes of an election, the parliaments of the world, the way over land from one place to another, the height of the land, the streets of a city, and the rain around a river. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
+- **Library:** the folder `lib` knows the routes of ships, the votes of an election, the parliaments of the world, the way over land from one place to another, the height of the land, the streets of a city, the rain around a river, and the plates that carry the continents. [JQuanta Common](https://github.com/jquanta/jquanta-common) does the math on a round Earth, and draws the maps and the charts.
 - **Pages:** the [homepage](https://jquanta.dev/geography/) is `index.html`. There is also a page [for teachers](docs/for_teachers.md).
 - **After changing the text:** `sh exercises/docs/make-html.sh` makes the pages again.
 
