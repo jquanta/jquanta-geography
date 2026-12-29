@@ -6,6 +6,14 @@ Every version of JQuanta Geography, newest first. The version on top, with "Not 
 
 Not released yet.
 
+Two exercises about votes and power.
+
+### The exercises
+
+- [The same votes, another parliament](https://jquanta.dev/geography/exercises/docs/level-2/6_another_parliament/another_parliament.html): count the British votes of 2024 with the rules of the Netherlands, Germany, Denmark, Spain and Scotland, and let a party lose a seat because the parliament grows.
+- [How strong is Luxembourg in the European Union?](https://jquanta.dev/geography/exercises/docs/level-3/2_how_strong_is_luxembourg/how_strong_is_luxembourg.html): count how often a country really decides, in 1958 and today, and find out who can say no.
+- The exercises use JQuanta Maths now, for the rules of these votes.
+
 ## 0.1.0 (29 December 2026)
 
 The first version, with real data and maps of the whole world.
