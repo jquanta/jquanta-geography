@@ -286,4 +286,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Why red and blue:** [Red states and blue states](https://en.wikipedia.org/wiki/Red_states_and_blue_states) on Wikipedia.
 - **The map of Karim Douïeb:** [Core77, 15 October 2019](https://www.core77.com/posts/90771/A-Great-Example-of-Better-Data-Visualization-This-Voting-Map-GIF).
 
-**Next:** [Where do you put five ambulance stations?](../2_ambulance_stations/ambulance_stations.md), about people, water, and what is fair.
+**Next:** [How does the world vote?](../4_how_the_world_votes/how_the_world_votes.md), about 171 parliaments, and a question with two answers.

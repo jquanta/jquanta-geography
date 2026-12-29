@@ -19,7 +19,7 @@ public final class Resources {
 
     /// All lines, without the spaces around them.
     ///
-    /// @param file such as "/data/netherlands/openstreetmap/villages_zeeland.csv"
+    /// @param file such as "/data/netherlands/openstreetmap/rotterdam_shops.csv"
     /// @throws IllegalArgumentException if the file doesn't exist
     public static List<String> lines(String file) {
         try (InputStream stream = Resources.class.getResourceAsStream(file)) {

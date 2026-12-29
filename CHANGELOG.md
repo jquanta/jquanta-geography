@@ -15,11 +15,11 @@ The first version, with real data and maps of the whole world.
 - [Continents that fit](https://jquanta.dev/geography/exercises/docs/level-1/3_continents_that_fit/continents_that_fit.html): move Brazil back to Africa, find out when they were one, and why nobody believed Alfred Wegener.
 - [How much water is a shower?](https://jquanta.dev/geography/exercises/docs/level-1/4_how_much_water_is_a_shower/how_much_water_is_a_shower.html): turn millimeters of rain into bathtubs and swimming pools, for a schoolyard and for the valley of the Vesdre in July 2021.
 - [Why does the election map have one color?](https://jquanta.dev/geography/exercises/docs/level-2/1_election_map/election_map.html): the map of the American election of 2024 is nearly red, but the votes were almost equal. Make two maps that show the voters.
-- [Where do you put five ambulance stations?](https://jquanta.dev/geography/exercises/docs/level-2/2_ambulance_stations/ambulance_stations.html): choose five places in Zeeland, let the computer try to beat you, and find out that the best plan isn't fair to everybody.
 - [How does the world vote?](https://jquanta.dev/geography/exercises/docs/level-2/4_how_the_world_votes/how_the_world_votes.html): put 171 parliaments on the map, find out why "the most common way" has two answers, and check if neighbors vote in the same way.
 - [Who draws the borders?](https://jquanta.dev/geography/exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.html): let another party win in Iowa without changing one vote, and find out with thousands of random maps how to catch somebody who does that.
 - [What can you reach in Rotterdam in 15 minutes?](https://jquanta.dev/geography/exercises/docs/level-3/1_fifteen_minutes/fifteen_minutes.html): write the algorithm of Dijkstra, let it loose on the streets of Rotterdam, on foot, by bike and by car, and close a bridge.
 - Two exercises about floods are now in [JQuanta Climate](https://jquanta.dev/climate/), with their data and their part of the library: Which part of the Netherlands is below the storm?, and When does the rain from the Ardennes reach Maastricht? The old links still work.
+- Where do you put five ambulance stations? is now in [JQuanta Health](https://jquanta.dev/health/), a new part about public health. The old address leads you there. The long way around Africa shows you how to go on.
 
 ### The website
 
@@ -31,6 +31,6 @@ The first version, with real data and maps of the whole world.
 - `ShippingRoute` is the way of a ship over the sea: read it from a file, ask how long it is, and check that it doesn't go over land.
 - `VotingArea` is a part of a country with its votes, such as a county: read a whole country from two files, and ask for its land, its outline and the votes for every candidate, or if it touches another area.
 - `Parliament` is the parliament of a country, with its place, its people and its `ElectoralSystem`: one of the six families of ways to choose it.
-- `Region` is a part of the Netherlands in squares of 500 by 500 meters, with the people who live there: read it from two files, and ask how far it is over land from a place to every square. `ServicePoint` is a place where help comes from, such as an ambulance station.
+- `ServicePoint` is a place where people get help or service, such as a school or a doctor.
 - `StreetGraph` is a city full of streets, with a `RoadSegment` for every piece of a street: read it from two files, ask who may go where, and close a street. `Isochrone` makes a map of the times that you calculated, and tells how large the area is.
 - `TectonicPlate` moves a place or a whole continent, for millions of years. Ten plates are ready. `DeepTime` counts in millions of years.
