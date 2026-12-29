@@ -217,4 +217,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **Wegener and Greenland:** [Physical Geology](https://opentextbc.ca/physicalgeologyh5p/chapter/alfred-wegener-the-father-of-plate-tectonics/), a free book by Steven Earle. For the real speed, it gives about 2.5 cm a year. Our plates give 1.7 cm, for the east coast of Greenland.
 - **The coasts:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
 
-**Next:** [Why does the election map have one color?](../../level-2/1_election_map/election_map.md), about a map that is right, and still fools you. It is the first exercise of level 2.
+**Next:** [How much water is a shower?](../4_how_much_water_is_a_shower/how_much_water_is_a_shower.md), about rain on your schoolyard, and on a whole valley.

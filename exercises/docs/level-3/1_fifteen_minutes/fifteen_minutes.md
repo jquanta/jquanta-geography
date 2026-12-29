@@ -360,4 +360,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **The bridge:** [Erasmusbrug](https://en.wikipedia.org/wiki/Erasmusbrug) on Wikipedia.
 - **The 15-minute city:** [15-minute city](https://en.wikipedia.org/wiki/15-minute_city) on Wikipedia.
 
-**Next:** [When does the rain from the Ardennes reach Maastricht?](../2_rain_to_maastricht/rain_to_maastricht.md), about the flood of 2021, and how early you could have known.
+**Next:** this is the last exercise about geography, for now. Do you want to go on with rivers? In JQuanta Climate, [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html) is about the flood of 2021, and how early you could have known.
