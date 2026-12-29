@@ -5,10 +5,10 @@ import jquanta.geography.Resources;
 
 import java.util.List;
 
-/// A place where people get help or service, or where it comes from: an ambulance station, a school or a library.
+/// A place where people get help or service, or where it comes from: a school, a shop or a doctor.
 ///
 /// ```
-/// ServicePoint goes = new ServicePoint("Goes", new GeoPlace(51.504, 3.889));
+/// ServicePoint school = new ServicePoint("School", new GeoPlace(51.917, 4.458));
 /// ```
 ///
 /// @param name  the name on the map
