@@ -355,4 +355,4 @@ Finished, or really stuck? There is a solution as well. Ask your parent or teach
 - **John Snow and the pump:** [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram) on Wikipedia.
 - **62 kilometers by road:** the route planner of [OpenStreetMap](https://www.openstreetmap.org/directions), on 26 December 2026.
 
-**Next:** [Which part of the Netherlands is below the storm?](../3_below_the_storm/below_the_storm.md), about a low country, a high sea, and the paint bucket of a drawing program.
+**Next:** [How does the world vote?](../4_how_the_world_votes/how_the_world_votes.md), about 171 parliaments, and a question with two answers.

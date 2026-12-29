@@ -1,5 +1,0 @@
-# A sea in the west, a dune, a low field behind it, a hill, and another country in the east
-w3 12 w1 x1
-w1 30 -15 80 x2
-w1 30 -15 -5 7 x1
-w1 2 30 30 x2
