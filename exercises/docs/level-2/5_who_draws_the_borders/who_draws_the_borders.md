@@ -11,7 +11,7 @@ In this exercise, you do it yourself, with real votes. You also find out how to 
 - **Level:** 2, from about 15 years old
 - **Geography:** districts, neighbors on a map, and how a border decides who wins
 - **Java:** maps, sets, a queue, and a search that sometimes takes a step back
-- **You get:** the 99 counties of Iowa with their votes, the real districts, and the search
+- **You get:** the 99 counties of Iowa with [their votes](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/mit-election-lab/votes_2024.csv), [the real districts](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/iowa-legislature/districts.csv), and the search
 
 Guess first: Kamala Harris got 43% of the votes in Iowa. How many of the 4 districts could she win, if you draw the borders?
 

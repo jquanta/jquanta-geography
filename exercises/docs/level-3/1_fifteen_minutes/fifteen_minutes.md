@@ -201,7 +201,7 @@ In 15 minutes, the car drives off our map in the west and the north. In reality,
 
 ## Step 4: what's in it for you?
 
-Square kilometers don't teach you anything, and you can't eat them. So count what is there: `SCHOOLS`, `SHOPS` with food, `DOCTORS` and `PARKS`.
+Square kilometers don't teach you anything, and you can't eat them. So count what is there: [`SCHOOLS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/netherlands/openstreetmap/rotterdam_schools.csv), [`SHOPS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/netherlands/openstreetmap/rotterdam_shops.csv) with food, [`DOCTORS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/netherlands/openstreetmap/rotterdam_doctors.csv) and [`PARKS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/netherlands/openstreetmap/rotterdam_parks.csv).
 
 1. Finish the method `count`, with `isochrone.reaches(place, longest)`.
 2. Make a table for the station: on foot, by bike and by car.

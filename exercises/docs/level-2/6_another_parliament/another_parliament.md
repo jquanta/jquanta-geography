@@ -35,7 +35,7 @@ The classes for voting are in the package `jquanta.maths.voting`, and `Fraction`
 
 Open `exercises/src/main/java/jquanta/geography/exercises/level2/AnotherParliament.java` and run it. You see every party, with its part of the seats and its part of the votes.
 
-`VOTES` is a `Tally`: all votes together. `REAL` is of the class `Seats`: the parliament that came out. You ask both of them in the same way:
+[`VOTES`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/united-kingdom/parliament/parties.csv) is a `Tally`: all votes together. `REAL` is of the class `Seats`: the parliament that came out. You ask both of them in the same way:
 
 ```java
 System.out.println(VOTES.of("Labour") + " votes");
@@ -157,7 +157,7 @@ So even with a list for the whole country, **where** your voters live can matter
 
 In Spain, every province has its own seats and its own lists. So a party can't add up its votes from the whole country. In every province, it needs at least 3%, and the seats go by D'Hondt.
 
-`REGIONS` has the 12 regions of the United Kingdom. Each `Region` has a name, a number of `districts` and its own `votes`.
+[`REGIONS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/united-kingdom/parliament/regions.csv) has the 12 regions of the United Kingdom. Each `Region` has a name, a number of `districts` and its own `votes`.
 
 1. Finish the method `spain`. Divide the seats of every region, and add them up. Every region gets as many seats as it has districts now.
 2. Compare it with the Netherlands. Which parties win a bit, and which parties lose a bit?

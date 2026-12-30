@@ -57,7 +57,7 @@ With the button `Equal area`:
 
 ## Step 2: how large are they really?
 
-`GREENLAND` and `AFRICA` are areas on the round Earth, so no map can fool them. `GREENLAND.area()` gives you the real size.
+[`GREENLAND`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/world/natural-earth/greenland.csv) and [`AFRICA`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/world/natural-earth/africa.csv) are areas on the round Earth, so no map can fool them. `GREENLAND.area()` gives you the real size.
 
 1. Print both sizes. The method `squareKilometers` is ready for you, to print them nicely.
 2. Finish the method `timesAsLarge`. How many times does Greenland fit in Africa?

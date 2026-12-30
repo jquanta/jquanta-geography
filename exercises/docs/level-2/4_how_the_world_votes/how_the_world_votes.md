@@ -34,7 +34,7 @@ The list comes from V-Dem, a project of thousands of experts who describe the ru
 
 Open `exercises/src/main/java/jquanta/geography/exercises/level2/HowTheWorldVotes.java` and run it. You see the world, still empty.
 
-`PARLIAMENTS` is a list. Every `Parliament` knows its `country()`, its `middle()`, its `people()` and its `system()`.
+[`PARLIAMENTS`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/world/v-dem/systems.csv) is a list. Every [`Parliament`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/elections/Parliament.java) knows its `country()`, its `middle()`, its `people()` and its `system()`.
 
 1. Finish the method `with`: only the parliaments with this electoral system.
 2. Finish the method `parliamentMap`. Give every parliament a circle, all of the same size, in the color of its system.
