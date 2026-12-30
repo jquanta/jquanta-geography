@@ -201,9 +201,10 @@ people live there.</p>
 <p>Open
 <code>exercises/src/main/java/jquanta/geography/exercises/level2/ElectionMap.java</code>
 and run it. You see the United States, without any color.</p>
-<p><code>COUNTIES</code> is a list with a <code>VotingArea</code> for
-every county. Such an area knows its name, its land, its outline, and
-its votes: <code>county.votes(TRUMP)</code>.</p>
+<p><code>COUNTIES</code> is a list with a <a href="https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/elections/VotingArea.java#L31"><code>VotingArea</code></a>
+for every county. Such an area knows its name, its land, its outline,
+and <a href="https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/mit-election-lab/votes_2024.csv">its
+votes</a>: <code>county.votes(TRUMP)</code>.</p>
 <ol type="1">
 <li>Finish the method <code>winner</code>: <code>TRUMP</code> or
 <code>HARRIS</code>, who has the most votes in this county?</li>
