@@ -17,6 +17,10 @@ Two exercises about votes and power.
 - All exercises are clearer now. Each one starts with a question that you can guess, and ends with how sure the answer is. Every extra challenge has an answer, with new ones such as a neat map that is still unfair, a new country in the European Union that makes Luxembourg stronger, and what a threshold does to a parliament.
 - Seven pictures don't give away the answer anymore, or are easier to read.
 
+### Uses
+
+- JQuanta Common 0.7.0. The maps and charts work as before.
+
 ## 0.1.0 (29 December 2026)
 
 The first version, with real data and maps of the whole world.
