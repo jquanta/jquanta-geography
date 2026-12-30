@@ -216,9 +216,10 @@ lines for you.</p>
 <code>exercises/src/main/java/jquanta/geography/exercises/level2/AnotherParliament.java</code>
 and run it. You see every party, with its part of the seats and its part
 of the votes.</p>
-<p><code>VOTES</code> is a <code>Tally</code>: all votes together.
-<code>REAL</code> is of the class <code>Seats</code>: the parliament
-that came out. You ask both of them in the same way:</p>
+<p><a href="https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/united-kingdom/parliament/parties.csv"><code>VOTES</code></a>
+is a <code>Tally</code>: all votes together. <code>REAL</code> is of the
+class <code>Seats</code>: the parliament that came out. You ask both of
+them in the same way:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode java"><code class="sourceCode java"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>VOTES<span class="op">.</span><span class="fu">of</span><span class="op">(</span><span class="st">&quot;Labour&quot;</span><span class="op">)</span> <span class="op">+</span> <span class="st">&quot; votes&quot;</span><span class="op">);</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>REAL<span class="op">.</span><span class="fu">of</span><span class="op">(</span><span class="st">&quot;Labour&quot;</span><span class="op">)</span> <span class="op">+</span> <span class="st">&quot; seats&quot;</span><span class="op">);</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="bu">System</span><span class="op">.</span><span class="fu">out</span><span class="op">.</span><span class="fu">println</span><span class="op">(</span>REAL<span class="op">.</span><span class="fu">total</span><span class="op">()</span> <span class="op">+</span> <span class="st">&quot; seats in all&quot;</span><span class="op">);</span></span></code></pre></div>
@@ -459,9 +460,10 @@ your voters live can matter.</p>
 <p>In Spain, every province has its own seats and its own lists. So a
 party can&#39;t add up its votes from the whole country. In every province,
 it needs at least 3%, and the seats go by D&#39;Hondt.</p>
-<p><code>REGIONS</code> has the 12 regions of the United Kingdom. Each
-<code>Region</code> has a name, a number of <code>districts</code> and
-its own <code>votes</code>.</p>
+<p><a href="https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/united-kingdom/parliament/regions.csv"><code>REGIONS</code></a>
+has the 12 regions of the United Kingdom. Each <code>Region</code> has a
+name, a number of <code>districts</code> and its own
+<code>votes</code>.</p>
 <ol type="1">
 <li>Finish the method <code>spain</code>. Divide the seats of every
 region, and add them up. Every region gets as many seats as it has

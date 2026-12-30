@@ -27,7 +27,7 @@ So we use another idea. A country is strong if it often **decides**: with that c
 
 Open `exercises/src/main/java/jquanta/geography/exercises/level3/HowStrongIsLuxembourg.java` and run it. You see the 27 countries, with their people and their seats, and an empty map of Europe. In step 4, you put the countries on it.
 
-`COUNCIL_1958` has the votes of every country, and `NEEDED_1958` is 12.
+[`COUNCIL_1958`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/java/jquanta/geography/exercises/level3/HowStrongIsLuxembourg.java#L34-L35) has the votes of every country, and `NEEDED_1958` is 12.
 
 1. Finish the method `passes`: do these countries have enough votes together?
 2. Try it. Do Germany, France, Belgium and Luxembourg have enough?
@@ -96,7 +96,7 @@ There was a second rule. If the proposal didn't come from the European Commissio
 
 In 1973, three countries joined: the United Kingdom, Denmark and Ireland. All countries got new votes, and they needed 41 of the 58. Luxembourg got 2 votes. So its part went down, from 1 of 17 to 2 of 58.
 
-1. Calculate the power with `COUNCIL_1973` and `NEEDED_1973`.
+1. Calculate the power with [`COUNCIL_1973`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/java/jquanta/geography/exercises/level3/HowStrongIsLuxembourg.java#L39-L40) and `NEEDED_1973`.
 2. What happened to Luxembourg?
 
 <details>
@@ -214,7 +214,7 @@ There is another way to block: with many small countries. If 13 are against, onl
 
 ## Step 6: the parliament
 
-The European Union has a parliament too, with 720 members. People choose them themselves. Every country has a fixed number of seats, in `PARLIAMENT`. The rule: at least 6, at most 96, and a member from a large country speaks for more people than a member from a small one.
+The European Union has a parliament too, with 720 members. People choose them themselves. Every country has a fixed number of seats, in [`PARLIAMENT`](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/europe/european-union/countries.csv). The rule: at least 6, at most 96, and a member from a large country speaks for more people than a member from a small one.
 
 1. Finish the method `peopleForASeat`. Compare Germany and Luxembourg.
 2. Divide the 720 seats again, only by people, with `DivisorMethod.SAINTE_LAGUE`. How many does Luxembourg get?
