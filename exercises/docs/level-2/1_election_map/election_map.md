@@ -2,7 +2,7 @@
 
 **After an election, the map of the country is nearly red. But the votes were almost equal. Who is right, the map or the votes?**
 
-![Two bars. Of the land, 88% is red and 12% is blue. Of the votes, 50% is red, 48% is blue and 2% is gray, for the others](land_and_votes.svg)
+![A small country with 8 counties, shown twice. On the left, its map: 6 counties are red and 2 are blue. On the right, its votes: 12 red dots and 11 blue dots](land_and_votes.svg)
 
 On 5 November 2024, more than 155 million people in the United States voted for a new president. That night, a map was on every screen. It was red from left to right, with a few blue spots.
 
@@ -13,8 +13,6 @@ Was it that clear? Donald Trump won, but he got only a bit more votes than Kamal
 - **Java:** lists of objects, adding up with a condition, the radius of a circle, and colors
 - **You get:** the outlines and the votes of 3,113 areas, and an empty map
 
-Guess first: which part of the map is red, and which part of the votes was for Trump?
-
 ## The geography: a map colors land, not people
 
 The United States has 50 states, and most states are divided into **counties**. A county is a bit like a large municipality. There are more than 3,000 of them.
@@ -22,6 +20,10 @@ The United States has 50 states, and most states are divided into **counties**. 
 On the map of an election, every county gets the color of the candidate with the most votes there. In the United States, red is for the Republican Party of Trump, and blue for the Democratic Party of Harris. That's only a habit, since the election of 2000. Before that, it was often the other way around.
 
 Such a map is called a **choropleth map**: every area gets one color, for one number. It is a good map, as long as you remember one thing. A large area gets a lot of color, no matter how many people live there.
+
+The picture at the top shows it for a small country that doesn't exist. Its map is mostly red, and its votes are almost equal.
+
+**Guess first:** on this map, you don't see the people who voted for Harris in a red county, or for Trump in a blue one. How many voters is that: **1 out of 10**, **1 out of 5**, or **more than 1 out of 3**?
 
 ## Step 1: color the map
 
@@ -216,7 +218,7 @@ Finish the method `votesInCountiesOf`. How many people voted for Harris in a red
 <details>
 <summary>The answer</summary>
 
-**28.1 million** people voted for Harris in a red county, and **27.8 million** people voted for Trump in a blue one. It's almost the same. Together, that is more than one third of all voters, and the first map shows none of them.
+**28.1 million** people voted for Harris in a red county, and **27.8 million** people voted for Trump in a blue one. It's almost the same. Together, that is **more than 1 out of 3** voters, and the first map shows none of them. Did you guess that?
 
 </details>
 
@@ -232,20 +234,39 @@ You see the same trick, often by accident, on maps about illnesses, money or the
 
 - **From real sources:** the votes for every county, its outline and its land. If you add up all counties, you miss about 5,000 of the 155 million votes that are in the official results.
 - **Our choice:** 100 by 100 meters for a vote. With more land, all circles grow, and they cover each other more. The borders of the five groups are our choice too.
-- **Left out:**
-  - **How a president really wins.** Not with land, and not with the most votes in the whole country either. Every state has a number of **electors**, 538 together. In 48 states and in Washington, D.C., the winner gets all of them. Trump got 312, and Harris 226.
-  - **The parts of Alaska.** Alaska doesn't count its votes in the way of the counties, so here it is one large area. That matters for the land: it is 16% of the whole country. See the extra challenges.
-  - **People who didn't vote.** Children, people who stayed at home, and people who weren't allowed to vote aren't on any of these maps.
+
+**Left out:**
+
+- **How a president really wins.** Not with land, and not with the most votes in the whole country either. Every state has a number of **electors**, 538 together. In 48 states and in Washington, D.C., the winner gets all of them. Trump got 312, and Harris 226.
+- **The parts of Alaska.** Alaska doesn't count its votes in the way of the counties, so here it is one large area. That matters for the land: it is 16% of the whole country. See the extra challenges.
+- **People who didn't vote.** Children, people who stayed at home, and people who weren't allowed to vote aren't on any of these maps.
+
+These are votes that people counted, so the numbers are nearly exact. Only the drawing can fool you.
 
 ## Extra challenges
 
-- **Half of the votes.** Start with the county with the most votes, then the next one, and so on. How many counties do you need for half of all votes?
-- **Without Alaska.** Leave Alaska out, and calculate the land again. Does it change the story?
-- **Whole states.** Give every state one color. In how many states did each of them get the most votes?
-- **Your own country.** Find the results of an election in your own country, for every town. Is there a color that looks larger than it is?
+**Half of the votes.** Start with the county with the most votes, then the next one, and so on. How many counties do you need for half of all votes?
 
 <details>
-<summary>Hint: whole states</summary>
+<summary>The answer</summary>
+
+**160 counties**, only 5% of them. The other 2,953 counties have the other half.
+
+</details>
+
+**Without Alaska.** Leave Alaska out, and calculate the land again. Does it change the story?
+
+<details>
+<summary>The answer</summary>
+
+Hardly. Trump has 85.5% of the land, and Harris 14.5%.
+
+</details>
+
+**Whole states.** Give every state one color. In how many states did each of them get the most votes?
+
+<details>
+<summary>Hint</summary>
 
 `county.state()` is the name of the state. This gives you a list of all states:
 
@@ -266,17 +287,26 @@ List<VotingArea> own = COUNTIES.stream()
 </details>
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Half of the votes:** 160 counties, only 5% of them. The other 2,953 counties have the other half.
-- **Without Alaska:** 85.5% and 14.5% of the land. The story stays the same.
-- **Whole states:** Trump 31, and Harris 20 with Washington, D.C., which isn't a state. So the map with states is less red than the map with counties.
+Trump **31**, and Harris **20** with Washington, D.C., which isn't a state. So the map with states is less red than the map with counties.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Your own country.** Find the results of an election in your own country, for every town. Is there a color that looks larger than it is?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+It depends on your country. In many countries, a few cities have a lot of people on little land. So a party that is strong in the cities looks too small on the map, and a party that is strong in the countryside looks too large.
+
+To be sure, do what you did in step 2: compare its part of the land with its part of the votes.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The votes:** MIT Election Data and Science Lab, [County Presidential Election Returns 2000-2024](https://doi.org/10.7910/DVN/VOQCHQ), free for everybody.
 - **The outlines and the land of the counties:** [U.S. Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html).

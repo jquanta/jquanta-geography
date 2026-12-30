@@ -1,19 +1,17 @@
 # Why does Greenland look as big as Africa?
 
-**On many maps of the world, Greenland is as large as Africa. Is that true? And if it isn't, why does somebody draw it like that?**
+**On many maps of the world, Greenland looks as large as Africa. It isn't, by far. Why would anybody draw a map like that?**
 
-![Two pictures next to each other. Left, on the map, Greenland and Africa are equally large. Right, in reality, Africa is still as large, and Greenland is only a small patch next to it](two_sizes.svg)
+![Two pictures next to each other. Left, on the map, Greenland and Africa are equally large. Right, in reality, there is only a question mark](two_sizes.svg)
 
 Look at a map of the world on the wall of a classroom, or online. In the north lies Greenland, white and enormous. It is an island with a lot of ice and about 57,000 people. Africa is a continent with 54 countries. On the map, they look equally large.
 
-One of them is lying. In this exercise, you measure both of them, on the map and on the real Earth. And you find out that the man who made this map did it on purpose, and had a very good reason.
+In this exercise, you measure both of them, on the map and on the real Earth. And you find out that the man who made this map did it on purpose, and had a very good reason.
 
 - **Level:** 1, from about 13 years old
 - **Geography:** maps, latitude, and how to make a round Earth flat
 - **Java:** a loop in a loop, counting, methods of your own and a chart
 - **You get:** the outlines of Greenland and Africa, three ways to make the Earth flat, and the code for the map
-
-Guess first: how many times does Greenland fit in Africa? Once, 5 times, or even more?
 
 ## The geography: you can't flatten a ball
 
@@ -26,6 +24,8 @@ A way to make the Earth flat is called a **projection**. There are hundreds of t
 - **Equirectangular:** a simple one. Every degree is equally long on the map.
 
 The **latitude** tells how far north or south a place is: 0 degrees at the equator, and 90 degrees at the North Pole.
+
+**Guess first:** how many times does Greenland fit in Africa: **once**, **5 times** or **14 times**?
 
 ## Step 1: look at the map
 
@@ -77,7 +77,7 @@ return large.divide(small).si;
 <summary>The answer</summary>
 
 1. Greenland is **2.19 million square kilometers**, and Africa **29.98 million**.
-2. **13.7 times!** Was your guess close?
+2. **13.7 times**, so almost 14. Was your guess close?
 
 </details>
 
@@ -250,37 +250,23 @@ In 2018, Google Maps changed its map on computers. When you zoom out far enough,
 
 ## How sure is this?
 
-- **From real sources:** the outlines of the land. The areas in books, to check ours: Greenland has 2.17 million square kilometers, and Africa about 30.3 million, with the islands. We are about 1% off.
+- **Exact:** the formulas of the three maps, and so the 4 times at 60 degrees.
+- **From real sources:** the outlines of the land. To check ours, we used the areas in books: Greenland has 2.17 million square kilometers, and Africa about 30.3 million, with the islands.
 - **Our choice:** where Africa ends. The land goes on into Asia, so we cut it at the Suez Canal. The part of Egypt on the other side of the canal is in Asia. And we count the big island of Madagascar, because it belongs to Africa.
-- **Left out:**
-  - **Small bays and islands.** The outlines are from a map of the whole world, so they are rough. That gives the 1%. For a question about 14 times, it doesn't matter.
-  - **The Earth isn't a perfect ball.** It is a tiny bit flat at the poles. That's less than 1% as well.
+
+**Left out:**
+
+- **Small bays and islands.** The outlines are from a map of the whole world, so they are rough.
+- **The Earth isn't a perfect ball.** It is a tiny bit flat at the poles. That's less than 1%.
+
+Together, our areas are about 1% off. For a question about 14 times, that doesn't matter.
 
 ## Extra challenges
 
-- **Move Greenland.** Take Greenland, and put it in the middle of Africa. For each place on the coast, measure how far it is from the middle of Greenland, and in which direction. Then go just as far in the same direction, from a place in Africa. How large does it look on the map now?
-- **Which one is larger?** Guess first: Norway or Nigeria? And Greenland or Algeria? Then measure them, on the map and in reality. The hint shows where the countries are.
-- **Your own country.** At what latitude do you live? How many times too large is your country on the map of Mercator? Is your country in the list of the hint? Then you can draw it as well.
-- **Bigger squares.** Count with squares of 0.1 instead of 0.01. That's 100 times less work. How far off are you?
-- **The other map.** How many squares do Greenland and Africa get with `EQUIRECTANGULAR`? Is it better or worse than Mercator?
-- **A straight line that isn't.** The same map bends the route of a plane. Find out how in [Why does a plane fly a curve?](https://jquanta.dev/physics/exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.html), an exercise of JQuanta Physics.
+**Move Greenland.** Take Greenland, and put it in the middle of Africa. For each place on the coast, measure how far it is from the middle of Greenland, and in which direction. Then go just as far in the same direction, from a place in Africa. How large does it look on the map now?
 
 <details>
-<summary>Hint: a country</summary>
-
-The outlines of 33 countries are in the folder `exercises/src/main/resources/data/world/natural-earth/countries`. The name of the file is the name of the country in English:
-
-```java
-String folder = "/data/world/natural-earth/countries/";
-GeoPolygon norway = GeoPolygon.fromResource(folder + "norway.csv");
-```
-
-Now you can use it just like `GREENLAND`. Do you want to see it on the map? Add it with `map.addArea("Norway", norway)`.
-
-</details>
-
-<details>
-<summary>Hint: move Greenland</summary>
+<summary>Hint</summary>
 
 `GREENLAND.rings().getFirst().places()` is the list of places on the coast. A `GreatCircle` is the shortest way between two places. It knows its length and its course at the start:
 
@@ -297,22 +283,71 @@ Make an area of the new list with `GeoPolygon.of(places)`, and add it to the map
 </details>
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Move Greenland:** it still has 2.19 million square kilometers, but on the map only 559 squares instead of 8,919.
+It still has 2.19 million square kilometers, but on the map only **559 squares** instead of 8,919.
 
-  ![The map of Mercator, with a third area: Greenland, moved to the middle of Africa. It is a small green patch there](moved_map.png)
-
-- **Which one is larger?** On the map, Norway is much larger: 843 squares, and Nigeria has only 231. In reality, Nigeria is **2.4 times** as large as Norway: 0.91 million square kilometers against 0.38 million. And Algeria is a little larger than Greenland: 2.32 against 2.19 million. But on the map, Greenland looks **12 times** as large.
-- **Your own country:** the Netherlands is at 52 degrees, so 2.6 times too large.
-- **Bigger squares:** 87 for Greenland and 79 for Africa. So with only a few squares, you'd still see that Greenland is a bit larger on the map.
-- **The other map:** 2,069 and 7,776 squares. Greenland fits 3.8 times. That's better than Mercator, but still wrong.
+![The map of Mercator, with a third area: Greenland, moved to the middle of Africa. It is a small green patch there](moved_map.png)
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Which one is larger?** Norway or Nigeria? And Greenland or Algeria? Say what you think, and then measure them, on the map and in reality.
 
-## Where the numbers come from
+<details>
+<summary>Hint: a country</summary>
+
+The outlines of 33 countries are in the folder `exercises/src/main/resources/data/world/natural-earth/countries`. The name of the file is the name of the country in English:
+
+```java
+String folder = "/data/world/natural-earth/countries/";
+GeoPolygon norway = GeoPolygon.fromResource(folder + "norway.csv");
+```
+
+Now you can use it just like `GREENLAND`. Do you want to see it on the map? Add it with `map.addArea("Norway", norway)`.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+On the map, Norway is much larger: 843 squares, and Nigeria has only 231. In reality, Nigeria is **2.4 times** as large as Norway: 0.91 million square kilometers against 0.38 million.
+
+And Algeria is a little larger than Greenland: 2.32 against 2.19 million. But on the map, Greenland looks **12 times** as large.
+
+</details>
+
+**Your own country.** At what latitude do you live? How many times too large is your country on the map of Mercator? Is your country in the folder of the last hint? Then you can draw it as well.
+
+<details>
+<summary>The answer</summary>
+
+It depends on where you live. The Netherlands, for example, is at 52 degrees, so it's **2.6 times** too large. Close to the equator, the answer is almost 1.
+
+</details>
+
+**Bigger squares.** Count with squares of 0.1 instead of 0.01. That's 100 times less work. How far off are you?
+
+<details>
+<summary>The answer</summary>
+
+**87** for Greenland and **79** for Africa. So with only a few squares, you'd still see that Greenland is a bit larger on the map.
+
+</details>
+
+**The other map.** How many squares do Greenland and Africa get with `EQUIRECTANGULAR`? Is it better or worse than Mercator?
+
+<details>
+<summary>The answer</summary>
+
+2,069 and 7,776 squares. Greenland fits **3.8 times**. That's better than Mercator, but still wrong.
+
+</details>
+
+**A straight line that isn't.** The same map bends the route of a plane. Find out how in [Why does a plane fly a curve?](https://jquanta.dev/physics/exercises/docs/level-3/10_why_does_a_plane_fly_a_curve/why_does_a_plane_fly_a_curve.html), an exercise of JQuanta Physics.
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The outlines of the land and the countries:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
 - **The size of Greenland, and the people who live there:** [Greenland](https://en.wikipedia.org/wiki/Greenland) on Wikipedia, 2,166,086 square kilometers.

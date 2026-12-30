@@ -1,6 +1,6 @@
 # How strong is Luxembourg in the European Union?
 
-**Luxembourg once had a vote that never made a difference. Did nobody notice? And how strong is it now?**
+**Luxembourg once had a vote that never made a difference. How strong is it now?**
 
 ![Three groups of countries in 1958. 4, 4 and 2 votes are 10, and with the 1 of Luxembourg 11, which is not enough. 4, 4 and 4 are 12, and 4, 4, 2 and 2 are 12 as well: enough without Luxembourg](one_vote.svg)
 
@@ -13,8 +13,6 @@ That looks very kind to Luxembourg. It had one of every 17 votes, for far fewer 
 - **Java:** making every group that is possible, counting with sets, and knowing when you need a smarter method
 - **You get:** the people and the seats of all 27 countries, and a map that is ready for your circles
 
-Guess first: Germany has 121 times as many people as Luxembourg. How many times as strong is it in the council of today?
-
 ## The geography: votes are not power
 
 A country gives a part of its power away when it joins the European Union. In return, it gets a say in what all others do. So every country wants to know: how much?
@@ -22,6 +20,8 @@ A country gives a part of its power away when it joins the European Union. In re
 You could count its votes. But that can fool you. Think of three friends with 49, 49 and 2 votes, who need more than half. Any two of them can win together. So the friend with 2 votes is exactly as strong as the others!
 
 So we use another idea. A country is strong if it often **decides**: with that country it passes, and without it, it doesn't. Count how often that happens, over all groups that you can make. This is the **Banzhaf index**, named after the American lawyer John Banzhaf. The British doctor Lionel Penrose had thought of it 19 years earlier.
+
+**Guess first:** Germany has 121 times as many people as Luxembourg. How many times as strong is it in the council of today: **7**, **40** or **121** times?
 
 ## Step 1: does it pass?
 
@@ -258,41 +258,86 @@ A formula can't tell you what is fair. But it can tell you what a rule really do
 
 ## How sure is this?
 
+- **Exact:** the counting. For the councils of 1958 and 1973, your own method and the library give the same answers.
 - **From real sources:** the votes of 1958 and 1973, the rules, the people of 2027 and the seats.
-- **The biggest choice: every group is just as likely.** Banzhaf counts a group of Malta and Germany the same as any other. In reality, countries have friends, and often vote with them. So this is the power that the *rules* give, and not who really gets what they want.
-- **There is another way to count.** Shapley and Shubik let the countries say yes one by one, and look who makes it pass. Then Germany has 17.4% and Luxembourg 0.9%. The order of the countries stays the same, but the distances are larger.
-- **We checked it:** for the councils of 1958 and 1973, your own method and the library give the same answers.
-- **Left out:**
-  - **Talking.** Countries make deals before they vote.
-  - **No vote at all.** A country may also say nothing. For the rules of step 4, that's the same as no.
-  - **Other subjects.** About taxes and foreign policy, all countries have to agree. Then every country can block alone, and Luxembourg is just as strong as Germany.
-  - **Parties.** In the parliament, members sit with their party, and not with their country.
+- **Our choice:** every group is just as likely. Banzhaf counts a group of Malta and Germany the same as any other. In reality, countries have friends, and often vote with them. There are other ways to count too, and they give other numbers. You find one in the extra challenges.
+
+**Left out:**
+
+- **Talking.** Countries make deals before they vote.
+- **No vote at all.** A country may also say nothing. For the rules of step 4, that's the same as no.
+- **Other subjects.** About taxes and foreign policy, all countries have to agree. Then every country can block alone, and Luxembourg is just as strong as Germany.
+- **Parties.** In the parliament, members sit with their party, and not with their country.
+
+So this is the power that the *rules* give, and not who really gets what they want.
 
 ## Extra challenges
 
-- **The second rule of 1958.** What is the power of Luxembourg if at least 4 countries have to agree as well?
-- **Shapley and Shubik.** Calculate it with `council().shapleyShubik()`. Who wins the most, compared with Banzhaf?
-- **The square root.** Lionel Penrose found that a country should get power by the *square root* of its people. Then every person has the same power, through their country. How much would Germany and Luxembourg get?
-- **A new member.** Choose a country that would like to join, and add it. Who loses the most power? With 28 countries, 55% is 16 of them.
+**The second rule of 1958.** What is the power of Luxembourg if at least 4 countries have to agree as well?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **The second rule of 1958:** 2.4%. There is only one group in which it decides: with exactly Germany, France and Italy, it is the fourth country.
-- **Shapley and Shubik:** Germany, from 12.0% to 17.4%.
-- **The square root:** Germany would get 9.9%, the Netherlands 4.6% and Luxembourg 0.9%. So by this rule, both the largest and the smallest have too much now.
+**2.4%.** There is only one group in which it decides: with exactly Germany, France and Italy, it is the fourth country.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Another way to count.** Lloyd Shapley and Martin Shubik let the countries say yes one by one, and look who makes it pass. Calculate it with `council().shapleyShubik()`. Who wins the most, compared with Banzhaf?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+**Germany**, from 12.0% to 17.4%. Luxembourg goes from 1.7% to 0.9%. The order of the countries stays the same, but the differences are larger.
+
+</details>
+
+**The square root.** Lionel Penrose found that a country should get power by the *square root* of its people. Then every person has the same power, through their country. How much would Germany, the Netherlands and Luxembourg get?
+
+<details>
+<summary>The answer</summary>
+
+Germany would get 9.9%, the Netherlands 4.6% and Luxembourg 0.9%. So by this rule, both the largest and the smallest have too much now.
+
+</details>
+
+**A new member.** Montenegro wants to be a member by 2028. It has 622,902 people, a bit fewer than Luxembourg. Add it to the council. Does Luxembourg get weaker?
+
+<details>
+<summary>Hint</summary>
+
+Make a new `Tally` with one more country. With 28 countries, 55% is 16 of them. And 25 countries in favor are always enough:
+
+```java
+Map<String, Long> all = new LinkedHashMap<>(PEOPLE.votes());
+all.put("Montenegro", 622_902L);
+WeightedVote larger = WeightedVote
+        .of(Tally.of(all), new Fraction(65, 100))
+        .withMembersAtLeast(16).alwaysWith(25);
+```
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+No, it gets **stronger**! Its power goes from 1.7% to 1.9%. Germany loses the most, from 12.0% to 10.8%. The seven largest countries lose, and the twenty others win.
+
+How can that be? Now you need 16 countries instead of 15. For that rule, every country counts the same. So it matters more, and that helps the small ones. Montenegro itself gets 1.9% of the power, with 0.14% of the people.
+
+Try a large country as well. With Ukraine and its 41 million people, Luxembourg gets 1.8%, and Ukraine 5.9%.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The people:** [Council Decision 2026/2607](https://eur-lex.europa.eu/eli/dec/2026/2607/oj), in the text of [this document](https://data.consilium.europa.eu/doc/document/ST-14916-2026-INIT/en/pdf). Source: EUR-Lex, © European Union.
 - **The seats, and the rule for them:** [European Council Decision 2023/2061](https://eur-lex.europa.eu/eli/dec/2023/2061/oj).
 - **The rules of today:** [Council of the European Union](https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/), also about [the subjects on which all have to agree](https://www.consilium.europa.eu/en/council-eu/voting-system/unanimity/).
 - **The votes of 1958 and 1973:** [Voting in the Council of the European Union](https://en.wikipedia.org/wiki/Voting_in_the_Council_of_the_European_Union) on Wikipedia. About Luxembourg, there is [a study in Games](https://www.mdpi.com/2073-4336/9/2/29).
 - **Banzhaf and Penrose:** [Banzhaf power index](https://en.wikipedia.org/wiki/Banzhaf_power_index) and [Penrose method](https://en.wikipedia.org/wiki/Penrose_method) on Wikipedia.
+- **Montenegro and Ukraine:** the people are from [Eurostat](https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=en), on 1 January 2026 and 1 January 2022. The plan for 2028 is in [Potential enlargement of the European Union](https://en.wikipedia.org/wiki/Potential_enlargement_of_the_European_Union) on Wikipedia.
 - **The map:** [Natural Earth](https://www.naturalearthdata.com).
 
-**Next:** this is the last exercise about geography, for now. Do you want to go on with rivers? In JQuanta Climate, [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html) is about the flood of 2021, and how early you could have known.
+**Next:** this was the last exercise about geography. Do you want to go on with rivers? In JQuanta Climate, [When does the rain from the Ardennes reach Maastricht?](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html) is about the flood of 2021, and how early you could have known.

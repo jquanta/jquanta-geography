@@ -184,8 +184,6 @@ units and a chart</li>
 <li><strong>You get:</strong> both routes, as a list of places at sea,
 and the code for the map</li>
 </ul>
-<p>Guess first: how much longer is the way around Africa? 10%, 40%, or
-twice as far? And how many days is that for a ship?</p>
 <h2 id="the-geography-why-everybody-goes-through-one-narrow-place">The
 geography: why everybody goes through one narrow place</h2>
 <p>Look at the map. Ships can&#39;t sail over land, so a
@@ -197,6 +195,9 @@ narrow piece of sea between two coasts: Bab el-Mandeb. Every ship from
 the Suez Canal to Asia has to go through it. When such a narrow place
 isn&#39;t safe, there is no way around it close by. The next way to Asia
 goes around a whole continent.</p>
+<p><strong>Guess first:</strong> how much longer is the way around
+Africa: <strong>10%</strong>, <strong>40%</strong>, or <strong>twice as
+far</strong>?</p>
 <h2 id="step-1-look-at-the-map">Step 1: look at the map</h2>
 <p>Open
 <code>exercises/src/main/java/jquanta/geography/exercises/level1/AroundAfrica.java</code>
@@ -281,8 +282,9 @@ way around Africa is. 1.10 times as long is 10% longer.</p>
 <ol start="2" type="1">
 <li>Through the Suez Canal, it&#39;s <strong>15,485 kilometers</strong>, and
 around Africa <strong>21,913 kilometers</strong>.</li>
-<li>That&#39;s 6,429 kilometers or <strong>42%</strong> longer. (With the
-rounded numbers of question 2, you get 6,428.)</li>
+<li>That&#39;s 6,429 kilometers or <strong>42%</strong> longer. Was your
+guess close? (With the rounded numbers of question 2, you get
+6,428.)</li>
 <li>Yes, the same.</li>
 </ol>
 <p>The port of Rotterdam gives 15,349 and 21,770 kilometers. We are less
@@ -385,8 +387,8 @@ quickly</h2>
 <p>The shops in Singapore are waiting. The captain wants to go around
 Africa, but be there <strong>on the same day</strong> as through the
 Suez Canal.</p>
-<p>Guess first: the ship has to go 42% faster. Does that take 42% more
-fuel than through Suez? Twice as much? Or even more?</p>
+<p>What do you think? The ship has to go 42% faster. Does that take 42%
+more fuel than through Suez, twice as much, or even more?</p>
 <ol type="1">
 <li>Finish the method <code>speedFor</code>. How fast does the ship have
 to go?</li>
@@ -465,24 +467,25 @@ people in poor countries hardest. And a ship that is away longer can&#39;t
 bring other boxes, so you need more ships for the same work.</p>
 <p>It isn&#39;t only about money. The people on board sail through a
 dangerous strait, or they are away from home longer.</p>
-<p>And it can change again. In December 2026, Maersk, a very big
-container company, planned to send three of its services through the
-Suez Canal again. Can you find out which way the ships go today?</p>
+<p>And it can change again. At the beginning of December 2026, Maersk, a
+very big container company, said that three of its services would go
+back through the Suez Canal, the first one on 4 December. Can you find
+out which way the ships go today?</p>
 <h2 id="how-sure-is-this">How sure is this?</h2>
 <ul>
-<li><strong>From real sources:</strong> the fuel of 150 tons a day at 21
-knots, the 225 tons at 24 knots, and the rule of 2 × 2 × 2. The
-distances of the port of Rotterdam, to check ours. The land on the
-map.</li>
+<li><strong>From real sources:</strong> the 150 tons of fuel a day at 21
+knots, the rule of 2 × 2 × 2, and the land on the map. We also used
+sources to check our answers: the distances of the port of Rotterdam,
+and the 225 tons at 24 knots. The United Nations say that going from 14
+to 16 knots takes 31% more fuel for the same distance, and your method
+<code>fuel</code> says so too.</li>
 <li><strong>Our choice:</strong> the two routes. We picked the places at
 sea ourselves, so that the ship doesn&#39;t sail over land. A real captain
 also looks at the weather, the depth and other ships. And 16 knots:
 ships often go a bit slower, to save fuel. The port of Rotterdam gives
 33 km/h for container ships, or 18 knots.</li>
-<li><strong>Another check:</strong> the United Nations say that going
-from 14 to 16 knots takes 31% more fuel for the same distance. Your
-method <code>fuel</code> gives the same.</li>
-<li><strong>Left out:</strong>
+</ul>
+<p><strong>Left out:</strong></p>
 <ul>
 <li><strong>Harbors and the canal.</strong> A real ship stops on the
 way. In the canal, it has to go slowly, and sometimes it has to
@@ -493,57 +496,85 @@ the sea can be very rough.</li>
 but less for each container.</li>
 <li><strong>Other machines on board.</strong> Lamps, kitchens and cooled
 containers also use fuel, at any speed.</li>
-</ul></li>
 </ul>
+<p>So the 42% is quite sure: our distances are less than 1% off. The
+tons of fuel are different for every ship. But &quot;2.83 times as much&quot; is
+true for every ship that follows the rule of 2 × 2 × 2.</p>
 <h2 id="extra-challenges">Extra challenges</h2>
-<ul>
-<li><strong>Another canal.</strong> From New York to San Francisco,
-ships go through the Panama Canal. Without it, they&#39;d have to go around
-the south of South America. The two routes are in
+<p><strong>Another canal.</strong> From New York to San Francisco, ships
+go through the Panama Canal. Without it, they&#39;d have to go around the
+south of South America. The two routes are in
 <code>/routes/new_york_san_francisco_panama.csv</code> and
 <code>/routes/new_york_san_francisco_cape_horn.csv</code>. Which canal
-saves more, Suez or Panama?</li>
-<li><strong>The climate.</strong> One ton of this fuel gives 3.114 tons
+saves more, Suez or Panama?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>Panama.</strong> It&#39;s 9,786 kilometers through the canal, and
+25,027 around South America. That&#39;s <strong>156%</strong> longer, or
+21.4 days more at 16 knots. In a dry year, though, there isn&#39;t enough
+water in the Panama Canal for all the ships.</p>
+</details>
+
+<p><strong>The climate.</strong> One ton of this fuel gives 3.114 tons
 of CO₂. How is it possible that the CO₂ is heavier than the fuel? And
-how much more CO₂ does the way around Africa give, at 16 knots?</li>
-<li><strong>A ship every week.</strong> A company wants a ship to leave
+how much more CO₂ does the way around Africa give, at 16 knots?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>1,867 tons</strong> more. When fuel burns, each bit of carbon
+takes oxygen from the air with it. That&#39;s where the extra weight comes
+from.</p>
+</details>
+
+<p><strong>A ship every week.</strong> A company wants a ship to leave
 Rotterdam every week. The ships go to Singapore and back. How many ships
-does it need for each way?</li>
-<li><strong>70% more.</strong> The United Nations expected that ships
+does it need for each way?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>7 ships</strong> through Suez, and <strong>9</strong> around
+Africa. There and back takes 43.6 days or 61.6 days. Divide that by 7,
+and round up. Without the time in the harbors, that is. In the real
+world, you need more.</p>
+</details>
+
+<p><strong>70% more.</strong> The United Nations expected that ships
 would speed up, and so give up to 70% more greenhouse gas than through
-Suez. Which speed around Africa fits that?</li>
-<li><strong>Your own route.</strong> Make a file with your own route in
+Suez. Which speed around Africa fits that?</p>
+<details>
+<summary>The answer</summary>
+
+<p><strong>17.5 knots</strong>, only a bit faster than 16.</p>
+</details>
+
+<p><strong>Your own route.</strong> Make a file with your own route in
 <code>exercises/src/main/resources/routes</code>, such as from your own
 country to Australia. Does your ship stay at sea?
 <code>route.overLand(land)</code> tells you, and <code>land</code> is
-<code>GeoPolygon.fromResource(&quot;/data/world/natural-earth/land.csv&quot;)</code>.</li>
-</ul>
+<code>GeoPolygon.fromResource(&quot;/data/world/natural-earth/land.csv&quot;)</code>.</p>
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-<ul>
-<li><strong>Another canal:</strong> 9,786 kilometers through Panama, and
-25,027 around South America. That&#39;s <strong>156%</strong> longer, or
-21.4 days more at 16 knots. So the Panama Canal saves much more. In a
-dry year, though, there isn&#39;t enough water for all the ships.</li>
-<li><strong>The climate:</strong> 1,867 tons more. When fuel burns, each
-bit of carbon takes oxygen from the air with it. That&#39;s where the extra
-weight comes from.</li>
-<li><strong>A ship every week:</strong> 7 ships through Suez, and 9
-around Africa. Without the time in the harbors, that is. In the real
-world, you need more.</li>
-<li><strong>70% more:</strong> 17.5 knots, only a bit faster than
-16.</li>
-<li><strong>Your own route:</strong> a canal counts as land, and so does
-the Gulf of Suez: our map of the world is too rough to show it. So the
-way through Suez has 391 kilometers &quot;over land&quot;.</li>
-</ul>
+<p>Here is one from Lisbon to Rio de Janeiro. It goes past the west of
+Africa and the corner of Brazil:</p>
+<pre class="text"><code>38.5, -9.5
+20, -18.5
+15, -18.5
+-8, -34
+-23.5, -41.5
+-23.1, -43.2</code></pre>
+<p>This is <strong>7,943 kilometers</strong>, and 0 of them over land.
+At 16 knots, it takes 11.2 days. A straight line is only 245 kilometers
+shorter, but 1,448 kilometers of it are over land.</p>
+<p>Does your ship sail over land near a canal? A canal counts as land,
+and so does the Gulf of Suez: our map of the world is too rough to show
+it. So the way through Suez has 391 kilometers &quot;over land&quot;.</p>
 </details>
 
-<p>Finished, or really stuck? There is a solution as well. Ask your
-parent or teacher: <a href="https://github.com/jquanta/jquanta-geography#for-parents-and-teachers">this
-is where they find it</a>.</p>
-<h2 id="where-the-numbers-come-from">Where the numbers come from</h2>
+<p>Finished, or really stuck? There is a solution as well, on the branch
+<code>solutions</code>. Ask your parent or teacher.</p>
+<h2 id="where-this-comes-from">Where this comes from</h2>
 <ul>
 <li><strong>The distances, the 8 to 12 extra days, and the usual speed
 of 33 km/h:</strong> the port of Rotterdam, in January 2024, from <a href="https://www.hellenicshippingnews.com/?p=1021740">Hellenic Shipping

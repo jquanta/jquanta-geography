@@ -1,19 +1,19 @@
 # Continents that fit
 
-**Look at a map of the world. The coast of Brazil seems to fit into the coast of Africa, like two pieces of a puzzle. Is that an accident? And if they were one, when did they break?**
+**Look at a map of the world. The coast of Brazil seems to fit into the coast of Africa, like two pieces of a puzzle. Were they ever one? And when did they break?**
 
-![Brazil and Africa, with an ocean of 5,079 kilometers in between. Arrows show that they move apart, 3 centimeters every year](two_coasts.svg)
+![Brazil and Africa, with an ocean in between. The coasts look like two pieces of a puzzle. Arrows show that they move apart, very slowly](two_coasts.svg)
 
-In 1912, Alfred Wegener said that it was no accident. He studied the weather, not the ground, so many geologists laughed at him. A whole continent that moves? What could push it?
+In 1912, Alfred Wegener gave an answer: yes, the continents were once one, and they moved. He studied the weather, not the ground, and most geologists didn't believe him. A whole continent that moves? What could push it?
 
-He was right. Today, we measure it with satellites, to the millimeter. The ground under your feet is on a **plate**: a piece of the hard shell of the Earth, with everything on it. All plates move, about as fast as your fingernails grow.
+He was right. Today, we measure it with satellites. The ground under your feet is on a **plate**: a piece of the hard shell of the Earth, with everything on it. All plates move, even while you read this.
 
 - **Level:** 1, from about 13 years old
 - **Geography:** plates that move, and how to measure millions of years
 - **Java:** your own methods, a `for` loop, units and a map
 - **You get:** the movement of ten plates, the shape of both continents, and the code for the map
 
-Guess first: how long ago did you need no boat to go from Brazil to Africa? 10,000 years, a million years, or 100 million years?
+**Guess first:** how long ago could you walk from Brazil to Africa: **10,000 years**, **a million years**, or **more than 100 million years** ago?
 
 ## Step 1: how wide is the ocean?
 
@@ -60,7 +60,7 @@ A speed times a time is a length: `speed.multiply(ONE_YEAR)`. The method `centim
 <details>
 <summary>The answer</summary>
 
-**3.1 cm** in a year, and **2.4 meters** in 80 years. That's as high as a room.
+**3.1 cm** in a year, almost as fast as your fingernails grow. In 80 years, it's **2.4 meters**. That's as high as a room.
 
 </details>
 
@@ -82,7 +82,7 @@ If you ride 30 km at 15 km an hour, you need 2 hours. What did you do with 30 an
 <details>
 <summary>The answer</summary>
 
-**166 million years** ago. It was the time of the dinosaurs.
+**166 million years** ago, in the time of the dinosaurs. So "more than 100 million years" was the right guess.
 
 </details>
 
@@ -177,44 +177,82 @@ The old measurements weren't good enough. The Earth turns, so if your clock is o
 
 </details>
 
-So his proof was wrong, and he was right. That happens in science. Others didn't believe him, also because he couldn't say what pushes a continent. He died in 1930 on the ice of Greenland, when he was 50. More than 30 years later, the bottom of the ocean gave the real proof: the closer to the middle, the younger the rock.
+So his proof was wrong, and he was right. That happens in science. Others didn't believe him, also because he couldn't say what pushes a continent. He died in 1930 on the ice of Greenland, when he was 50. In the 1960s, the bottom of the ocean gave the real proof. In the middle of the ocean, new rock comes up, and it moves away to both sides. So the closer to the middle, the younger the rock.
 
 ## What it means for people
 
-Where plates meet, the ground isn't quiet. They get stuck for a hundred years, and then jump some meters in one minute: an earthquake. Nobody can say on which day. But the speed tells you how much has to come loose in the end. So people in Japan, Chile and California know that they must build houses that can shake.
+Where plates meet, the ground isn't quiet. They can get stuck for many years, and then suddenly jump: an earthquake. Nobody can say on which day. But the plates never stop, so in the end, it has to come loose. All around the Pacific Ocean, from Chile to California and Japan, people know that the ground will shake again. So they need houses that can stand it.
 
 ## How sure is this?
 
-- **Measured:** the shape of the coasts, and the age of the rocks.
-- **From scientists:** the movement of the plates. It's an average over the last few million years, and it fits what satellites measure now.
+- **From real sources:** the shape of the coasts, the age of the rocks, and the movement of the plates. That movement is an average over the last few million years, and it fits what satellites measure now.
 - **Our choice:** the two places. Take two others on the same coasts, and you get another answer: between about 160 and 220 million years.
-- **Left out:**
-  - **The real edge.** A continent goes on under water. With that edge, the puzzle fits even better than with the coast.
-  - **Bending.** When Africa broke, it also stretched a little. That's why there is a gap in the south.
-  - **Different speeds.** See step 5.
+
+**Left out:**
+
+- **Different speeds.** You saw in step 5 that they were faster in the past.
+- **Bending.** Our continents never change their shape. Real ones stretch a bit when they break.
+- **The real edge.** A continent goes on under water, until the deep sea begins. We only used the coast.
+
+The rocks say 130 to 140 million years, and your program says 161. So the answer can easily be 30 million years wrong. But 10,000 years or a million years is impossible.
 
 ## Extra challenges
 
-- **Los Angeles and San Francisco.** Los Angeles is on the plate `PACIFIC`, and San Francisco on `NORTH_AMERICA`. Los Angeles moves in the direction of San Francisco. When will they be neighbors? Their places are `new GeoPlace(34.05, -118.24)` and `new GeoPlace(37.77, -122.42)`.
-- **Your own town.** How fast does it move, and in which direction? A plate has the methods `speed(place)` and `course(place)`. The course is a compass: 0 degrees is north, and 90 is east.
-- **The fastest one.** Go through `TectonicPlate.ALL`. Which plate moves the fastest at its fastest place?
-- **The future.** Show the map with `map(-100)`. How wide is the ocean then?
+**Los Angeles and San Francisco.** Los Angeles is on the plate `PACIFIC`, and San Francisco on `NORTH_AMERICA`. Los Angeles moves in the direction of San Francisco. When will they be neighbors? Their places are `new GeoPlace(34.05, -118.24)` and `new GeoPlace(37.77, -122.42)`.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Los Angeles and San Francisco:** 5.0 cm a year, so in about 11 million years.
-- **Your own town:** Amsterdam goes 2.2 cm a year to the northeast, New York 1.7 cm to the west, and Honolulu 6.9 cm to the northwest.
+Los Angeles comes 5.0 cm closer every year, so in about **11 million years**.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Your own town.** How fast does it move, and in which direction? A plate has the methods `speed(place)` and `course(place)`. The course is a compass: 0 degrees is north, and 90 is east.
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+It depends on your plate. Amsterdam goes 2.2 cm a year to the northeast, New York 1.7 cm to the west, and Honolulu 6.9 cm to the northwest.
+
+</details>
+
+**The fastest one.** Go through `TectonicPlate.ALL`. Which plate moves the fastest at its fastest place?
+
+<details>
+<summary>Hint</summary>
+
+A plate turns around a point, so not every place on it is equally fast. Try every degree of latitude and longitude with `plate.speed(place)`, and remember the highest speed. The plate itself lies at only some of those places, but it's a good first answer.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+**Nazca**, a plate under the ocean, west of South America: at most 7.7 cm a year. Then come the Pacific with 7.2 and Australia with 7.0. South America is the slowest of our ten, with at most 1.2.
+
+Easter Island really lies on Nazca, and it moves 7.4 cm a year.
+
+</details>
+
+**The future.** Show the map with `map(-100)`. How wide is the ocean then?
+
+<details>
+<summary>The answer</summary>
+
+**7,881 kilometers** in 100 million years, if nothing changes. After 50 million years, it's 6,534.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The movement of the plates:** D. Argus, R. Gordon and C. DeMets, [Geologically current motion of 56 plates relative to the no-net-rotation reference frame](https://doi.org/10.1029/2011GC003751), 2011.
 - **When the continents broke:** [Southern Methodist University](https://www.smu.edu/news/research/angola-geology-reveals-ancient-africa-south-america-split), about the rocks of Angola.
 - **Wegener and Greenland:** [Physical Geology](https://opentextbc.ca/physicalgeologyh5p/chapter/alfred-wegener-the-father-of-plate-tectonics/), a free book by Steven Earle. For the real speed, it gives about 2.5 cm a year. Our plates give 1.7 cm, for the east coast of Greenland.
+- **The life of Wegener:** [Alfred Wegener](https://en.wikipedia.org/wiki/Alfred_Wegener) on Wikipedia.
+- **The bottom of the ocean, and earthquakes:** [This Dynamic Earth](https://pubs.usgs.gov/gip/dynamic/dynamic.html), a free book of the U.S. Geological Survey. The proof is in [Developing the theory](https://pubs.usgs.gov/gip/dynamic/developing.html), and the earthquakes are in [Plate tectonics and people](https://pubs.usgs.gov/gip/dynamic/tectonics.html).
+- **Your fingernails:** about 3.5 millimeters a month, from [Nail (anatomy)](https://en.wikipedia.org/wiki/Nail_(anatomy)) on Wikipedia.
 - **The coasts:** made with [Natural Earth](https://www.naturalearthdata.com), free for everybody.
 
 **Next:** [How much water is a shower?](../4_how_much_water_is_a_shower/how_much_water_is_a_shower.md), about rain on your schoolyard, and on a whole valley.

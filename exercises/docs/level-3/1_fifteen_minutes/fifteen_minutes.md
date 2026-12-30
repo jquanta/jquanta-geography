@@ -13,8 +13,6 @@ His name was Edsger Dijkstra, and the route planners of today still build on his
 - **Java:** a graph, a priority queue, and the algorithm of Dijkstra on 38,875 crossings
 - **You get:** the streets of a large part of Rotterdam, with the schools, food shops, doctors and parks
 
-Guess first: a bike is three times as fast as your feet. How many times as much of the city can you reach? And does a car beat the bike if you have to park it?
-
 ## The geography: a map of time
 
 A normal map shows distances. But for people, time often matters more. A shop on the other side of a river can be 300 meters away, and still take half an hour.
@@ -22,6 +20,8 @@ A normal map shows distances. But for people, time often matters more. A shop on
 So geographers also draw maps of time. The edge of the area that you reach in 15 minutes is called an **isochrone**, from the Greek words for equal and time. If nothing was in the way, it would be a circle. In a real city, it isn't.
 
 For a computer, a city is a set of **crossings**, with streets between them. Mathematicians call that a **graph**. It doesn't matter how the streets bend. Only one thing counts: how long do you need from one crossing to the next? The first one who looked at a city like this was Leonhard Euler, in [The bridges of Königsberg](https://jquanta.dev/maths/exercises/docs/level-3/1_the_bridges/the_bridges.html).
+
+**Guess first:** a bike is three times as fast as your feet. How many times as much of the city can you reach in the same time: **3**, **8** or **15** times as much?
 
 ## Step 1: one street
 
@@ -313,43 +313,76 @@ Your map can't tell who is right. But it can show where people already have ever
 
 ## How sure is this?
 
+- **Exact:** the idea of Dijkstra. For these streets and these speeds, there is no quicker way than the one that you find.
 - **From real sources:** the streets, the one-way signs, the bridges and the places, from OpenStreetMap on 26 December 2026.
 - **Our choice:** 5 kilometers per hour on foot, 15 by bike, and 60% of the speed limit by car. The first two are usual numbers. For cars, the navigation company TomTom measured 31 kilometers per hour in Rotterdam, on average in 2025. That is about 60% of 50.
-- **We checked it:** we asked a real route planner for six trips through the city. On foot, it needed 10% more time than we do, by bike 19% more, and by car 16% less. So don't trust the last digit.
-- **Left out:**
-  - **Waiting.** Our walkers and bikes never stop for a traffic light, and no bridge opens for a ship.
-  - **The metro, the tram and the ferry.** With the metro, you cross the river in a few minutes.
-  - **The last steps.** You are there as soon as you are at the closest crossing. For a large park, that is the path closest to its middle.
-  - **What isn't on the map.** People make OpenStreetMap together. If nobody has added a shop yet, we don't count it. Doctors are easy to miss, so be careful with small numbers such as 1 and 5.
+
+**Left out:**
+
+- **Waiting.** Our walkers and bikes never stop for a traffic light, and no bridge opens for a ship.
+- **The metro, the tram and the ferry.** With the metro, you cross the river in a few minutes.
+- **The last steps.** You are there as soon as you are at the closest crossing. For a large park, that is the path closest to its middle.
+- **What isn't on the map.** People make OpenStreetMap together. If nobody has added a shop yet, we don't count it. Doctors are easy to miss, so be careful with small numbers such as 1 and 5.
+
+We asked a real route planner for six trips through the city. On foot, it needed 10% more time than we do, by bike 19% more, and by car 16% less. So don't trust the last digit.
 
 ## Extra challenges
 
-- **A slower walker.** Somebody of 85 may walk 3 kilometers per hour. What do they reach in 15 minutes? You can find out without changing your program.
-- **Show the way.** You know how long it takes, but not which way to go. Write a method `route` that gives the streets of the quickest way. Is it the same for a walker, a bike and a car?
-- **There and back.** By car, is the way from the pier to the station as quick as the way from the station to the pier? Why?
-- **Your own place.** Choose another place in the city. Can you find one that has everything within 15 minutes on foot? And one that has almost nothing?
+**A slower walker.** Somebody of 85 may walk 3 kilometers per hour. What do they reach in 15 minutes? You can find out without changing your program.
 
 <details>
-<summary>Hint: the way</summary>
+<summary>The answer</summary>
+
+With 3 kilometers per hour, you get as far in 15 minutes as with 5 kilometers per hour in 9 minutes. So ask for `minutes(9)`: **1.0 km²**, with 6 schools, 20 food shops, no doctor and 1 park. That's a third of the area.
+
+</details>
+
+**Show the way.** You know how long it takes, but not which way to go. Write a method `route` that gives the streets of the quickest way from the station to the pier. Is it the same for a walker, a bike and a car?
+
+<details>
+<summary>Hint</summary>
 
 Look at every street from `a` to `b`. If `best[a]` plus the seconds of the street is exactly `best[b]`, then this street is the last piece of a quickest way to `b`. Remember it, for every crossing. Then walk back from the end to the start.
 
 </details>
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **A slower walker:** with 3 kilometers per hour, you get as far in 15 minutes as with 5 kilometers per hour in 9 minutes. So ask for `minutes(9)`: 1.0 km², with 6 schools, 20 food shops, no doctor and 1 park. That's a third of the area.
-- **Show the way:** they all take the Erasmusbrug, but different streets before it. The walker needs 2.9 kilometers, the bike 3.1 and the car 3.7.
+They all take the Erasmusbrug, but different streets before it. The walker needs 2.9 kilometers, the bike 3.1 and the car 3.7.
 
-  ![A map of the center with three lines from Central Station to the Wilhelminapier. On foot, by bike and by car, you take other streets to the same bridge](route_map.png)
-- **There and back:** 9 minutes there, and 11 minutes back. Some streets go only one way for cars.
+![A map of the center with three lines from Central Station to the Wilhelminapier. On foot, by bike and by car, you take other streets to the same bridge](route_map.png)
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**There and back.** By car, is the way from the pier to the station as quick as the way from the station to the pier? Why?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+No. It's **9 minutes** from the station to the pier, and **11 minutes** back. Some streets go only one way for cars.
+
+</details>
+
+**Your own place.** Choose another place in the city. Can you find one that has everything within 15 minutes on foot? And one that has almost nothing?
+
+<details>
+<summary>The answer</summary>
+
+Here are two that we found:
+
+| On foot | Area | Schools | Food shops | Doctors | Parks |
+|---|---|---|---|---|---|
+| Pompenburg, in the center | 3.5 km² | 15 | 81 | 6 | 2 |
+| Waalhavenweg, in the harbor | 1.3 km² | 0 | 0 | 0 | 0 |
+
+Pompenburg is at `new GeoPlace(51.92463, 4.48008)`, and the Waalhavenweg at `new GeoPlace(51.88611, 4.42652)`. In the harbor, the nearest food shop is 2.3 kilometers away in a straight line.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The streets, the schools, the food shops, the doctors and the parks:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), with the license ODbL 1.0.
 - **Dijkstra on the terrace:** [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) and [Edsger W. Dijkstra](https://en.wikipedia.org/wiki/Edsger_W._Dijkstra) on Wikipedia.

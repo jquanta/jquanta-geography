@@ -2,7 +2,7 @@
 
 **Lists of parties are the most common way to choose a parliament. So most people in the world vote like that. Right?**
 
-![Two bars. Of 171 parliaments, 19% are chosen by the most votes, 44% with lists of parties, 20% with districts and lists, and 16% in other ways. Of the people who live there, it is 47%, 24%, 20% and 8%](parliaments_and_people.svg)
+![The same votes, counted in two ways. A purple party has 50% of the votes, and two others have 30% and 20%. If the most votes win in each of 10 districts, purple gets all 10 seats. With lists of parties, they get 5, 3 and 2](parliaments_and_people.svg)
 
 In the Netherlands, a party with 20% of the votes gets about 20% of the seats in parliament. In the United Kingdom, that same party could end up with nearly nothing. The voters didn't change. The rules did.
 
@@ -12,8 +12,6 @@ Somebody once chose those rules, in every country. In this exercise, you put 171
 - **Geography:** political geography, countries and people, and patterns on a map
 - **Java:** lists of objects, an `enum`, searching for the nearest one, and a bit of chance
 - **You get:** 171 parliaments with their electoral system, their place and their people, and an empty map
-
-Guess first: which part of all these people live in a country with lists of parties?
 
 ## The geography: six ways to choose a parliament
 
@@ -29,6 +27,8 @@ The rules that turn votes into seats are called an **electoral system**. There a
 | `ONE_VOTE` | A district has a few seats, but you have one vote | Vanuatu, Kuwait |
 
 The list comes from V-Dem, a project of thousands of experts who describe the rules in every country. It looks at the last election until 2025. If a parliament has two houses, it is the lower house, such as the House of Commons.
+
+**Guess first:** which part of all these people live in a country with lists of parties: about **a quarter**, **half**, or **three quarters**?
 
 ## Step 1: a circle for every parliament
 
@@ -153,6 +153,8 @@ List<Parliament> withoutIndia = PARLIAMENTS.stream()
 
 So only 33 countries use "the most votes win", but nearly half of the people live there. One country makes that difference. Without India, red and blue are almost equal.
 
+And lists of parties? They have 76 of the 171 parliaments, but only about **a quarter** of the people. Was that your guess?
+
 Both answers are right. One question is about countries, and the other one about people.
 
 </details>
@@ -195,32 +197,68 @@ Good rules are not enough. On this map, there are also countries where only one 
 
 - **From real sources:** the electoral systems, the places and the people. The number of people is in most cases from 2019, and it includes children.
 - **Our choice:** six families. V-Dem has 13 groups. Germany and Japan are both green here, although their rules work out very differently. We also changed three countries, because other sources disagreed with V-Dem: [see what we changed](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/world/v-dem/SOURCE.md).
-- **Left out:**
-  - **Countries that aren't in the list.** V-Dem has no electoral system for China and Saudi Arabia, for example, and very small countries are missing. So our 100% is not the whole world. With China, all the parts would be smaller.
-  - **Changes after 2025.** Rules change. Look it up if you need to be sure about one country.
-  - **Who is a country.** Not everybody agrees about that. This is the list of V-Dem. We don't choose a side, and that's also why there are no borders on the map.
+
+**Left out:**
+
+- **Countries that aren't in the list.** V-Dem has no electoral system for China and Saudi Arabia, for example, and very small countries are missing. So our 100% is not the whole world. With China, all the parts would be smaller.
+- **Changes after 2025.** Rules change. Look it up if you need to be sure about one country.
+- **Who is a country.** Not everybody agrees about that. This is the list of V-Dem. We don't choose a side, and that's also why there are no borders on the map.
+
+So don't trust the last digit. But 47% against 24% is a large difference. A few countries more or less don't change that, unless they are as large as India.
 
 ## Extra challenges
 
-- **The largest ones.** Which country has the most people, for every system?
-- **Very alone.** Which country with lists is the farthest away from the next country with lists?
-- **Your own family.** Germany repairs with the lists what the districts did wrong, and Japan doesn't. Find out how it works in the green countries, and split them in two families.
+**The largest ones.** Which country has the most people, for every system?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **The largest ones:** India (the most votes win), Vietnam (two rounds), Australia (an order), Indonesia (lists), Russia (districts and lists) and Afghanistan (one vote). Afghanistan had its last election for a parliament in 2018, before the Taliban took over.
-- **Very alone:** Fiji. The nearest other one is Timor-Leste.
+| System | Largest country |
+|---|---|
+| The most votes win | India |
+| Lists of parties | Indonesia |
+| Districts and lists | Russia |
+| Two rounds | Vietnam |
+| One vote for a few seats | Afghanistan |
+| Voters make an order | Australia |
+
+Afghanistan had its last election for a parliament in 2018, before the Taliban took over.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Very alone.** Which country with lists is the farthest away from the next country with lists?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+**Fiji**, in the Pacific Ocean. The nearest other one is Timor-Leste.
+
+</details>
+
+**Two families.** Germany and Japan are both green on your map, with districts and lists. But they don't work in the same way. Look up their last elections. Which part of the votes did the largest party get, and which part of the seats?
+
+<details>
+<summary>The answer</summary>
+
+| | Votes for its list | Seats |
+|---|---|---|
+| Germany, 2025: CDU/CSU | 28.5% | 208 of 630, or 33% |
+| Japan, 2026: LDP | 36.7% | 316 of 465, or 68% |
+
+In Germany, the lists decide about **all** seats. So they repair what the districts did wrong. The party still gets a bit more than 28.5%, because votes for parties that stayed too small don't count. New Zealand works like that too.
+
+In Japan, the lists are only for **their own** seats. The districts are a second election next to it, and there, the most votes win. Nothing is repaired.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The electoral systems:** [V-Dem](https://doi.org/10.23696/vdemds26), Varieties of Democracy, version 16. You may use and share them with the license CC BY-SA 4.0.
 - **The places, the people and the land:** made with [Natural Earth](https://www.naturalearthdata.com).
 - **What the British and the French left behind:** [ACE Electoral Knowledge Network](https://aceproject.org/main/english/es/esb03.htm).
 - **The vote in New Zealand:** [Electoral Commission of New Zealand](https://elections.nz/democracy-in-nz/25-years-of-mmp/a-royal-commission-and-two-referendums/).
+- **The elections in Germany and Japan:** [2025 German federal election](https://en.wikipedia.org/wiki/2025_German_federal_election) and [2026 Japanese general election](https://en.wikipedia.org/wiki/2026_Japanese_general_election) on Wikipedia.
 
 **Next:** [Who draws the borders?](../5_who_draws_the_borders/who_draws_the_borders.md), about winning an election with a pencil.

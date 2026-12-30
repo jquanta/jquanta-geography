@@ -1,6 +1,6 @@
 # Who draws the borders?
 
-**Nobody changes their vote. Still, another party wins two of the four districts. How do you win an election with a pencil?**
+**Nobody changes their vote, and still another party wins. How do you win an election with a pencil?**
 
 ![Twice the same 15 voters: 9 red and 6 blue, in 3 districts of 5. With the borders on the left, red wins all 3 districts. With the borders on the right, blue wins 2 of the 3](two_maps.svg)
 
@@ -13,8 +13,6 @@ In this exercise, you do it yourself, with real votes. You also find out how to 
 - **Java:** maps, sets, a queue, and a search that sometimes takes a step back
 - **You get:** the 99 counties of Iowa with [their votes](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/mit-election-lab/votes_2024.csv), [the real districts](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/iowa-legislature/districts.csv), and the search
 
-Guess first: Kamala Harris got 43% of the votes in Iowa. How many of the 4 districts could she win, if you draw the borders?
-
 ## The geography: four districts in Iowa
 
 Iowa is a state in the middle of the United States. It has 99 **counties**, a bit like large municipalities. For the House of Representatives, the counties are divided into four **districts**. Every district chooses one person: the candidate with the most votes.
@@ -22,6 +20,8 @@ Iowa is a state in the middle of the United States. It has 99 **counties**, a bi
 After every count of the people, every ten years, the districts are drawn again. In many states, politicians do that. Iowa is special. There, the law forbids using the results of older elections, and districts don't cut through counties.
 
 We use the votes for president of November 2024, for Donald Trump and Kamala Harris. They were not elected in these districts, but the votes show how people think in every county.
+
+**Guess first:** Donald Trump got 56% of the votes in Iowa, and Kamala Harris 43%. In how many of the 4 districts can Harris win, if a computer searches for the best borders: **1**, **2** or **3**?
 
 ## Step 1: who wins the real districts?
 
@@ -156,7 +156,7 @@ With another number in `Random`, you get another map. Sometimes the search fails
 | 3 | 11 | 47.8% | **50.4%** |
 | 4 | 43 | 65.9% | 32.4% |
 
-**2 of the 4**, and not one voter changed their mind. The two districts of Harris are just large enough to win. In the other two, Trump wins with a lot more than he needs. That is the whole trick, and it works for every party.
+Harris wins **2 of the 4**, and not one voter changed their mind. The two districts of Harris are just large enough to win. In the other two, Trump wins with a lot more than he needs. That is the whole trick, and it works for every party.
 
 </details>
 
@@ -235,28 +235,69 @@ But look at Iowa again. The map is honest, and still 43% of the voters get nothi
 ## How sure is this?
 
 - **From real sources:** the votes, the counties and the four districts.
-- **Our choice:** 6% room, 100 changes between two maps, and the numbers for `Random`. With other numbers, you count other maps. With `new Random(2)`, one district for Harris comes up 288 times instead of 163, and two still never.
-- **Left out:**
-  - **People.** By law, the real districts have nearly the same number of *people*, with much less room than our 6% of the votes.
-  - **Other rules.** Real districts must also be compact, without long tails. Your map from step 3 would not pass that.
-  - **Other votes.** In an election for the House, people choose another candidate, and some of them another party than for president.
+- **Our choice:** 6% room, and 100 changes between two maps.
+- **By chance:** the search and the random maps. With other numbers in `Random`, you get other maps. With `new Random(2)`, one district for Harris comes up 288 times instead of 163, and two still never.
+
+**Left out:**
+
+- **People.** By law, the real districts have nearly the same number of *people*, with much less room than our 6% of the votes.
+- **Other rules.** Real districts in Iowa must also be compact, without long tails. Your map from step 3 would not pass that. But see the extra challenges: a neat map can be unfair too.
+- **Other votes.** In an election for the House, people choose another candidate, and some of them another party than for president.
+
+So nobody can say how many seats Harris's party would really win with your map. But that borders can decide who wins is certain: you just did it.
 
 ## Extra challenges
 
-- **Three for Harris.** Can the search find a map with three districts for her?
-- **Your own measure.** Add a rule for a nice shape: count the pairs of neighbors in different districts. Fewer is nicer. Can Harris still win two?
-- **Another state.** `VotingArea` has all states. Wisconsin was close in 2024. You don't have its real districts, so make your own first map.
+**Three for Harris.** Can the search find a map with three districts for her?
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Three for Harris:** we didn't find one. With 43% of the votes, she would need three narrow wins and one very big loss. That doesn't prove that there is none.
+We didn't find one. With 43% of the votes, she would need three narrow wins and one very big loss. That doesn't prove that there is none.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Your own measure.** Your map from step 3 looks strange. So make a rule for a nice shape: count the pairs of neighbors that are in different districts. A map with short borders has fewer of them. Can Harris still win two districts on a neat map?
 
-## Where the numbers come from
+<details>
+<summary>Hint</summary>
+
+Go through `NEIGHBORS`, and count every pair only once. Then use your number in `distanceToGoal`: for every pair above 40, add 0.25. Now the search looks for a map that is good for Harris *and* neat.
+
+</details>
+
+<details>
+<summary>The answer</summary>
+
+| Map | Pairs in different districts |
+|---|---|
+| The real map | 51 |
+| The random maps, on average | 62 |
+| Your map from step 3 | 73 |
+| A neat map for Harris | **40** |
+
+Yes, she can. This map is neater than the real one, and Harris still wins **two** districts:
+
+![The counties of Iowa in four districts with short borders. A blue block of 6 counties lies in the middle, and a second blue district lies in the east](neat_map.png)
+
+So a nice shape doesn't prove that a map is honest.
+
+</details>
+
+**Another state.** `VotingArea` has all states. Wisconsin was very close in 2024: 49.6% for Trump and 48.7% for Harris. It has 8 real districts. You don't have those, so make your own first map. Can you make 8 districts of whole counties?
+
+<details>
+<summary>The answer</summary>
+
+No. With 8 districts, each one needs 12.5% of the votes. But Milwaukee County alone has 13.6%. That's 9% too much, and our rule allows only 6%. In reality, the borders in Wisconsin cut through counties.
+
+Take 4 districts instead. Then Milwaukee County fits, and you can start to draw.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The votes:** MIT Election Data and Science Lab, [County Presidential Election Returns 2000-2024](https://doi.org/10.7910/DVN/VOQCHQ), free for everybody.
 - **The outlines of the counties:** [U.S. Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html).
