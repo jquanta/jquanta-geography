@@ -27,7 +27,7 @@ Such a map is called a **choropleth map**: every area gets one color, for one nu
 
 Open `exercises/src/main/java/jquanta/geography/exercises/level2/ElectionMap.java` and run it. You see the United States, without any color.
 
-`COUNTIES` is a list with a `VotingArea` for every county. Such an area knows its name, its land, its outline, and its votes: `county.votes(TRUMP)`.
+`COUNTIES` is a list with a [`VotingArea`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/elections/VotingArea.java#L31) for every county. Such an area knows its name, its land, its outline, and [its votes](https://github.com/jquanta/jquanta-geography/blob/master/exercises/src/main/resources/data/usa/mit-election-lab/votes_2024.csv): `county.votes(TRUMP)`.
 
 1. Finish the method `winner`: `TRUMP` or `HARRIS`, who has the most votes in this county?
 2. Finish the method `winnerMap`. Go through all counties, and give each one the color of its winner. The method `color` is ready for you.
