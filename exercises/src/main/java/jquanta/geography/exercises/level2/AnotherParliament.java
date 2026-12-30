@@ -63,6 +63,10 @@ public class AnotherParliament {
         System.out.println("Three parties in the Netherlands: " + together(netherlands(), "Labour", "Liberal Democrats", "Greens"));
         System.out.println("Germany without the rule of three districts: "
                 + DivisorMethod.SAINTE_LAGUE.divide(VOTES.only(party -> !party.equals(OTHERS) && reaches(party, 5)), SEATS).seats());
+        thresholdChart().show();
+        for (int percent = 0; percent <= 10; percent++) {
+            print("With a threshold of " + percent + "%", withThreshold(percent));
+        }
     }
 
     /** Step 1: the party with more than half of all seats, or "nobody". */
@@ -141,6 +145,28 @@ public class AnotherParliament {
     /** Step 6: the parties that had more seats before than after. */
     static List<String> losers(Seats<String> before, Seats<String> after) {
         return before.seats().keySet().stream().filter(party -> after.of(party) < before.of(party)).toList();
+    }
+
+    /** Extra: the seats in the Dutch way, but only for parties with at least so many percent of all votes. */
+    static Seats<String> withThreshold(int percent) {
+        Tally<String> enough = VOTES.only(party -> !party.equals(OTHERS) && reaches(party, percent));
+        return DivisorMethod.D_HONDT.divide(enough, SEATS);
+    }
+
+    /** Extra: how many parties get at least one seat? */
+    static int parties(Seats<String> seats) {
+        return (int) seats.seats().values().stream().filter(own -> own > 0).count();
+    }
+
+    /** Extra: a higher threshold, and fewer parties. */
+    static SimpleChart thresholdChart() {
+        SimpleChart chart = new SimpleChart("A threshold keeps parties out");
+        chart.setXAxis("Threshold (% of all votes)");
+        chart.setYAxis("Parties in the parliament");
+        for (int percent = 0; percent <= 10; percent++) {
+            chart.addPoint("Parties", percent, parties(withThreshold(percent)));
+        }
+        return chart;
     }
 
     /** Extra: the seats of these parties together. */

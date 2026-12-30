@@ -29,4 +29,14 @@ public class HowMuchWaterIsAShowerAnswersTest {
     public void testExtraChallenges() {
         assertEquals(320, howMany(water(new Area(60, Area.Unit.m2), millimeters(800)), BATHTUB), 1e-6);
     }
+
+    @Test
+    public void testYourOwnSchoolyard() {
+        Area schoolyard = rectangle(60, 45, new Length(0.7, Length.Unit.m));
+        assertEquals(1323, schoolyard.si, 1e-6);
+        assertEquals(26, water(schoolyard, millimeters(20)).si, 0.5);
+        assertEquals(176, howMany(water(schoolyard, millimeters(20)), BATHTUB), 0.5);
+        // Steps that are 5 cm longer make a difference of 15%
+        assertEquals(1.15, rectangle(60, 45, new Length(0.75, Length.Unit.m)).si / schoolyard.si, 0.005);
+    }
 }

@@ -36,6 +36,11 @@ public class AroundAfrica {
             ShippingRoute.fromResource("Around South America", "/routes/new_york_san_francisco_cape_horn.csv");
     /** From the IMO: one ton of heavy fuel oil gives 3.114 tons of CO2. */
     static final double CO2_PER_TON = 3.114;
+    static final GeoPlace LISBON = new GeoPlace(38.5, -9.5);
+    static final GeoPlace RIO = new GeoPlace(-23.1, -43.2);
+    /** Past the west of Africa and the corner of Brazil, always over water. */
+    static final ShippingRoute TO_RIO = new ShippingRoute("From Lisbon to Rio de Janeiro", List.of(LISBON,
+            new GeoPlace(20, -18.5), new GeoPlace(15, -18.5), new GeoPlace(-8, -34), new GeoPlace(-23.5, -41.5), RIO));
 
     public static void main(String[] args) {
         // Step 1
@@ -85,8 +90,10 @@ public class AroundAfrica {
         System.out.println("Ships for one departure every week: " + shipsNeeded(suezTime) + " and " + shipsNeeded(africaTime));
         System.out.println("70% more fuel than through Suez at " + Rounded.text(speedWithFuel(1.7), Speed.Unit.kt));
         GeoPolygon land = GeoPolygon.fromResource("/data/world/natural-earth/land.csv");
-        for (ShippingRoute route : List.of(new ShippingRoute("Straight", List.of(ROTTERDAM, SINGAPORE)), SUEZ, AFRICA)) {
-            System.out.println(route.name() + ", over land: " + kilometers(route.overLand(land)));
+        for (ShippingRoute route : List.of(new ShippingRoute("Straight", List.of(ROTTERDAM, SINGAPORE)), SUEZ, AFRICA,
+                new ShippingRoute("Straight to Rio", List.of(LISBON, RIO)), TO_RIO)) {
+            System.out.println(route.name() + ": " + kilometers(route.length()) + ", over land: " + kilometers(route.overLand(land))
+                    + ", " + days(sailingTime(route.length(), USUAL_SPEED)));
         }
     }
 

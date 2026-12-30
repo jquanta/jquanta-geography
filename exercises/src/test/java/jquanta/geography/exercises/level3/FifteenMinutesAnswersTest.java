@@ -144,4 +144,10 @@ public class FifteenMinutesAnswersTest {
         assertEquals(List.of(schools, shops, doctors, parks), List.of(count(SCHOOLS, isochrone, longest),
                 count(SHOPS, isochrone, longest), count(DOCTORS, isochrone, longest), count(PARKS, isochrone, longest)));
     }
+
+    @Test
+    public void testYourOwnPlace() {
+        assertReach(3.5, 15, 81, 6, 2, ROTTERDAM, POMPENBURG, ON_FOOT, 15);
+        assertReach(1.3, 0, 0, 0, 0, ROTTERDAM, WAALHAVEN, ON_FOOT, 15);
+    }
 }

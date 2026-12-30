@@ -39,10 +39,17 @@ public class HowMuchWaterIsAShower {
         // Extra challenges
         System.out.printf("A roof of 60 square meters in a year: %.0f bathtubs%n",
                 howMany(water(new Area(60, Area.Unit.m2), millimeters(800)), BATHTUB));
+        Volume own = water(rectangle(60, 45, new Length(0.7, Length.Unit.m)), millimeters(20));
+        System.out.printf("A schoolyard of 60 by 45 steps: %.0f cubic meters, or %.0f bathtubs%n", own.si, howMany(own, BATHTUB));
     }
 
     static Length millimeters(double millimeters) {
         return new Length(millimeters, Length.Unit.mm);
+    }
+
+    /** Extra: a schoolyard that you measured with steps. */
+    static Area rectangle(int stepsLong, int stepsWide, Length step) {
+        return step.scaleBy(stepsLong).multiply(step.scaleBy(stepsWide));
     }
 
     /** Step 1: the water of this much rain on this much land. */

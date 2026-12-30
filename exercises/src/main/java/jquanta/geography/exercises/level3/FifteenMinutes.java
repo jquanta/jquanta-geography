@@ -37,6 +37,10 @@ public class FifteenMinutes {
     /** Also south of it, at the foot of the Erasmusbrug. */
     static final ServicePoint PIER = new ServicePoint("Wilhelminapier", new GeoPlace(51.90574, 4.48777));
 
+    /** Extra: a place with everything around it, and a place in the harbor. */
+    static final ServicePoint POMPENBURG = new ServicePoint("Pompenburg", new GeoPlace(51.92463, 4.48008));
+    static final ServicePoint WAALHAVEN = new ServicePoint("Waalhavenweg", new GeoPlace(51.88611, 4.42652));
+
     static final Speed WALKING = new Speed(5, Speed.Unit.km_h);
     static final Speed CYCLING = new Speed(15, Speed.Unit.km_h);
     /** A car stops for traffic lights and for other cars. On average, it drives this part of the speed limit. */
@@ -89,6 +93,9 @@ public class FifteenMinutes {
 
         // Extra challenges: with 3 kilometers per hour, you get as far in 15 minutes as with 5 in 9 minutes
         print(ROTTERDAM, STATION, ON_FOOT, minutes(9));
+        print(ROTTERDAM, POMPENBURG, ON_FOOT, QUARTER);
+        print(ROTTERDAM, WAALHAVEN, ON_FOOT, QUARTER);
+        print(ROTTERDAM, WAALHAVEN, BIKE, QUARTER);
         for (TravelMode mode : TravelMode.values()) {
             List<RoadSegment> route = route(ROTTERDAM, STATION, PIER, mode);
             System.out.printf("%s: %.2f km, %s%n", mode, route.stream().mapToDouble(street -> street.length().si).sum() / 1000,

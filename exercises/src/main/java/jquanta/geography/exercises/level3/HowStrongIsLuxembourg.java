@@ -44,6 +44,9 @@ public class HowStrongIsLuxembourg {
     /** The seats of every country in the European Parliament, from 2024 to 2029. */
     static final Seats<String> PARLIAMENT = parliament();
     static final Map<String, GeoPlace> MIDDLES = middles();
+    /** The people of two possible new members, from Eurostat: on 1 January 2026, and on 1 January 2022. */
+    static final long MONTENEGRO = 622_902;
+    static final long UKRAINE = 40_997_698;
 
     static final Color BLUE = new Color(0x1F5FA8);
     static final Color RED = new Color(0xC8452F);
@@ -83,6 +86,13 @@ public class HowStrongIsLuxembourg {
         System.out.println("1958, with at least 4 countries: " + WeightedVote.of(tally(COUNCIL_1958), NEEDED_1958)
                 .withMembersAtLeast(4).banzhaf());
         System.out.println("Shapley and Shubik: " + council().shapleyShubik());
+        for (var member : Map.of("Montenegro", MONTENEGRO, "Ukraine", UKRAINE).entrySet()) {
+            Map<String, Double> after = powerWith(member.getKey(), member.getValue());
+            System.out.printf("With %s as a new member, that has %.2f%% of the power:%n", member.getKey(),
+                    100 * after.get(member.getKey()));
+            power.forEach((country, before) -> System.out.printf("  %-12s from %5.2f%% to %5.2f%%, %+.0f%%%n", country,
+                    100 * before, 100 * after.get(country), 100 * (after.get(country) / before - 1)));
+        }
     }
 
     /** Step 1: does a proposal pass, if only these countries are in favor? */
@@ -143,6 +153,16 @@ public class HowStrongIsLuxembourg {
     static Map<String, Double> powerNow() {
         Map<String, Double> power = new LinkedHashMap<>();
         council().banzhaf().forEach((country, own) -> power.put(country, own.value()));
+        return power;
+    }
+
+    /** Extra: the power of every country with one more member. Then 55% of the countries is 16 of the 28. */
+    static Map<String, Double> powerWith(String newMember, long people) {
+        Map<String, Long> all = new LinkedHashMap<>(PEOPLE.votes());
+        all.put(newMember, people);
+        Map<String, Double> power = new LinkedHashMap<>();
+        WeightedVote.of(Tally.of(all), new Fraction(65, 100)).withMembersAtLeast(16).alwaysWith(25).banzhaf()
+                .forEach((country, own) -> power.put(country, own.value()));
         return power;
     }
 

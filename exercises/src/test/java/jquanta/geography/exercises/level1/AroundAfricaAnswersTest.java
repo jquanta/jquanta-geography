@@ -1,8 +1,11 @@
 package jquanta.geography.exercises.level1;
 
 import jquanta.common.maps.GeoPolygon;
+import jquanta.geography.transport.ShippingRoute;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Test;
+
+import java.util.List;
 
 import static jquanta.geography.exercises.level1.AroundAfrica.*;
 import static org.junit.jupiter.api.Assertions.*;
@@ -136,5 +139,15 @@ public class AroundAfricaAnswersTest {
 
     private static void assertTons(double expected, Mass actual) {
         assertEquals(expected, actual.getInUnit(Mass.Unit.t), 0.5);
+    }
+
+    @Test
+    public void testYourOwnRoute() {
+        GeoPolygon land = GeoPolygon.fromResource("/data/world/natural-earth/land.csv");
+        assertKilometers(1448, new ShippingRoute("Straight", List.of(LISBON, RIO)).overLand(land), 0.5);
+        assertKilometers(0, TO_RIO.overLand(land), 0.5);
+        assertKilometers(7943, TO_RIO.length(), 0.5);
+        assertKilometers(245, TO_RIO.length().subtract(LISBON.distanceTo(RIO)), 0.5);
+        assertDays(11.2, sailingTime(TO_RIO.length(), USUAL_SPEED));
     }
 }

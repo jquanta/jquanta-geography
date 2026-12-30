@@ -1,19 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Two bars. Of the parliaments, 19 percent is red, for the most votes win, 44 percent is blue, for lists, 20 percent is green, for both, and 16 percent is gray, for other ways. Of the people, 47 percent is red, 24 percent is blue, 20 percent is green and 8 percent is gray">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="The same votes, counted in two ways. In every district, half of the votes are for the purple party, 30 percent for the blue-green one and 20 percent for the orange one. If the most votes win in every district, all 10 seats are purple. With lists of parties, 5 seats are purple, 3 blue-green and 2 orange">
 <rect width="800" height="420" rx="12" fill="#f4f7fb"/>
-<text x="400" y="46" text-anchor="middle" font-size="24" fill="#22303c" font-weight="bold">How are parliaments chosen?</text>
-<g font-size="18" fill="#22303c">
-<text x="40" y="92" font-weight="bold">171 parliaments</text>
-<rect x="40.0" y="106" width="138.9" height="90" fill="#c8452f"/><text x="109.5" y="158" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">19%</text>
-<rect x="178.9" y="106" width="320.0" height="90" fill="#1f5fa8"/><text x="338.9" y="158" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">44%</text>
-<rect x="498.9" y="106" width="147.4" height="90" fill="#2f8f4e"/><text x="572.6" y="158" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">20%</text>
-<rect x="646.3" y="106" width="113.7" height="90" fill="#8a97a3"/><text x="703.2" y="158" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">16%</text>
-<text x="40" y="232" font-weight="bold">The people who live there</text>
-<rect x="40.0" y="246" width="340.6" height="90" fill="#c8452f"/><text x="210.3" y="298" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">47%</text>
-<rect x="380.6" y="246" width="172.8" height="90" fill="#1f5fa8"/><text x="467.0" y="298" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">24%</text>
-<rect x="553.4" y="246" width="147.6" height="90" fill="#2f8f4e"/><text x="627.2" y="298" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">20%</text>
-<rect x="701.0" y="246" width="59.0" height="90" fill="#8a97a3"/><text x="730.5" y="298" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">8%</text>
-<rect x="40" y="373" width="18" height="18" fill="#c8452f"/><text x="64" y="388" font-size="16">The most votes win</text>
-<rect x="240" y="373" width="18" height="18" fill="#1f5fa8"/><text x="264" y="388" font-size="16">Lists of parties</text>
-<rect x="412" y="373" width="18" height="18" fill="#2f8f4e"/><text x="436" y="388" font-size="16">Districts and lists</text>
-<rect x="604" y="373" width="18" height="18" fill="#8a97a3"/><text x="628" y="388" font-size="16">Other ways</text>
-</g></svg>
+<text x="400" y="46" text-anchor="middle" font-size="24" fill="#22303c" font-weight="bold">The same votes, two ways to count</text>
+<g font-size="18" fill="#22303c" text-anchor="middle">
+<text x="400" y="88" font-weight="bold">The votes in each of the 10 districts</text>
+<rect x="100" y="102" width="300" height="56" fill="#6b4fa0"/><text x="250" y="137" font-size="20" font-weight="bold" fill="#ffffff">50%</text>
+<rect x="400" y="102" width="180" height="56" fill="#0f8a94"/><text x="490" y="137" font-size="20" font-weight="bold" fill="#ffffff">30%</text>
+<rect x="580" y="102" width="120" height="56" fill="#b36b00"/><text x="640" y="137" font-size="20" font-weight="bold" fill="#ffffff">20%</text>
+<text x="215" y="226" font-weight="bold">The most votes win</text>
+<rect x="85" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="139" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="193" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="247" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="301" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="85" y="298" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="139" y="298" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="193" y="298" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="247" y="298" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="301" y="298" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<text x="585" y="226" font-weight="bold">Lists of parties</text>
+<rect x="455" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="509" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="563" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="617" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="671" y="244" width="44" height="44" rx="8" fill="#6b4fa0"/>
+<rect x="455" y="298" width="44" height="44" rx="8" fill="#0f8a94"/>
+<rect x="509" y="298" width="44" height="44" rx="8" fill="#0f8a94"/>
+<rect x="563" y="298" width="44" height="44" rx="8" fill="#0f8a94"/>
+<rect x="617" y="298" width="44" height="44" rx="8" fill="#b36b00"/>
+<rect x="671" y="298" width="44" height="44" rx="8" fill="#b36b00"/>
+<path d="M400 206V350" stroke="#9aa7b3" stroke-width="2"/>
+<text x="400" y="385">Two parliaments with 10 seats</text>
+</g>
+</svg>

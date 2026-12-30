@@ -68,6 +68,14 @@ public class ContinentsThatFit {
         print("Sydney", TectonicPlate.AUSTRALIA, new GeoPlace(-33.87, 151.21));
         print("Lagos", TectonicPlate.AFRICA, new GeoPlace(6.45, 3.39));
         print("Lima", TectonicPlate.SOUTH_AMERICA, new GeoPlace(-12.05, -77.04));
+        print("Easter Island", TectonicPlate.NAZCA, new GeoPlace(-27.12, -109.35));
+        for (TectonicPlate plate : TectonicPlate.ALL) {
+            System.out.printf("%s: at most %.1f cm a year%n", plate.name(), centimeters(inOneYear(fastest(plate))));
+        }
+        for (double million : new double[] {50, 100}) {
+            System.out.printf("In %.0f million years: %.0f km%n", million, distance(-million).getInUnit(Length.Unit.km));
+        }
+        map(-100).show();
     }
 
     /** Step 2: how far something with this speed goes in a year. */
@@ -104,6 +112,20 @@ public class ContinentsThatFit {
         return distance.divide(time);
     }
 
+    /** Extra: tries a place at every degree of the Earth. The plate itself is only at some of them. */
+    static Speed fastest(TectonicPlate plate) {
+        Speed best = Speed.ZERO;
+        for (int latitude = -89; latitude < 90; latitude++) {
+            for (int longitude = -180; longitude < 180; longitude++) {
+                Speed speed = plate.speed(new GeoPlace(latitude, longitude));
+                if (speed.gt(best)) {
+                    best = speed;
+                }
+            }
+        }
+        return best;
+    }
+
     static double centimeters(Length length) {
         return length.getInUnit(Length.Unit.cm);
     }
@@ -116,7 +138,8 @@ public class ContinentsThatFit {
     /** The two continents, this many million years ago. Ready for you. */
     static WorldMap map(double millionYearsAgo) {
         Duration back = DeepTime.millionYears(-millionYearsAgo);
-        WorldMap map = new WorldMap(String.format("%.0f million years ago", millionYearsAgo));
+        String title = millionYearsAgo < 0 ? "In %.0f million years" : "%.0f million years ago";
+        WorldMap map = new WorldMap(String.format(title, Math.abs(millionYearsAgo)));
         map.setView(new GeoBounds(-62, -100, 45, 70));
         map.startWith("Equirectangular");
         map.addArea("Africa", AFRICA.move(GeoPolygon.fromResource("/data/world/natural-earth/africa.csv"), back),

@@ -94,4 +94,20 @@ public class ContinentsThatFitAnswersTest {
     private static double km(Length length) {
         return length.getInUnit(Length.Unit.km);
     }
+
+    @Test
+    public void testTheFastestPlate() {
+        double[] centimeters = {3.2, 1.2, 2.3, 2.5, 6.0, 7.0, 2.8, 7.2, 7.7, 6.2};
+        for (int i = 0; i < TectonicPlate.ALL.size(); i++) {
+            assertEquals(centimeters[i], centimeters(inOneYear(fastest(TectonicPlate.ALL.get(i)))), 0.051, TectonicPlate.ALL.get(i).name());
+        }
+        assertEquals(7.4, centimeters(inOneYear(TectonicPlate.NAZCA.speed(new GeoPlace(-27.12, -109.35)))), 0.05);
+    }
+
+    @Test
+    public void testTheFuture() {
+        assertEquals(6534, km(distance(-50)), 0.5);
+        assertEquals(7881, km(distance(-100)), 0.5);
+        assertNotNull(map(-100));
+    }
 }

@@ -1,15 +1,19 @@
 # How much water is a shower?
 
-**"Tonight, 20 millimeters of rain." That doesn't sound like much. How many bathtubs is it on your schoolyard? And what if it falls on a whole valley?**
+**"Tonight, 20 millimeters of rain." That doesn't sound like much. How much water is it, on your schoolyard and on a whole valley?**
 
 ![Rain falls on the hills around a river. All of it runs down to the same river, and to the town behind the hills](valley.svg)
+
+The rain of a day often fits under your finger. Nobody is afraid of that. But the water doesn't stay where it falls. It runs down, and comes together with all the other rain around it.
+
+In July 2021, it rained for days on the hills of Belgium and Germany. Small rivers became so wild that they took houses and bridges with them. In this exercise, you find out how a few centimeters of rain can do that. You start with one square meter, and you end with a whole valley.
 
 - **Level:** 1, from about 13 years old
 - **Geography:** rain, the land around a river, and why a flood is so large
 - **Java:** methods of one line that use each other, units, and a chart
 - **You get:** the sizes of a schoolyard and a valley, and the code for the chart
 
-Guess first: how many bathtubs of water does a shower of 20 millimeters put on a schoolyard of 50 by 40 meters? 3, 30, or 300?
+**Guess first:** a shower of 20 millimeters falls on a schoolyard of 50 by 40 meters. How many bathtubs of water is that: **3**, **30** or **300**?
 
 ## Step 1: one millimeter
 
@@ -52,7 +56,7 @@ A heavy shower brings 20 millimeters. How much water falls on `SCHOOLYARD`? Fini
 <details>
 <summary>The answer</summary>
 
-**40 cubic meters**, or **267 bathtubs**. And one cubic meter of water weighs 1,000 kilograms, so 40 tons fell on your schoolyard. Where did it all go?
+**40 cubic meters**, or **267 bathtubs**. So 300 was the best guess! And one cubic meter of water weighs 1,000 kilograms, so 40 tons fell on your schoolyard. Where did it all go?
 
 </details>
 
@@ -89,7 +93,7 @@ new Duration(howMany(water, MEUSE_IN_ONE_SECOND), Duration.Unit.s)
 <summary>The answer</summary>
 
 1. **135 million cubic meters**, or **54,000 swimming pools**.
-2. **11.3 hours**, with the river as full as it has been in that flood.
+2. **11.3 hours**, with the river as full as it was at the top of that flood.
 
 And the Vesdre is only one of the rivers that come together in the Meuse. That's why rain far away can be dangerous for a town where the sun shines.
 
@@ -97,29 +101,45 @@ And the Vesdre is only one of the rivers that come together in the Meuse. That's
 
 ## What it means for people
 
-So the most important question isn't only how much rain falls. It is also: when does the water get here? If you know that, you can warn people in time. More than 200 people died in Belgium and Germany in that flood. Along the small rivers, the water came within a few hours.
+So the most important question isn't only how much rain falls. It is also: when does the water get here? If you know that, you can warn people in time. In a large river, the top of the flood comes days after the first rain. In a narrow valley, it can be a matter of hours. More than 200 people died in Belgium and Germany in that flood.
 
 ## How sure is this?
 
-- **From real sources:** the size of the basin, the rain, and the river at its top.
+- **Exact:** 1 millimeter of rain on 1 square meter is 1 liter.
+- **From real sources:** the size of the basin, the rain, and the river at the top of the flood.
 - **Our choice:** the schoolyard, a shower of 20 millimeters, and a bathtub of 150 liters.
-- **Left out:** the ground. It drinks a part of the rain, and so do the plants. In that storm, about half of all rain in the hills reached Maastricht.
+
+**Left out:**
+
+- **The ground.** It drinks a part of the rain, and so do the plants. In JQuanta Climate, you can calculate it for this storm: [about half of all rain in the hills](https://jquanta.dev/climate/exercises/docs/level-3/4_rain_to_maastricht/rain_to_maastricht.html) reached Maastricht.
+
+So 135 million cubic meters is what *fell* in the valley. What came out of it is less, perhaps only half.
 
 ## Extra challenges
 
-- **Your own roof.** Suppose that the roof of a house is 60 square meters, and that 800 millimeters of rain fall in a year. How many bathtubs could you fill? Look up how much it rains where you live.
-- **Your own schoolyard.** Measure it with steps, or on a map. How many bathtubs is it?
+**Your own roof.** Suppose that the roof of a house is 60 square meters, and that 800 millimeters of rain fall in a year. How many bathtubs could you fill? Look up how much it rains where you live.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Your own roof:** 320 bathtubs. That's almost one for every day of the year.
+**320 bathtubs.** That's almost one for every day of the year.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Your own schoolyard.** Measure it with steps, or on a map. How many bathtubs is it after a shower of 20 millimeters? And how wrong can you be, if you measure with steps?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+It depends on your schoolyard. Suppose that it is 60 steps long and 45 steps wide, and that your steps are 70 centimeters. Then it has 1,323 square meters, and it gets 26 cubic meters of water: **176 bathtubs**.
+
+If your steps are 75 centimeters instead of 70, that's only 7% more. But you use them twice, for the length and the width. So the answer becomes **15%** larger.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The rain:** [Journée, Goudenhoofdt and Delobbe](https://zenodo.org/records/7739983), with the rain gauges of RMI, SPW, HIC and VMM.
 - **The size of the basin:** Service public de Wallonie, [Bassins versants principaux](https://geoservices.wallonie.be/arcgis/rest/services/EAU/BASSINS/MapServer/2).

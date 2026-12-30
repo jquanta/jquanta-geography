@@ -20,6 +20,7 @@ import java.util.Map;
 import java.util.Random;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.function.ToDoubleFunction;
 import java.util.stream.Collectors;
 
 /** Solution of the exercise in exercises/docs/level-2/5_who_draws_the_borders/who_draws_the_borders.md. */
@@ -77,6 +78,13 @@ public class WhoDrawsTheBorders {
 
         // Extra challenges
         System.out.println("Three for Harris: " + search(HARRIS, 3, 40_000, new Random(1)));
+        Map<String, Integer> neat = neatSearch(HARRIS, 2, 40, 40_000, new Random(1));
+        System.out.println("Pairs of neighbors in two districts: real map " + borderPairs(REAL) + ", map of step 3 "
+                + borderPairs(forHarris) + ", random maps on average "
+                + Math.round(maps.stream().mapToInt(WhoDrawsTheBorders::borderPairs).average().orElseThrow())
+                + ", neat map for Harris " + borderPairs(neat));
+        districtMap("A neat map for Harris", neat).show();
+        print(neat);
     }
 
     /** Step 1: the votes for this candidate in one district. */
@@ -181,11 +189,16 @@ public class WhoDrawsTheBorders {
 
     /** Step 3: tries random changes, until the map is what you want. If there is none after so many tries, you get null. */
     static Map<String, Integer> search(String candidate, int districts, int tries, Random random) {
+        return search(plan -> distanceToGoal(plan, candidate, districts), tries, random);
+    }
+
+    /** The same search, for every goal that you can think of. */
+    static Map<String, Integer> search(ToDoubleFunction<Map<String, Integer>> goal, int tries, Random random) {
         Map<String, Integer> plan = REAL;
-        double distance = distanceToGoal(plan, candidate, districts);
+        double distance = goal.applyAsDouble(plan);
         for (int i = 0; i < tries && distance > 0; i++) {
             Map<String, Integer> changed = change(plan, random);
-            double newDistance = distanceToGoal(changed, candidate, districts);
+            double newDistance = goal.applyAsDouble(changed);
             // At first, a step back is often fine. Later on, it is hardly ever
             double heat = HEAT * (1 - (double) i / tries);
             if (newDistance <= distance || random.nextDouble() < Math.exp((distance - newDistance) / heat)) {
@@ -248,6 +261,26 @@ public class WhoDrawsTheBorders {
         chart.addPoint("The map of step 3", leads(drawn, HARRIS).get(1), 0);
         chart.addPoint("The map of step 3", leads(drawn, HARRIS).get(1), highest);
         return chart;
+    }
+
+    /** Extra: how many pairs of neighbors are in two different districts? A neat map with short borders has few of them. */
+    static int borderPairs(Map<String, Integer> plan) {
+        int pairs = 0;
+        for (String county : NEIGHBORS.keySet()) {
+            for (String neighbor : NEIGHBORS.get(county)) {
+                // Every pair is in the list twice, so count only one of the two
+                if (county.compareTo(neighbor) < 0 && !plan.get(county).equals(plan.get(neighbor))) {
+                    pairs++;
+                }
+            }
+        }
+        return pairs;
+    }
+
+    /** Extra: a map that also has short borders. Four pairs too many are as bad as 1% too little lead. */
+    static Map<String, Integer> neatSearch(String candidate, int districts, int mostPairs, int tries, Random random) {
+        return search(plan -> distanceToGoal(plan, candidate, districts) + Math.max(0, borderPairs(plan) - mostPairs) / 4.0,
+                tries, random);
     }
 
     static String other(String candidate) {

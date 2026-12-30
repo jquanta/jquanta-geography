@@ -14,6 +14,8 @@ Two exercises about votes and power.
 - [How strong is Luxembourg in the European Union?](https://jquanta.dev/geography/exercises/docs/level-3/2_how_strong_is_luxembourg/how_strong_is_luxembourg.html): count how often a country really decides, in 1958 and today, and find out who can say no.
 - The exercises use JQuanta Maths now, for the rules of these votes.
 - On many exercise pages, the names of data and of ready-made code are links now. One click shows you the numbers or the code on GitHub.
+- All exercises are clearer now. Each one starts with a question that you can guess, and ends with how sure the answer is. Every extra challenge has an answer, with new ones such as a neat map that is still unfair, a new country in the European Union that makes Luxembourg stronger, and what a threshold does to a parliament.
+- Seven pictures don't give away the answer anymore, or are easier to read.
 
 ## 0.1.0 (29 December 2026)
 

@@ -143,4 +143,34 @@ public class HowStrongIsLuxembourgAnswersTest {
     private static void assertPercent(double expected, double part) {
         assertEquals(expected, 100 * part, 0.051);
     }
+
+    @Test
+    public void testANewMember() {
+        Map<String, Double> now = powerNow();
+        Map<String, Double> montenegro = powerWith("Montenegro", MONTENEGRO);
+        assertPercent(1.9, montenegro.get("Montenegro"));
+        assertPercent(1.7, now.get(LUXEMBOURG));
+        assertPercent(1.9, montenegro.get(LUXEMBOURG));
+        assertPercent(12.0, now.get("Germany"));
+        assertPercent(10.8, montenegro.get("Germany"));
+        // The seven largest countries lose power, and the other twenty win some
+        List<String> largestFirst = PEOPLE.votes().keySet().stream()
+                .sorted((one, other) -> Long.compare(PEOPLE.of(other), PEOPLE.of(one))).toList();
+        for (int i = 0; i < largestFirst.size(); i++) {
+            String country = largestFirst.get(i);
+            assertEquals(i < 7, montenegro.get(country) < now.get(country), country);
+        }
+        assertEquals("Netherlands", largestFirst.get(6));
+        // With a large new member, Luxembourg wins as well, but less
+        Map<String, Double> ukraine = powerWith("Ukraine", UKRAINE);
+        assertPercent(5.9, ukraine.get("Ukraine"));
+        assertPercent(1.8, ukraine.get(LUXEMBOURG));
+        assertEquals(16, (int) Math.ceil(0.55 * 28));
+    }
+
+    @Test
+    public void testTheSmallCountries() {
+        long thirteen = PEOPLE.votes().values().stream().sorted().limit(13).mapToLong(Long::longValue).sum();
+        assertEquals(9.6, 100.0 * thirteen / PEOPLE.total(), 0.05);
+    }
 }

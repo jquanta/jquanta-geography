@@ -138,4 +138,37 @@ public class AnotherParliamentAnswersTest {
             assertEquals(expected[i], seats.of(LARGE.get(i)), LARGE.get(i));
         }
     }
+
+    @Test
+    public void testEveryThreshold() {
+        int[] parties = {15, 6, 6, 5, 5, 5, 5, 4, 4, 4, 4};
+        for (int percent = 0; percent < parties.length; percent++) {
+            assertEquals(parties[percent], parties(withThreshold(percent)), "At " + percent + "%");
+        }
+        assertSeats(withThreshold(0), 227, 160, 96, 82, 43, 17);
+        for (int percent = 1; percent <= 2; percent++) {
+            assertSeats(withThreshold(percent), 237, 166, 100, 85, 45, 17);
+        }
+        for (int percent = 3; percent <= 6; percent++) {
+            assertEquals(withThreshold(5), withThreshold(percent));
+        }
+        for (int percent = 7; percent <= 10; percent++) {
+            assertEquals(withThreshold(10), withThreshold(percent));
+        }
+        assertTrue(VOTES.of("Greens") > 1_800_000 && VOTES.of("Greens") < 1_900_000);
+        assertSeats(withThreshold(5), 243, 170, 103, 88, 46, 0);
+        assertSeats(withThreshold(10), 261, 184, 111, 94, 0, 0);
+        assertEquals(2.4, distance(withThreshold(0)), 0.05);
+        assertEquals(8.2, distance(withThreshold(10)), 0.05);
+        // The votes that count for nothing: 2.9% without a threshold, and 16.1% with 10%
+        assertEquals(2.9, percentLost(0), 0.05);
+        assertEquals(16.1, percentLost(10), 0.05);
+        assertNotNull(thresholdChart());
+    }
+
+    private static double percentLost(int threshold) {
+        Seats<String> seats = withThreshold(threshold);
+        long lost = VOTES.votes().keySet().stream().filter(party -> seats.of(party) == 0).mapToLong(VOTES::of).sum();
+        return 100.0 * lost / VOTES.total();
+    }
 }

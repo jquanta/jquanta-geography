@@ -2,6 +2,8 @@ package jquanta.geography.exercises.level2;
 
 import jquanta.geography.elections.ElectoralSystem;
 import jquanta.geography.elections.Parliament;
+import jquanta.maths.voting.DivisorMethod;
+import jquanta.maths.voting.Tally;
 import org.djunits.quantity.*;
 import org.junit.jupiter.api.Test;
 
@@ -53,16 +55,20 @@ public class HowTheWorldVotesAnswersTest {
                 List.of(percent(partOfPeople(PARLIAMENTS, system)), percent(partOfPeople(withoutIndia, system)))));
     }
 
-    /** The percentages in the picture at the top. */
+    /** The picture at the top: 10 districts with 10 seats, and in each of them the votes are 50, 30 and 20 percent. */
     @Test
     public void testThePicture() {
-        assertEquals(19, 100 * 33 / 171.0, 0.5);
-        assertEquals(44, 100 * 76 / 171.0, 0.5);
-        assertEquals(20, 100 * 35 / 171.0, 0.5);
-        assertEquals(16, 100 * (18 + 5 + 4) / 171.0, 0.5);
-        double others = partOfPeople(PARLIAMENTS, TWO_ROUNDS) + partOfPeople(PARLIAMENTS, ONE_VOTE) + partOfPeople(PARLIAMENTS, RANKED);
-        assertEquals(8, 100 * others, 0.5);
-        assertEquals(20, 100 * partOfPeople(PARLIAMENTS, MIXED), 0.5);
+        Tally<String> votes = Tally.of(Map.of("Purple", 50L, "Second", 30L, "Third", 20L));
+        for (DivisorMethod method : List.of(DivisorMethod.D_HONDT, DivisorMethod.SAINTE_LAGUE)) {
+            assertEquals(Map.of("Purple", 5, "Second", 3, "Third", 2), Map.copyOf(method.divide(votes, 10).seats()));
+        }
+    }
+
+    /** Extra: the last elections of Germany and Japan. */
+    @Test
+    public void testTheTwoFamilies() {
+        assertEquals(33, 100 * 208 / 630.0, 0.5);
+        assertEquals(68, 100 * 316 / 465.0, 0.5);
     }
 
     @Test

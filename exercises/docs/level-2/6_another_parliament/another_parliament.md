@@ -2,7 +2,7 @@
 
 **Take all votes of a real election, and count them with the rules of another country. Who wins now?**
 
-![Two bars of 650 seats. In the real parliament, Labour has 411 seats, more than half, and Reform UK has 5. With the rules of the Netherlands, Labour has 227 seats, Reform UK has 96, and nobody has more than half](two_parliaments.svg)
+![Two bars of 650 seats. In the real parliament, Labour has 411 seats, more than half, and Reform UK has 5. The second bar, with the rules of the Netherlands, is still empty](two_parliaments.svg)
 
 On 4 July 2024, nearly 29 million people voted for the parliament of the United Kingdom. One of every three chose Labour. The next day, that party had almost two of every three seats, and it could govern alone.
 
@@ -12,8 +12,6 @@ More than four million people voted for Reform UK. That party got 5 seats. The L
 - **Geography:** how a country turns votes into power, and why the place where you vote can matter
 - **Java:** choosing from a list with a rule, and working with a library that somebody else made
 - **You get:** the real votes for 15 parties, in the whole country and in each of its 12 regions
-
-Guess first: Labour has 411 of the 650 seats. How many would it have with the rules of the Netherlands? And how many would Reform UK have?
 
 ## The geography: from votes to seats
 
@@ -30,6 +28,8 @@ You don't have to write those rules yourself. They are in the library JQuanta Ma
 Would you like to know how they work inside? You build them in [Who won the vote?](https://jquanta.dev/maths/exercises/docs/level-2/8_who_won_the_vote/who_won_the_vote.html), in JQuanta Maths.
 
 The classes for voting are in the package `jquanta.maths.voting`, and `Fraction` is in `jquanta.common`. Your editor can add the `import` lines for you.
+
+**Guess first:** Labour has 411 of the 650 seats. How many would it have with the rules of the Netherlands: about **230**, **330** or **410**?
 
 ## Step 1: the real parliament
 
@@ -107,7 +107,7 @@ return DivisorMethod.D_HONDT.divide(enough, SEATS);
 | Greens | 4 | 43 |
 | Scottish National Party | 9 | 17 |
 
-**Nobody** has more than half. The distance is only 2.4.
+Labour goes from 411 seats to **227**, so about 230 was the right guess. **Nobody** has more than half now. The distance is only 2.4.
 
 Labour is still the largest, but it has to work together with others. With the Liberal Democrats, it has 309 seats. That's not enough: more than half is 326.
 
@@ -279,36 +279,69 @@ And remember who makes these rules: the parliament itself. The parties that coul
 
 ## How sure is this?
 
+- **Exact:** the counting. With the same votes and the same rules, you always get the same seats.
 - **From real sources:** all votes, all seats, and the rules of the countries.
-- **The biggest problem: people would vote differently.** In a district, many people don't vote for the party that they like most, but for one that can win there. With a list, they don't have to. Other parties would try as well, and they would campaign in other places. So this isn't what *would* have happened. It is what these votes would have given.
-- **Our choice:**
-  - **Every parliament has 650 seats.** The real ones of the other countries have between 129 and 630.
-  - **The Greens** of England and Wales are one party here.
-  - **Only the main rule.** Denmark and Germany also decide which places the seats go to. That doesn't change the total of a party.
-- **Left out:**
-  - **The others.** Without `OTHERS`, 2.9% of all votes get no seats. Most of those parties are too small in every country. But in the real parliament, seven of these people did win: six without a party, and the Speaker, who leads the meetings.
-  - **The others in the regions.** The source doesn't have them. We checked that it doesn't change who has 3%.
-  - **Ireland and Australia.** There, voters put the candidates in order: first, second, third. British voters only made one cross. So nobody can know what would have come out.
+- **Our choice:** every parliament has 650 seats. The real ones of the other countries have between 129 and 630. And the Greens of England and Wales are one party here.
+
+**The biggest problem: people would vote differently.** In a district, many people don't vote for the party that they like most, but for one that can win there. With a list, they don't have to. Other parties would try as well, and they would campaign in other places.
+
+**Left out:**
+
+- **The others.** Without `OTHERS`, 2.9% of all votes get no seats. Most of those parties are too small in every country. But in the real parliament, seven of these people did win: six without a party, and the Speaker, who leads the meetings.
+- **The others in the regions.** The source doesn't have them. We checked that it doesn't change who has 3%.
+- **Which places get the seats.** Denmark and Germany have rules for that too. They don't change the total of a party.
+- **Ireland and Australia.** There, voters put the candidates in order: first, second, third. British voters only made one cross. So nobody can know what would have come out.
+
+So this isn't what *would* have happened. It is what these votes would have given.
 
 ## Extra challenges
 
-- **Make a government.** Which parties can make more than half together in the Dutch parliament? Write a method that adds up their seats.
-- **Close the back door.** What happens in Germany without the rule of the 3 districts?
-- **Every threshold.** Make a chart with the number of parties for a threshold from 0 to 10%. Turkey had 10% until 2022.
-- **Your own country.** Find the votes of your last election, and try the British way. You can't do it with only the total. Why not?
+**Make a government.** Which parties can make more than half together in the Dutch parliament? Write a method that adds up their seats.
 
 <details>
-<summary>Some answers</summary>
+<summary>The answer</summary>
 
-- **Make a government:** Labour, the Liberal Democrats and the Greens have 352 seats. The Conservatives and Reform UK have 256, and that's not enough.
-- **Close the back door:** only five parties are left. Labour gets 242 seats, the Conservatives 171, Reform UK 103, the Liberal Democrats 88 and the Greens 46.
-- **Your own country:** you need the votes in every district, because the winner is chosen there.
+Labour, the Liberal Democrats and the Greens have **352** seats, and that's enough. The Conservatives and Reform UK have 256, and that isn't.
 
 </details>
 
-Finished, or really stuck? There is a solution as well. Ask your parent or teacher: [this is where they find it](https://github.com/jquanta/jquanta-geography#for-parents-and-teachers).
+**Close the back door.** What happens in Germany without the rule of the 3 districts?
 
-## Where the numbers come from
+<details>
+<summary>The answer</summary>
+
+Only **five** parties are left. Labour gets 242 seats, the Conservatives 171, Reform UK 103, the Liberal Democrats 88 and the Greens 46.
+
+</details>
+
+**Every threshold.** Use the Dutch rules, but with a threshold of 0 to 10%. How many parties are left? And how many votes do nothing? Turkey had 10% until 2022.
+
+<details>
+<summary>The answer</summary>
+
+| Threshold | Parties | Labour | Greens |
+|---|---|---|---|
+| 0% | 15 | 227 | 43 |
+| 1 or 2% | 6 | 237 | 45 |
+| 3 to 6% | 5 | 243 | 46 |
+| 7 to 10% | 4 | 261 | 0 |
+
+At 1%, nine small parties disappear at once. From 7%, the Greens are gone as well, with more than 1.8 million votes. Then **16.1%** of all votes do nothing, against 2.9% without a threshold. And the distance grows from 2.4 to 8.2.
+
+</details>
+
+**Your own country.** Find the votes of your last election, and try the British way. You can't do it with only the total. Why not?
+
+<details>
+<summary>The answer</summary>
+
+You need the votes in every district, because the winner is chosen there. The total doesn't tell you where the voters live.
+
+</details>
+
+Finished, or really stuck? There is a solution as well, on the branch `solutions`. Ask your parent or teacher.
+
+## Where this comes from
 
 - **The votes and the seats:** [UK Parliament election results](https://electionresults.parliament.uk/general-elections/6). Contains Parliamentary information licensed under the Open Parliament Licence v3.0.
 - **The distance:** [Gallagher index](https://en.wikipedia.org/wiki/Gallagher_index) on Wikipedia. It has never been so large before: [Nation.Cymru](https://nation.cymru/news/general-election-2024-the-most-disproportional-on-record).

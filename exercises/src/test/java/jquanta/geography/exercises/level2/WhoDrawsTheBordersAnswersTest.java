@@ -4,6 +4,7 @@ import jquanta.geography.elections.VotingArea;
 import org.junit.jupiter.api.Test;
 
 import java.util.Arrays;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
@@ -104,5 +105,32 @@ public class WhoDrawsTheBordersAnswersTest {
     public void testTheMaps() {
         assertNotNull(districtMap("The real districts of Iowa", REAL));
         assertNotNull(districtMap("A map for Harris", FOR_HARRIS));
+    }
+
+    @Test
+    public void testYourOwnMeasure() {
+        assertEquals(222, NEIGHBORS.values().stream().mapToInt(List::size).sum() / 2);
+        assertEquals(51, borderPairs(REAL));
+        assertEquals(73, borderPairs(FOR_HARRIS));
+        assertEquals(62, randomMaps(3_000, 100, new Random(1)).stream().mapToInt(WhoDrawsTheBorders::borderPairs).average()
+                .orElseThrow(), 0.5);
+        Map<String, Integer> neat = neatSearch(HARRIS, 2, 40, 40_000, new Random(1));
+        assertEquals(40, borderPairs(neat));
+        assertTrue(isAllowed(neat));
+        assertEquals(2, districtsOf(neat, HARRIS));
+    }
+
+    @Test
+    public void testWisconsin() {
+        List<VotingArea> wisconsin = VotingArea.fromResources("/data/usa/census-bureau/counties.csv",
+                "/data/usa/mit-election-lab/votes_2024.csv").stream().filter(county -> county.state().equals("Wisconsin")).toList();
+        double all = wisconsin.stream().mapToInt(VotingArea::totalVotes).sum();
+        assertEquals(72, wisconsin.size());
+        assertEquals(49.6, 100 * wisconsin.stream().mapToInt(county -> county.votes(TRUMP)).sum() / all, 0.05);
+        assertEquals(48.7, 100 * wisconsin.stream().mapToInt(county -> county.votes(HARRIS)).sum() / all, 0.05);
+        // An eighth of the votes is 12.5%, so with whole counties, eight equal districts don't work
+        VotingArea largest = wisconsin.stream().max(Comparator.comparingInt(VotingArea::totalVotes)).orElseThrow();
+        assertEquals("Milwaukee County", largest.name());
+        assertEquals(13.6, 100 * largest.totalVotes() / all, 0.05);
     }
 }
