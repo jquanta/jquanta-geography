@@ -141,7 +141,7 @@ A crossing can be in the queue twice, with an old time and with a better one. If
 
 ## Step 3: 15 minutes on the map
 
-Your `Isochrone` can make a map of your times: `isochrone.minutes(longest)` gives squares of 50 by 50 meters, and `isochrone.area(longest)` tells how large they are together.
+Your [`Isochrone`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/transport/Isochrone.java) can make a map of your times: `isochrone.minutes(longest)` gives squares of 50 by 50 meters, and `isochrone.area(longest)` tells how large they are together.
 
 1. Finish the method `reachMap`, with a slider for the time.
 2. Look at the maps on foot, by bike and by car. How large is the area after 15 minutes?

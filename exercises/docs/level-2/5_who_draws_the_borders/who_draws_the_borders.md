@@ -284,7 +284,7 @@ So a nice shape doesn't prove that a map is honest.
 
 </details>
 
-**Another state.** `VotingArea` has all states. Wisconsin was very close in 2024: 49.6% for Trump and 48.7% for Harris. It has 8 real districts. You don't have those, so make your own first map. Can you make 8 districts of whole counties?
+**Another state.** [`VotingArea`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/elections/VotingArea.java) has all states. Wisconsin was very close in 2024: 49.6% for Trump and 48.7% for Harris. It has 8 real districts. You don't have those, so make your own first map. Can you make 8 districts of whole counties?
 
 <details>
 <summary>The answer</summary>

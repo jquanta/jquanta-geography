@@ -165,7 +165,7 @@ That's later than your answer. So what do you know about the speed? Finish the m
 Wegener wanted proof. In his time, there was only one way to measure where Greenland was: look at the sky, and at a clock. From such measurements, he calculated that Greenland moved away from Europe with **11 meters** a year.
 
 1. How far would Greenland go in 100 years with that speed?
-2. What is the real speed? Greenland is on the plate `NORTH_AMERICA`, and Europe on `EURASIA`. Take the place `new GeoPlace(70, -22)`.
+2. What is the real speed? Greenland is on the plate [`NORTH_AMERICA`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/plates/TectonicPlate.java#L34), and Europe on [`EURASIA`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/plates/TectonicPlate.java#L36). Take the place `new GeoPlace(70, -22)`.
 
 <details>
 <summary>The answer</summary>
@@ -198,7 +198,7 @@ The rocks say 130 to 140 million years, and your program says 161. So the answer
 
 ## Extra challenges
 
-**Los Angeles and San Francisco.** Los Angeles is on the plate `PACIFIC`, and San Francisco on `NORTH_AMERICA`. Los Angeles moves in the direction of San Francisco. When will they be neighbors? Their places are `new GeoPlace(34.05, -118.24)` and `new GeoPlace(37.77, -122.42)`.
+**Los Angeles and San Francisco.** Los Angeles is on the plate [`PACIFIC`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/plates/TectonicPlate.java#L41), and San Francisco on `NORTH_AMERICA`. Los Angeles moves in the direction of San Francisco. When will they be neighbors? Their places are `new GeoPlace(34.05, -118.24)` and `new GeoPlace(37.77, -122.42)`.
 
 <details>
 <summary>The answer</summary>
@@ -216,7 +216,7 @@ It depends on your plate. Amsterdam goes 2.2 cm a year to the northeast, New Yor
 
 </details>
 
-**The fastest one.** Go through `TectonicPlate.ALL`. Which plate moves the fastest at its fastest place?
+**The fastest one.** Go through [`TectonicPlate.ALL`](https://github.com/jquanta/jquanta-geography/blob/master/lib/src/main/java/jquanta/geography/plates/TectonicPlate.java#L47-L48). Which plate moves the fastest at its fastest place?
 
 <details>
 <summary>Hint</summary>
